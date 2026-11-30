@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-11-30",
   "source": {
     "name": "BenchLeader",
     "url": "https://www.benchleader.com",
@@ -69,7 +69,7 @@
       "open": false,
       "price": 16.0,
       "scores": {
-        "global": 70.6,
+        "global": 70.5,
         "code": 75.0,
         "agents": 77.5,
         "chat": 1502
@@ -78,13 +78,38 @@
       "url": "https://www.benchleader.com/models/claude-fable-5-2",
       "details": {
         "reasoning": 74.4,
-        "math": 72.6,
-        "knowledge": 84.5,
+        "math": 72.4,
+        "knowledge": 84.3,
         "indexCi": 3.2,
         "speed": 111.0,
-        "firstAnswer": 201.5,
+        "firstAnswer": 200.7,
         "priceIn": 8.0,
         "priceOut": 40.0
+      }
+    },
+    {
+      "id": "gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "lab": "Google",
+      "open": false,
+      "price": 4.0,
+      "scores": {
+        "global": 69.4,
+        "code": 73.0,
+        "agents": 71.2,
+        "chat": 1527
+      },
+      "effort": "high",
+      "url": "https://www.benchleader.com/models/gemini-4-carbon",
+      "details": {
+        "reasoning": 72.0,
+        "math": 70.9,
+        "knowledge": 71.3,
+        "indexCi": 1.7,
+        "speed": 62.0,
+        "firstAnswer": 76.1,
+        "priceIn": 2.0,
+        "priceOut": 10.0
       }
     },
     {
@@ -96,45 +121,20 @@
       "scores": {
         "global": 68.9,
         "code": 75.1,
-        "agents": 70.8,
+        "agents": 70.9,
         "chat": 1512
       },
       "effort": "xhigh",
       "url": "https://www.benchleader.com/models/gemini-4-neon",
       "details": {
-        "reasoning": 71.9,
-        "math": 71.6,
-        "knowledge": 73.9,
+        "reasoning": 72.0,
+        "math": 71.3,
+        "knowledge": 73.5,
         "indexCi": 2.2,
-        "speed": 90.0,
-        "firstAnswer": 58.7,
+        "speed": 102.0,
+        "firstAnswer": 66.2,
         "priceIn": 3.0,
         "priceOut": 15.0
-      }
-    },
-    {
-      "id": "gemini-4-carbon",
-      "name": "Gemini 4 Carbon",
-      "lab": "Google",
-      "open": false,
-      "price": 4.0,
-      "scores": {
-        "global": 68.8,
-        "code": 73.0,
-        "agents": 71.2,
-        "chat": 1527
-      },
-      "effort": "high",
-      "url": "https://www.benchleader.com/models/gemini-4-carbon",
-      "details": {
-        "reasoning": 72.0,
-        "math": 71.2,
-        "knowledge": 71.7,
-        "indexCi": 1.7,
-        "speed": 60.0,
-        "firstAnswer": 69.5,
-        "priceIn": 2.0,
-        "priceOut": 10.0
       }
     },
     {
@@ -153,11 +153,11 @@
       "url": "https://www.benchleader.com/models/gpt-6-2-astra",
       "details": {
         "reasoning": 73.3,
-        "math": 71.1,
-        "knowledge": 74.2,
+        "math": 70.9,
+        "knowledge": 74.1,
         "indexCi": 2.2,
-        "speed": 49.0,
-        "firstAnswer": 149.4,
+        "speed": 42.0,
+        "firstAnswer": 180.1,
         "priceIn": 8.0,
         "priceOut": 40.0
       }
@@ -170,19 +170,19 @@
       "price": 8.0,
       "scores": {
         "global": 68.0,
-        "code": 77.6,
-        "agents": 64.9,
+        "code": 77.8,
+        "agents": 64.7,
         "chat": 1507
       },
       "effort": "max",
       "url": "https://www.benchleader.com/models/claude-opus-5-5",
       "details": {
-        "reasoning": 70.8,
-        "math": 72.6,
+        "reasoning": 70.7,
+        "math": 72.4,
         "knowledge": 71.2,
-        "indexCi": 3.1,
+        "indexCi": 3.2,
         "speed": 116.0,
-        "firstAnswer": 326.5,
+        "firstAnswer": 353.4,
         "priceIn": 4.0,
         "priceOut": 20.0
       }
@@ -196,18 +196,18 @@
       "scores": {
         "global": 67.1,
         "code": 72.5,
-        "agents": 67.1,
+        "agents": 67.0,
         "chat": null
       },
       "effort": "max",
       "url": "https://www.benchleader.com/models/gpt-6-astra",
       "details": {
         "reasoning": 71.7,
-        "math": 70.2,
-        "knowledge": 71.1,
+        "math": 70.0,
+        "knowledge": 71.0,
         "indexCi": 1.9,
         "speed": 48.0,
-        "firstAnswer": 174.5,
+        "firstAnswer": 159.5,
         "priceIn": 10.0,
         "priceOut": 50.0
       }
@@ -219,20 +219,20 @@
       "open": false,
       "price": 20.0,
       "scores": {
-        "global": 66.7,
+        "global": 66.6,
         "code": 69.2,
-        "agents": 62.7,
+        "agents": 62.4,
         "chat": null
       },
       "effort": "max",
       "url": "https://www.benchleader.com/models/claude-fable-5-1",
       "details": {
         "reasoning": 68.1,
-        "math": 71.7,
+        "math": 71.6,
         "knowledge": 68.1,
-        "indexCi": 2.7,
-        "speed": 86.0,
-        "firstAnswer": 140.8,
+        "indexCi": 2.8,
+        "speed": 89.0,
+        "firstAnswer": 137.2,
         "priceIn": 10.0,
         "priceOut": 50.0
       }
@@ -252,12 +252,37 @@
       "effort": "max",
       "url": "https://www.benchleader.com/models/gpt-6-1-sol",
       "details": {
-        "reasoning": 70.3,
-        "math": 71.2,
-        "knowledge": 70.4,
+        "reasoning": 70.2,
+        "math": 71.0,
+        "knowledge": 70.3,
         "indexCi": 1.8,
-        "speed": 49.0,
-        "firstAnswer": 106.4,
+        "speed": 51.0,
+        "firstAnswer": 138.3,
+        "priceIn": 2.0,
+        "priceOut": 10.0
+      }
+    },
+    {
+      "id": "gpt-6-2-sol",
+      "name": "GPT-6.2 Sol",
+      "lab": "OpenAI",
+      "open": false,
+      "price": 4.0,
+      "scores": {
+        "global": 66.0,
+        "code": 72.7,
+        "agents": 65.6,
+        "chat": null
+      },
+      "effort": "max",
+      "url": "https://www.benchleader.com/models/gpt-6-2-sol",
+      "details": {
+        "reasoning": 69.4,
+        "math": 69.8,
+        "knowledge": 68.7,
+        "indexCi": 2.0,
+        "speed": 64.0,
+        "firstAnswer": 101.2,
         "priceIn": 2.0,
         "priceOut": 10.0
       }
@@ -278,11 +303,11 @@
       "url": "https://www.benchleader.com/models/gpt-5-6-sol",
       "details": {
         "reasoning": 64.4,
-        "math": 69.4,
-        "knowledge": 63.3,
+        "math": 69.2,
+        "knowledge": 62.9,
         "indexCi": 3.1,
-        "speed": 107.0,
-        "firstAnswer": 30.8,
+        "speed": 112.0,
+        "firstAnswer": 44.5,
         "priceIn": 4.0,
         "priceOut": 20.0
       }
@@ -294,7 +319,7 @@
       "open": false,
       "price": 20.0,
       "scores": {
-        "global": 65.1,
+        "global": 65.0,
         "code": 69.7,
         "agents": 66.9,
         "chat": 1504
@@ -302,12 +327,12 @@
       "effort": "max",
       "url": "https://www.benchleader.com/models/claude-fable-5",
       "details": {
-        "reasoning": 67.2,
-        "math": 70.8,
+        "reasoning": 67.0,
+        "math": 70.5,
         "knowledge": 67.0,
         "indexCi": 2.8,
-        "speed": 85.0,
-        "firstAnswer": 48.8,
+        "speed": 87.0,
+        "firstAnswer": 67.9,
         "priceIn": 10.0,
         "priceOut": 50.0
       }
@@ -319,8 +344,8 @@
       "open": false,
       "price": 4.0,
       "scores": {
-        "global": 65.0,
-        "code": 66.2,
+        "global": 64.9,
+        "code": 66.1,
         "agents": 59.6,
         "chat": 1520
       },
@@ -328,11 +353,11 @@
       "url": "https://www.benchleader.com/models/gemini-4-argon",
       "details": {
         "reasoning": 68.1,
-        "math": 69.5,
-        "knowledge": 67.0,
+        "math": 69.3,
+        "knowledge": 66.7,
         "indexCi": 2.5,
-        "speed": 81.0,
-        "firstAnswer": 35.8,
+        "speed": 78.0,
+        "firstAnswer": 37.9,
         "priceIn": 2.0,
         "priceOut": 10.0
       }
@@ -352,9 +377,9 @@
       "effort": "not stated",
       "url": "https://www.benchleader.com/models/muse-spark",
       "details": {
-        "reasoning": 67.9,
+        "reasoning": 67.8,
         "math": 59.2,
-        "knowledge": 62.7,
+        "knowledge": 62.5,
         "indexCi": 3.6,
         "speed": null,
         "firstAnswer": null,
@@ -369,47 +394,22 @@
       "open": false,
       "price": 3.0,
       "scores": {
-        "global": 64.9,
-        "code": 69.4,
-        "agents": 63.6,
+        "global": 64.8,
+        "code": 69.3,
+        "agents": 63.4,
         "chat": 1490
       },
       "effort": "xhigh",
       "url": "https://www.benchleader.com/models/gemini-4-hydrogen",
       "details": {
         "reasoning": 70.1,
-        "math": 69.7,
-        "knowledge": 70.3,
+        "math": 69.4,
+        "knowledge": 70.2,
         "indexCi": 1.6,
-        "speed": 158.0,
-        "firstAnswer": 50.7,
+        "speed": 175.0,
+        "firstAnswer": 43.5,
         "priceIn": 1.5,
         "priceOut": 7.5
-      }
-    },
-    {
-      "id": "gpt-6-2-sol",
-      "name": "GPT-6.2 Sol",
-      "lab": "OpenAI",
-      "open": false,
-      "price": 4.0,
-      "scores": {
-        "global": 64.8,
-        "code": 72.7,
-        "agents": 65.7,
-        "chat": null
-      },
-      "effort": "max",
-      "url": "https://www.benchleader.com/models/gpt-6-2-sol",
-      "details": {
-        "reasoning": 69.7,
-        "math": 66.4,
-        "knowledge": 65.6,
-        "indexCi": 2.4,
-        "speed": 67.0,
-        "firstAnswer": 87.7,
-        "priceIn": 2.0,
-        "priceOut": 10.0
       }
     },
     {
@@ -428,11 +428,11 @@
       "url": "https://www.benchleader.com/models/claude-opus-5",
       "details": {
         "reasoning": 65.2,
-        "math": 69.4,
+        "math": 69.3,
         "knowledge": 64.7,
         "indexCi": 1.9,
-        "speed": 76.0,
-        "firstAnswer": 29.0,
+        "speed": 81.0,
+        "firstAnswer": 38.5,
         "priceIn": 5.0,
         "priceOut": 25.0
       }
@@ -452,12 +452,12 @@
       "effort": "xhigh",
       "url": "https://www.benchleader.com/models/gpt-5-5",
       "details": {
-        "reasoning": 67.2,
-        "math": 69.0,
-        "knowledge": 63.4,
+        "reasoning": 66.9,
+        "math": 68.9,
+        "knowledge": 63.3,
         "indexCi": 3.9,
-        "speed": 56.0,
-        "firstAnswer": 28.2,
+        "speed": 82.0,
+        "firstAnswer": 35.0,
         "priceIn": 5.0,
         "priceOut": 30.0
       }
@@ -469,20 +469,20 @@
       "open": false,
       "price": 4.0,
       "scores": {
-        "global": 63.6,
-        "code": 69.2,
+        "global": 63.7,
+        "code": 69.3,
         "agents": 70.4,
         "chat": 1473
       },
       "effort": "max",
       "url": "https://www.benchleader.com/models/claude-sonnet-5-5",
       "details": {
-        "reasoning": 66.7,
-        "math": 70.7,
-        "knowledge": 56.7,
+        "reasoning": 66.8,
+        "math": 70.5,
+        "knowledge": 56.8,
         "indexCi": 2.4,
         "speed": 153.0,
-        "firstAnswer": 249.5,
+        "firstAnswer": 254.6,
         "priceIn": 2.0,
         "priceOut": 10.0
       }
@@ -502,12 +502,12 @@
       "effort": "xhigh",
       "url": "https://www.benchleader.com/models/gpt-5-4",
       "details": {
-        "reasoning": 65.6,
+        "reasoning": 65.4,
         "math": 64.6,
         "knowledge": 59.8,
         "indexCi": 2.6,
-        "speed": 80.0,
-        "firstAnswer": 83.7,
+        "speed": 85.0,
+        "firstAnswer": 89.7,
         "priceIn": 2.5,
         "priceOut": 15.0
       }
@@ -520,19 +520,19 @@
       "price": 2.0,
       "scores": {
         "global": 63.4,
-        "code": 68.3,
+        "code": 68.2,
         "agents": 63.1,
         "chat": 1474
       },
       "effort": "max",
       "url": "https://www.benchleader.com/models/gpt-6-1-terra",
       "details": {
-        "reasoning": 67.2,
-        "math": 69.2,
+        "reasoning": 67.3,
+        "math": 69.0,
         "knowledge": 60.7,
         "indexCi": 1.6,
-        "speed": 71.0,
-        "firstAnswer": 147.0,
+        "speed": 66.0,
+        "firstAnswer": 173.3,
         "priceIn": 1.0,
         "priceOut": 5.0
       }
@@ -556,8 +556,8 @@
         "math": null,
         "knowledge": null,
         "indexCi": 6.9,
-        "speed": 104.0,
-        "firstAnswer": 33.1,
+        "speed": 97.0,
+        "firstAnswer": 32.9,
         "priceIn": 1.8,
         "priceOut": 14.0
       }
@@ -581,8 +581,8 @@
         "math": null,
         "knowledge": 74.0,
         "indexCi": 4.3,
-        "speed": 9.0,
-        "firstAnswer": 11.2,
+        "speed": 7.0,
+        "firstAnswer": 11.7,
         "priceIn": 30.0,
         "priceOut": 180.0
       }
@@ -603,38 +603,13 @@
       "url": "https://www.benchleader.com/models/gpt-6-sol",
       "details": {
         "reasoning": 64.7,
-        "math": 67.6,
+        "math": 67.4,
         "knowledge": 60.0,
-        "indexCi": 2.3,
+        "indexCi": 2.2,
         "speed": 128.0,
-        "firstAnswer": 37.3,
+        "firstAnswer": 36.1,
         "priceIn": 2.0,
         "priceOut": 10.0
-      }
-    },
-    {
-      "id": "claude-opus-4-6",
-      "name": "Claude Opus 4.6",
-      "lab": "Anthropic",
-      "open": false,
-      "price": 10.0,
-      "scores": {
-        "global": 62.5,
-        "code": 62.0,
-        "agents": null,
-        "chat": null
-      },
-      "effort": "high",
-      "url": "https://www.benchleader.com/models/claude-opus-4-6",
-      "details": {
-        "reasoning": 64.4,
-        "math": 63.4,
-        "knowledge": null,
-        "indexCi": 2.6,
-        "speed": 37.0,
-        "firstAnswer": 1.5,
-        "priceIn": 5.0,
-        "priceOut": 25.0
       }
     },
     {
@@ -652,14 +627,39 @@
       "effort": "high",
       "url": "https://www.benchleader.com/models/gemini-3-5-flash",
       "details": {
-        "reasoning": 60.2,
-        "math": 57.6,
-        "knowledge": 63.1,
+        "reasoning": 60.1,
+        "math": 57.5,
+        "knowledge": 63.0,
         "indexCi": 2.7,
-        "speed": 168.0,
-        "firstAnswer": 11.8,
+        "speed": 180.0,
+        "firstAnswer": 10.6,
         "priceIn": 1.5,
         "priceOut": 9.0
+      }
+    },
+    {
+      "id": "claude-opus-4-6",
+      "name": "Claude Opus 4.6",
+      "lab": "Anthropic",
+      "open": false,
+      "price": 10.0,
+      "scores": {
+        "global": 62.4,
+        "code": 62.0,
+        "agents": null,
+        "chat": null
+      },
+      "effort": "high",
+      "url": "https://www.benchleader.com/models/claude-opus-4-6",
+      "details": {
+        "reasoning": 64.2,
+        "math": 63.4,
+        "knowledge": null,
+        "indexCi": 2.6,
+        "speed": 38.0,
+        "firstAnswer": 1.4,
+        "priceIn": 5.0,
+        "priceOut": 25.0
       }
     },
     {
@@ -677,12 +677,12 @@
       "effort": "high",
       "url": "https://www.benchleader.com/models/gemini-3-7-flash",
       "details": {
-        "reasoning": 67.3,
-        "math": 62.2,
-        "knowledge": 65.6,
+        "reasoning": 67.2,
+        "math": 62.1,
+        "knowledge": 65.5,
         "indexCi": 3.4,
-        "speed": 102.0,
-        "firstAnswer": 2.2,
+        "speed": 99.0,
+        "firstAnswer": 2.1,
         "priceIn": 0.8,
         "priceOut": 3.8
       }
@@ -692,7 +692,7 @@
       "name": "Qwen3.6 Max",
       "lab": "Alibaba",
       "open": false,
-      "price": 2.9,
+      "price": null,
       "scores": {
         "global": 62.0,
         "code": 55.6,
@@ -702,14 +702,14 @@
       "effort": "not stated",
       "url": "https://www.benchleader.com/models/qwen3-6-max",
       "details": {
-        "reasoning": 60.6,
+        "reasoning": 60.5,
         "math": 64.4,
-        "knowledge": 59.3,
+        "knowledge": 59.2,
         "indexCi": 3.2,
         "speed": null,
         "firstAnswer": null,
-        "priceIn": 1.3,
-        "priceOut": 7.8
+        "priceIn": null,
+        "priceOut": null
       }
     },
     {
@@ -719,20 +719,20 @@
       "open": true,
       "price": 4.0,
       "scores": {
-        "global": 61.7,
+        "global": 61.6,
         "code": 67.8,
-        "agents": 62.4,
+        "agents": 62.1,
         "chat": 1483
       },
       "effort": "max",
       "url": "https://www.benchleader.com/models/kimi-k3-1-pro",
       "details": {
-        "reasoning": 66.9,
-        "math": 65.3,
-        "knowledge": 65.1,
+        "reasoning": 66.8,
+        "math": 65.1,
+        "knowledge": 64.9,
         "indexCi": 2.4,
-        "speed": 34.0,
-        "firstAnswer": 140.7,
+        "speed": 36.0,
+        "firstAnswer": 141.3,
         "priceIn": 2.0,
         "priceOut": 10.0
       }
@@ -754,10 +754,10 @@
       "details": {
         "reasoning": 68.3,
         "math": 66.4,
-        "knowledge": 64.4,
+        "knowledge": 64.3,
         "indexCi": 5.0,
-        "speed": 210.0,
-        "firstAnswer": 9.6,
+        "speed": 195.0,
+        "firstAnswer": 8.7,
         "priceIn": 1.2,
         "priceOut": 4.2
       }
@@ -779,10 +779,10 @@
       "details": {
         "reasoning": 67.9,
         "math": 61.3,
-        "knowledge": 68.2,
+        "knowledge": 67.7,
         "indexCi": 6.0,
-        "speed": 213.0,
-        "firstAnswer": 1.9,
+        "speed": 227.0,
+        "firstAnswer": 1.6,
         "priceIn": 1.2,
         "priceOut": 4.2
       }
@@ -805,9 +805,9 @@
         "reasoning": 54.8,
         "math": null,
         "knowledge": 76.6,
-        "indexCi": 8.4,
-        "speed": 9.0,
-        "firstAnswer": 46.3,
+        "indexCi": 8.5,
+        "speed": null,
+        "firstAnswer": null,
         "priceIn": 15.0,
         "priceOut": 120.0
       }
@@ -831,10 +831,35 @@
         "math": 63.6,
         "knowledge": 57.5,
         "indexCi": 3.6,
-        "speed": 69.0,
-        "firstAnswer": 22.7,
+        "speed": 75.0,
+        "firstAnswer": 37.6,
         "priceIn": 1.0,
         "priceOut": 3.2
+      }
+    },
+    {
+      "id": "glm-5-3-flash",
+      "name": "GLM 5.3 Flash",
+      "lab": "Zhipu AI",
+      "open": true,
+      "price": 0.2,
+      "scores": {
+        "global": 60.1,
+        "code": 61.6,
+        "agents": 49.6,
+        "chat": null
+      },
+      "effort": "not stated",
+      "url": "https://www.benchleader.com/models/glm-5-3-flash",
+      "details": {
+        "reasoning": 66.8,
+        "math": 69.2,
+        "knowledge": null,
+        "indexCi": 5.1,
+        "speed": 73.0,
+        "firstAnswer": 0.8,
+        "priceIn": 0.1,
+        "priceOut": 0.5
       }
     },
     {
@@ -846,21 +871,72 @@
       "scores": {
         "global": 59.9,
         "code": 64.1,
-        "agents": 53.5,
+        "agents": 53.3,
         "chat": null
       },
       "effort": "max",
       "url": "https://www.benchleader.com/models/kimi-k3",
       "details": {
         "reasoning": 58.1,
-        "math": 63.8,
+        "math": 63.7,
         "knowledge": 59.4,
         "indexCi": 3.5,
-        "speed": 39.0,
-        "firstAnswer": 47.9,
+        "speed": 41.0,
+        "firstAnswer": 66.5,
         "priceIn": 3.0,
         "priceOut": 15.0
       }
     }
-  ]
+  ],
+  "changes": {
+    "date": "2026-11-30",
+    "since": "2026-11-24",
+    "items": [
+      {
+        "type": "nouveau",
+        "id": "glm-5-3-flash",
+        "name": "GLM 5.3 Flash"
+      },
+      {
+        "type": "monte",
+        "id": "gpt-6-2-astra",
+        "name": "GPT-6.2 Astra",
+        "category": "global",
+        "from": "A",
+        "to": "S"
+      },
+      {
+        "type": "monte",
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol",
+        "category": "global",
+        "from": "B",
+        "to": "A"
+      },
+      {
+        "type": "monte",
+        "id": "muse-spark-1-2",
+        "name": "Muse Spark 1.2",
+        "category": "global",
+        "from": "C",
+        "to": "B"
+      },
+      {
+        "type": "monte",
+        "id": "muse-spark-1-1",
+        "name": "Muse Spark 1.1",
+        "category": "global",
+        "from": "C",
+        "to": "B"
+      },
+      {
+        "type": "descend",
+        "id": "claude-fable-5",
+        "name": "Claude Fable 5",
+        "category": "code",
+        "from": "A",
+        "to": "B"
+      }
+    ]
+  }
 }
