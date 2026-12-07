@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-07",
   "source": {
     "name": "BenchLeader",
     "url": "https://www.benchleader.com",
@@ -69,47 +69,22 @@
       "open": false,
       "price": 16.0,
       "scores": {
-        "global": 70.5,
-        "code": 75.0,
-        "agents": 77.5,
+        "global": 83.8,
+        "code": 87.5,
+        "agents": 87.3,
         "chat": 1502
       },
-      "effort": "max",
+      "effort": "xhigh",
       "url": "https://www.benchleader.com/models/claude-fable-5-2",
       "details": {
-        "reasoning": 74.4,
-        "math": 72.4,
-        "knowledge": 84.3,
-        "indexCi": 3.2,
-        "speed": 111.0,
-        "firstAnswer": 200.7,
+        "reasoning": 87.3,
+        "math": null,
+        "knowledge": 89.0,
+        "indexCi": 5.7,
+        "speed": 110.0,
+        "firstAnswer": 61.2,
         "priceIn": 8.0,
         "priceOut": 40.0
-      }
-    },
-    {
-      "id": "gemini-4-carbon",
-      "name": "Gemini 4 Carbon",
-      "lab": "Google",
-      "open": false,
-      "price": 4.0,
-      "scores": {
-        "global": 69.4,
-        "code": 73.0,
-        "agents": 71.2,
-        "chat": 1527
-      },
-      "effort": "high",
-      "url": "https://www.benchleader.com/models/gemini-4-carbon",
-      "details": {
-        "reasoning": 72.0,
-        "math": 70.9,
-        "knowledge": 71.3,
-        "indexCi": 1.7,
-        "speed": 62.0,
-        "firstAnswer": 76.1,
-        "priceIn": 2.0,
-        "priceOut": 10.0
       }
     },
     {
@@ -119,22 +94,47 @@
       "open": false,
       "price": 6.0,
       "scores": {
-        "global": 68.9,
-        "code": 75.1,
-        "agents": 70.9,
+        "global": 83.6,
+        "code": 84.5,
+        "agents": 87.6,
         "chat": 1512
       },
       "effort": "xhigh",
       "url": "https://www.benchleader.com/models/gemini-4-neon",
       "details": {
-        "reasoning": 72.0,
-        "math": 71.3,
-        "knowledge": 73.5,
-        "indexCi": 2.2,
-        "speed": 102.0,
-        "firstAnswer": 66.2,
+        "reasoning": 77.8,
+        "math": 76.9,
+        "knowledge": 83.0,
+        "indexCi": 3.9,
+        "speed": 91.0,
+        "firstAnswer": 59.7,
         "priceIn": 3.0,
         "priceOut": 15.0
+      }
+    },
+    {
+      "id": "gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "lab": "Google",
+      "open": false,
+      "price": 8.0,
+      "scores": {
+        "global": 80.5,
+        "code": 79.8,
+        "agents": 88.1,
+        "chat": 1527
+      },
+      "effort": "high",
+      "url": "https://www.benchleader.com/models/gemini-4-carbon",
+      "details": {
+        "reasoning": 77.6,
+        "math": 76.4,
+        "knowledge": 80.9,
+        "indexCi": 3.2,
+        "speed": 58.0,
+        "firstAnswer": 77.8,
+        "priceIn": 4.0,
+        "priceOut": 20.0
       }
     },
     {
@@ -144,20 +144,20 @@
       "open": false,
       "price": 16.0,
       "scores": {
-        "global": 68.5,
-        "code": 73.4,
-        "agents": 67.3,
+        "global": 80.5,
+        "code": 87.1,
+        "agents": 85.2,
         "chat": 1467
       },
-      "effort": "max",
+      "effort": "medium",
       "url": "https://www.benchleader.com/models/gpt-6-2-astra",
       "details": {
-        "reasoning": 73.3,
-        "math": 70.9,
-        "knowledge": 74.1,
-        "indexCi": 2.2,
-        "speed": 42.0,
-        "firstAnswer": 180.1,
+        "reasoning": 79.8,
+        "math": null,
+        "knowledge": 78.8,
+        "indexCi": 3.8,
+        "speed": 40.0,
+        "firstAnswer": 4.5,
         "priceIn": 8.0,
         "priceOut": 40.0
       }
@@ -169,222 +169,22 @@
       "open": false,
       "price": 8.0,
       "scores": {
-        "global": 68.0,
-        "code": 77.8,
-        "agents": 64.7,
+        "global": 79.1,
+        "code": 87.5,
+        "agents": 80.4,
         "chat": 1507
       },
       "effort": "max",
       "url": "https://www.benchleader.com/models/claude-opus-5-5",
       "details": {
-        "reasoning": 70.7,
-        "math": 72.4,
-        "knowledge": 71.2,
-        "indexCi": 3.2,
+        "reasoning": 77.2,
+        "math": 78.5,
+        "knowledge": 80.8,
+        "indexCi": 3.9,
         "speed": 116.0,
-        "firstAnswer": 353.4,
+        "firstAnswer": 312.0,
         "priceIn": 4.0,
         "priceOut": 20.0
-      }
-    },
-    {
-      "id": "gpt-6-astra",
-      "name": "GPT-6 Astra",
-      "lab": "OpenAI",
-      "open": false,
-      "price": 20.0,
-      "scores": {
-        "global": 67.1,
-        "code": 72.5,
-        "agents": 67.0,
-        "chat": null
-      },
-      "effort": "max",
-      "url": "https://www.benchleader.com/models/gpt-6-astra",
-      "details": {
-        "reasoning": 71.7,
-        "math": 70.0,
-        "knowledge": 71.0,
-        "indexCi": 1.9,
-        "speed": 48.0,
-        "firstAnswer": 159.5,
-        "priceIn": 10.0,
-        "priceOut": 50.0
-      }
-    },
-    {
-      "id": "claude-fable-5-1",
-      "name": "Claude Fable 5.1",
-      "lab": "Anthropic",
-      "open": false,
-      "price": 20.0,
-      "scores": {
-        "global": 66.6,
-        "code": 69.2,
-        "agents": 62.4,
-        "chat": null
-      },
-      "effort": "max",
-      "url": "https://www.benchleader.com/models/claude-fable-5-1",
-      "details": {
-        "reasoning": 68.1,
-        "math": 71.6,
-        "knowledge": 68.1,
-        "indexCi": 2.8,
-        "speed": 89.0,
-        "firstAnswer": 137.2,
-        "priceIn": 10.0,
-        "priceOut": 50.0
-      }
-    },
-    {
-      "id": "gpt-6-1-sol",
-      "name": "GPT-6.1 Sol",
-      "lab": "OpenAI",
-      "open": false,
-      "price": 4.0,
-      "scores": {
-        "global": 66.1,
-        "code": 70.2,
-        "agents": 64.2,
-        "chat": null
-      },
-      "effort": "max",
-      "url": "https://www.benchleader.com/models/gpt-6-1-sol",
-      "details": {
-        "reasoning": 70.2,
-        "math": 71.0,
-        "knowledge": 70.3,
-        "indexCi": 1.8,
-        "speed": 51.0,
-        "firstAnswer": 138.3,
-        "priceIn": 2.0,
-        "priceOut": 10.0
-      }
-    },
-    {
-      "id": "gpt-6-2-sol",
-      "name": "GPT-6.2 Sol",
-      "lab": "OpenAI",
-      "open": false,
-      "price": 4.0,
-      "scores": {
-        "global": 66.0,
-        "code": 72.7,
-        "agents": 65.6,
-        "chat": null
-      },
-      "effort": "max",
-      "url": "https://www.benchleader.com/models/gpt-6-2-sol",
-      "details": {
-        "reasoning": 69.4,
-        "math": 69.8,
-        "knowledge": 68.7,
-        "indexCi": 2.0,
-        "speed": 64.0,
-        "firstAnswer": 101.2,
-        "priceIn": 2.0,
-        "priceOut": 10.0
-      }
-    },
-    {
-      "id": "gpt-5-6-sol",
-      "name": "GPT-5.6 Sol",
-      "lab": "OpenAI",
-      "open": false,
-      "price": 8.0,
-      "scores": {
-        "global": 65.2,
-        "code": 65.9,
-        "agents": 68.2,
-        "chat": 1485
-      },
-      "effort": "max",
-      "url": "https://www.benchleader.com/models/gpt-5-6-sol",
-      "details": {
-        "reasoning": 64.4,
-        "math": 69.2,
-        "knowledge": 62.9,
-        "indexCi": 3.1,
-        "speed": 112.0,
-        "firstAnswer": 44.5,
-        "priceIn": 4.0,
-        "priceOut": 20.0
-      }
-    },
-    {
-      "id": "claude-fable-5",
-      "name": "Claude Fable 5",
-      "lab": "Anthropic",
-      "open": false,
-      "price": 20.0,
-      "scores": {
-        "global": 65.0,
-        "code": 69.7,
-        "agents": 66.9,
-        "chat": 1504
-      },
-      "effort": "max",
-      "url": "https://www.benchleader.com/models/claude-fable-5",
-      "details": {
-        "reasoning": 67.0,
-        "math": 70.5,
-        "knowledge": 67.0,
-        "indexCi": 2.8,
-        "speed": 87.0,
-        "firstAnswer": 67.9,
-        "priceIn": 10.0,
-        "priceOut": 50.0
-      }
-    },
-    {
-      "id": "gemini-4-argon",
-      "name": "Gemini 4 Argon",
-      "lab": "Google",
-      "open": false,
-      "price": 4.0,
-      "scores": {
-        "global": 64.9,
-        "code": 66.1,
-        "agents": 59.6,
-        "chat": 1520
-      },
-      "effort": "high",
-      "url": "https://www.benchleader.com/models/gemini-4-argon",
-      "details": {
-        "reasoning": 68.1,
-        "math": 69.3,
-        "knowledge": 66.7,
-        "indexCi": 2.5,
-        "speed": 78.0,
-        "firstAnswer": 37.9,
-        "priceIn": 2.0,
-        "priceOut": 10.0
-      }
-    },
-    {
-      "id": "muse-spark",
-      "name": "Muse Spark",
-      "lab": "Meta",
-      "open": false,
-      "price": null,
-      "scores": {
-        "global": 64.9,
-        "code": 65.1,
-        "agents": 73.5,
-        "chat": null
-      },
-      "effort": "not stated",
-      "url": "https://www.benchleader.com/models/muse-spark",
-      "details": {
-        "reasoning": 67.8,
-        "math": 59.2,
-        "knowledge": 62.5,
-        "indexCi": 3.6,
-        "speed": null,
-        "firstAnswer": null,
-        "priceIn": null,
-        "priceOut": null
       }
     },
     {
@@ -394,72 +194,97 @@
       "open": false,
       "price": 3.0,
       "scores": {
-        "global": 64.8,
-        "code": 69.3,
-        "agents": 63.4,
+        "global": 78.9,
+        "code": 78.9,
+        "agents": 83.7,
         "chat": 1490
       },
       "effort": "xhigh",
       "url": "https://www.benchleader.com/models/gemini-4-hydrogen",
       "details": {
-        "reasoning": 70.1,
-        "math": 69.4,
-        "knowledge": 70.2,
-        "indexCi": 1.6,
-        "speed": 175.0,
-        "firstAnswer": 43.5,
+        "reasoning": 76.5,
+        "math": 74.9,
+        "knowledge": 79.4,
+        "indexCi": 2.7,
+        "speed": 171.0,
+        "firstAnswer": 44.3,
         "priceIn": 1.5,
         "priceOut": 7.5
       }
     },
     {
-      "id": "claude-opus-5",
-      "name": "Claude Opus 5",
-      "lab": "Anthropic",
+      "id": "gpt-6-astra",
+      "name": "GPT-6 Astra",
+      "lab": "OpenAI",
       "open": false,
-      "price": 10.0,
+      "price": 20.0,
       "scores": {
-        "global": 64.6,
-        "code": 66.6,
-        "agents": 62.9,
+        "global": 77.0,
+        "code": 77.1,
+        "agents": 77.7,
         "chat": null
       },
-      "effort": "max",
-      "url": "https://www.benchleader.com/models/claude-opus-5",
+      "effort": "high",
+      "url": "https://www.benchleader.com/models/gpt-6-astra",
       "details": {
-        "reasoning": 65.2,
-        "math": 69.3,
-        "knowledge": 64.7,
-        "indexCi": 1.9,
-        "speed": 81.0,
-        "firstAnswer": 38.5,
-        "priceIn": 5.0,
-        "priceOut": 25.0
+        "reasoning": 81.8,
+        "math": 86.5,
+        "knowledge": 78.7,
+        "indexCi": 3.6,
+        "speed": 47.0,
+        "firstAnswer": 41.6,
+        "priceIn": 10.0,
+        "priceOut": 50.0
       }
     },
     {
-      "id": "gpt-5-5",
-      "name": "GPT-5.5",
+      "id": "gpt-6-2-sol",
+      "name": "GPT-6.2 Sol",
       "lab": "OpenAI",
       "open": false,
-      "price": 11.2,
+      "price": 4.0,
       "scores": {
-        "global": 63.9,
-        "code": 60.6,
-        "agents": 61.7,
+        "global": 77.0,
+        "code": 81.9,
+        "agents": 77.3,
+        "chat": null
+      },
+      "effort": "medium",
+      "url": "https://www.benchleader.com/models/gpt-6-2-sol",
+      "details": {
+        "reasoning": 75.3,
+        "math": null,
+        "knowledge": 73.4,
+        "indexCi": 3.1,
+        "speed": 62.0,
+        "firstAnswer": 3.4,
+        "priceIn": 2.0,
+        "priceOut": 10.0
+      }
+    },
+    {
+      "id": "claude-fable-5-1",
+      "name": "Claude Fable 5.1",
+      "lab": "Anthropic",
+      "open": false,
+      "price": 20.0,
+      "scores": {
+        "global": 76.3,
+        "code": 75.6,
+        "agents": 79.9,
         "chat": null
       },
       "effort": "xhigh",
-      "url": "https://www.benchleader.com/models/gpt-5-5",
+      "url": "https://www.benchleader.com/models/claude-fable-5-1",
       "details": {
-        "reasoning": 66.9,
-        "math": 68.9,
-        "knowledge": 63.3,
-        "indexCi": 3.9,
+        "reasoning": 78.6,
+        "math": null,
+        "knowledge": 80.7,
+        "indexCi": 2.5,
         "speed": 82.0,
-        "firstAnswer": 35.0,
-        "priceIn": 5.0,
-        "priceOut": 30.0
+        "firstAnswer": 54.7,
+        "priceIn": 10.0,
+        "priceOut": 50.0
       }
     },
     {
@@ -469,47 +294,97 @@
       "open": false,
       "price": 4.0,
       "scores": {
-        "global": 63.7,
-        "code": 69.3,
-        "agents": 70.4,
+        "global": 75.4,
+        "code": 80.0,
+        "agents": 85.8,
         "chat": 1473
       },
       "effort": "max",
       "url": "https://www.benchleader.com/models/claude-sonnet-5-5",
       "details": {
-        "reasoning": 66.8,
-        "math": 70.5,
-        "knowledge": 56.8,
-        "indexCi": 2.4,
-        "speed": 153.0,
-        "firstAnswer": 254.6,
+        "reasoning": 72.8,
+        "math": 76.7,
+        "knowledge": 66.4,
+        "indexCi": 3.6,
+        "speed": 142.0,
+        "firstAnswer": 256.1,
         "priceIn": 2.0,
         "priceOut": 10.0
       }
     },
     {
-      "id": "gpt-5-4",
-      "name": "GPT-5.4",
+      "id": "gpt-6-1-sol",
+      "name": "GPT-6.1 Sol",
       "lab": "OpenAI",
       "open": false,
-      "price": 5.6,
+      "price": 4.0,
       "scores": {
-        "global": 63.5,
-        "code": 64.7,
-        "agents": 62.9,
+        "global": 74.7,
+        "code": 78.3,
+        "agents": 79.7,
         "chat": null
       },
-      "effort": "xhigh",
-      "url": "https://www.benchleader.com/models/gpt-5-4",
+      "effort": "max",
+      "url": "https://www.benchleader.com/models/gpt-6-1-sol",
       "details": {
-        "reasoning": 65.4,
-        "math": 64.6,
-        "knowledge": 59.8,
-        "indexCi": 2.6,
-        "speed": 85.0,
-        "firstAnswer": 89.7,
-        "priceIn": 2.5,
-        "priceOut": 15.0
+        "reasoning": 76.7,
+        "math": 73.8,
+        "knowledge": 79.9,
+        "indexCi": 3.3,
+        "speed": 52.0,
+        "firstAnswer": 154.3,
+        "priceIn": 2.0,
+        "priceOut": 10.0
+      }
+    },
+    {
+      "id": "gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "lab": "Google",
+      "open": false,
+      "price": 8.0,
+      "scores": {
+        "global": 73.5,
+        "code": 74.0,
+        "agents": 74.3,
+        "chat": 1520
+      },
+      "effort": "high",
+      "url": "https://www.benchleader.com/models/gemini-4-argon",
+      "details": {
+        "reasoning": 73.6,
+        "math": 72.1,
+        "knowledge": 74.7,
+        "indexCi": 2.9,
+        "speed": 69.0,
+        "firstAnswer": 45.6,
+        "priceIn": 4.0,
+        "priceOut": 20.0
+      }
+    },
+    {
+      "id": "muse-wonder-full",
+      "name": "Muse Wonder Full",
+      "lab": "Meta",
+      "open": false,
+      "price": null,
+      "scores": {
+        "global": 73.0,
+        "code": 79.0,
+        "agents": 75.6,
+        "chat": null
+      },
+      "effort": "max",
+      "url": "https://www.benchleader.com/models/muse-wonder-full",
+      "details": {
+        "reasoning": 74.8,
+        "math": null,
+        "knowledge": 68.7,
+        "indexCi": 3.5,
+        "speed": null,
+        "firstAnswer": null,
+        "priceIn": null,
+        "priceOut": null
       }
     },
     {
@@ -519,347 +394,47 @@
       "open": false,
       "price": 2.0,
       "scores": {
-        "global": 63.4,
-        "code": 68.2,
-        "agents": 63.1,
+        "global": 71.7,
+        "code": 75.5,
+        "agents": 78.7,
         "chat": 1474
       },
       "effort": "max",
       "url": "https://www.benchleader.com/models/gpt-6-1-terra",
       "details": {
-        "reasoning": 67.3,
-        "math": 69.0,
-        "knowledge": 60.7,
-        "indexCi": 1.6,
-        "speed": 66.0,
-        "firstAnswer": 173.3,
+        "reasoning": 71.8,
+        "math": 71.8,
+        "knowledge": 70.3,
+        "indexCi": 3.2,
+        "speed": 60.0,
+        "firstAnswer": 208.5,
         "priceIn": 1.0,
         "priceOut": 5.0
       }
     },
     {
-      "id": "gpt-5-3-codex",
-      "name": "GPT-5.3-Codex",
-      "lab": "OpenAI",
-      "open": false,
-      "price": 4.8,
-      "scores": {
-        "global": 62.9,
-        "code": 61.3,
-        "agents": 80.2,
-        "chat": null
-      },
-      "effort": "xhigh",
-      "url": "https://www.benchleader.com/models/gpt-5-3-codex",
-      "details": {
-        "reasoning": null,
-        "math": null,
-        "knowledge": null,
-        "indexCi": 6.9,
-        "speed": 97.0,
-        "firstAnswer": 32.9,
-        "priceIn": 1.8,
-        "priceOut": 14.0
-      }
-    },
-    {
-      "id": "gpt-5-4-pro",
-      "name": "GPT-5.4 Pro",
-      "lab": "OpenAI",
-      "open": false,
-      "price": 67.5,
-      "scores": {
-        "global": 62.7,
-        "code": null,
-        "agents": null,
-        "chat": null
-      },
-      "effort": "not stated",
-      "url": "https://www.benchleader.com/models/gpt-5-4-pro",
-      "details": {
-        "reasoning": 70.4,
-        "math": null,
-        "knowledge": 74.0,
-        "indexCi": 4.3,
-        "speed": 7.0,
-        "firstAnswer": 11.7,
-        "priceIn": 30.0,
-        "priceOut": 180.0
-      }
-    },
-    {
-      "id": "gpt-6-sol",
-      "name": "GPT-6 Sol",
-      "lab": "OpenAI",
-      "open": false,
-      "price": 4.0,
-      "scores": {
-        "global": 62.5,
-        "code": 65.6,
-        "agents": 61.0,
-        "chat": null
-      },
-      "effort": "max",
-      "url": "https://www.benchleader.com/models/gpt-6-sol",
-      "details": {
-        "reasoning": 64.7,
-        "math": 67.4,
-        "knowledge": 60.0,
-        "indexCi": 2.2,
-        "speed": 128.0,
-        "firstAnswer": 36.1,
-        "priceIn": 2.0,
-        "priceOut": 10.0
-      }
-    },
-    {
-      "id": "gemini-3-5-flash",
-      "name": "Gemini 3.5 Flash",
-      "lab": "Google",
-      "open": false,
-      "price": 3.4,
-      "scores": {
-        "global": 62.4,
-        "code": 59.3,
-        "agents": 62.8,
-        "chat": null
-      },
-      "effort": "high",
-      "url": "https://www.benchleader.com/models/gemini-3-5-flash",
-      "details": {
-        "reasoning": 60.1,
-        "math": 57.5,
-        "knowledge": 63.0,
-        "indexCi": 2.7,
-        "speed": 180.0,
-        "firstAnswer": 10.6,
-        "priceIn": 1.5,
-        "priceOut": 9.0
-      }
-    },
-    {
-      "id": "claude-opus-4-6",
-      "name": "Claude Opus 4.6",
-      "lab": "Anthropic",
-      "open": false,
-      "price": 10.0,
-      "scores": {
-        "global": 62.4,
-        "code": 62.0,
-        "agents": null,
-        "chat": null
-      },
-      "effort": "high",
-      "url": "https://www.benchleader.com/models/claude-opus-4-6",
-      "details": {
-        "reasoning": 64.2,
-        "math": 63.4,
-        "knowledge": null,
-        "indexCi": 2.6,
-        "speed": 38.0,
-        "firstAnswer": 1.4,
-        "priceIn": 5.0,
-        "priceOut": 25.0
-      }
-    },
-    {
-      "id": "gemini-3-7-flash",
-      "name": "Gemini 3.7 Flash",
-      "lab": "Google",
-      "open": false,
-      "price": 1.5,
-      "scores": {
-        "global": 62.0,
-        "code": 62.2,
-        "agents": 49.4,
-        "chat": null
-      },
-      "effort": "high",
-      "url": "https://www.benchleader.com/models/gemini-3-7-flash",
-      "details": {
-        "reasoning": 67.2,
-        "math": 62.1,
-        "knowledge": 65.5,
-        "indexCi": 3.4,
-        "speed": 99.0,
-        "firstAnswer": 2.1,
-        "priceIn": 0.8,
-        "priceOut": 3.8
-      }
-    },
-    {
-      "id": "qwen3-6-max",
-      "name": "Qwen3.6 Max",
+      "id": "qwen4",
+      "name": "Qwen4 Max",
       "lab": "Alibaba",
       "open": false,
-      "price": null,
+      "price": 2.1,
       "scores": {
-        "global": 62.0,
-        "code": 55.6,
-        "agents": 72.2,
-        "chat": null
-      },
-      "effort": "not stated",
-      "url": "https://www.benchleader.com/models/qwen3-6-max",
-      "details": {
-        "reasoning": 60.5,
-        "math": 64.4,
-        "knowledge": 59.2,
-        "indexCi": 3.2,
-        "speed": null,
-        "firstAnswer": null,
-        "priceIn": null,
-        "priceOut": null
-      }
-    },
-    {
-      "id": "kimi-k3-1-pro",
-      "name": "Kimi K3.1 Pro",
-      "lab": "Moonshot AI",
-      "open": true,
-      "price": 4.0,
-      "scores": {
-        "global": 61.6,
-        "code": 67.8,
-        "agents": 62.1,
-        "chat": 1483
-      },
-      "effort": "max",
-      "url": "https://www.benchleader.com/models/kimi-k3-1-pro",
-      "details": {
-        "reasoning": 66.8,
-        "math": 65.1,
-        "knowledge": 64.9,
-        "indexCi": 2.4,
-        "speed": 36.0,
-        "firstAnswer": 141.3,
-        "priceIn": 2.0,
-        "priceOut": 10.0
-      }
-    },
-    {
-      "id": "muse-spark-1-2",
-      "name": "Muse Spark 1.2",
-      "lab": "Meta",
-      "open": false,
-      "price": 2.0,
-      "scores": {
-        "global": 61.5,
-        "code": 54.6,
-        "agents": 55.0,
+        "global": 71.7,
+        "code": 83.0,
+        "agents": 72.9,
         "chat": null
       },
       "effort": "xhigh",
-      "url": "https://www.benchleader.com/models/muse-spark-1-2",
+      "url": "https://www.benchleader.com/models/qwen4",
       "details": {
-        "reasoning": 68.3,
-        "math": 66.4,
-        "knowledge": 64.3,
-        "indexCi": 5.0,
-        "speed": 195.0,
-        "firstAnswer": 8.7,
-        "priceIn": 1.2,
+        "reasoning": 63.1,
+        "math": 68.4,
+        "knowledge": 67.2,
+        "indexCi": 3.9,
+        "speed": 94.0,
+        "firstAnswer": 65.5,
+        "priceIn": 1.4,
         "priceOut": 4.2
-      }
-    },
-    {
-      "id": "muse-spark-1-1",
-      "name": "Muse Spark 1.1",
-      "lab": "Meta",
-      "open": false,
-      "price": 2.0,
-      "scores": {
-        "global": 61.5,
-        "code": 65.6,
-        "agents": 50.2,
-        "chat": null
-      },
-      "effort": "not stated",
-      "url": "https://www.benchleader.com/models/muse-spark-1-1",
-      "details": {
-        "reasoning": 67.9,
-        "math": 61.3,
-        "knowledge": 67.7,
-        "indexCi": 6.0,
-        "speed": 227.0,
-        "firstAnswer": 1.6,
-        "priceIn": 1.2,
-        "priceOut": 4.2
-      }
-    },
-    {
-      "id": "gpt-5-pro",
-      "name": "GPT-5 Pro",
-      "lab": "OpenAI",
-      "open": false,
-      "price": 41.2,
-      "scores": {
-        "global": 61.3,
-        "code": null,
-        "agents": null,
-        "chat": null
-      },
-      "effort": "not stated",
-      "url": "https://www.benchleader.com/models/gpt-5-pro",
-      "details": {
-        "reasoning": 54.8,
-        "math": null,
-        "knowledge": 76.6,
-        "indexCi": 8.5,
-        "speed": null,
-        "firstAnswer": null,
-        "priceIn": 15.0,
-        "priceOut": 120.0
-      }
-    },
-    {
-      "id": "glm-5",
-      "name": "GLM-5",
-      "lab": "Zhipu AI",
-      "open": true,
-      "price": 1.6,
-      "scores": {
-        "global": 60.3,
-        "code": 59.2,
-        "agents": 58.0,
-        "chat": null
-      },
-      "effort": "thinking",
-      "url": "https://www.benchleader.com/models/glm-5",
-      "details": {
-        "reasoning": 68.2,
-        "math": 63.6,
-        "knowledge": 57.5,
-        "indexCi": 3.6,
-        "speed": 75.0,
-        "firstAnswer": 37.6,
-        "priceIn": 1.0,
-        "priceOut": 3.2
-      }
-    },
-    {
-      "id": "glm-5-3-flash",
-      "name": "GLM 5.3 Flash",
-      "lab": "Zhipu AI",
-      "open": true,
-      "price": 0.2,
-      "scores": {
-        "global": 60.1,
-        "code": 61.6,
-        "agents": 49.6,
-        "chat": null
-      },
-      "effort": "not stated",
-      "url": "https://www.benchleader.com/models/glm-5-3-flash",
-      "details": {
-        "reasoning": 66.8,
-        "math": 69.2,
-        "knowledge": null,
-        "indexCi": 5.1,
-        "speed": 73.0,
-        "firstAnswer": 0.8,
-        "priceIn": 0.1,
-        "priceOut": 0.5
       }
     },
     {
@@ -869,63 +444,841 @@
       "open": true,
       "price": 6.0,
       "scores": {
-        "global": 59.9,
-        "code": 64.1,
-        "agents": 53.3,
+        "global": 71.6,
+        "code": 70.4,
+        "agents": 64.5,
+        "chat": null
+      },
+      "effort": "not stated",
+      "url": "https://www.benchleader.com/models/kimi-k3",
+      "details": {
+        "reasoning": null,
+        "math": 80.2,
+        "knowledge": 64.9,
+        "indexCi": 5.3,
+        "speed": 69.0,
+        "firstAnswer": 0.8,
+        "priceIn": 3.0,
+        "priceOut": 15.0
+      }
+    },
+    {
+      "id": "kimi-k3-1-pro",
+      "name": "Kimi K3.1 Pro",
+      "lab": "Moonshot AI",
+      "open": true,
+      "price": 4.0,
+      "scores": {
+        "global": 70.3,
+        "code": 74.2,
+        "agents": 77.9,
+        "chat": 1483
+      },
+      "effort": "max",
+      "url": "https://www.benchleader.com/models/kimi-k3-1-pro",
+      "details": {
+        "reasoning": 63.5,
+        "math": 67.9,
+        "knowledge": 73.4,
+        "indexCi": 3.1,
+        "speed": 33.0,
+        "firstAnswer": 163.1,
+        "priceIn": 2.0,
+        "priceOut": 10.0
+      }
+    },
+    {
+      "id": "claude-opus-5",
+      "name": "Claude Opus 5",
+      "lab": "Anthropic",
+      "open": false,
+      "price": 10.0,
+      "scores": {
+        "global": 70.1,
+        "code": 72.4,
+        "agents": 74.7,
         "chat": null
       },
       "effort": "max",
-      "url": "https://www.benchleader.com/models/kimi-k3",
+      "url": "https://www.benchleader.com/models/claude-opus-5",
       "details": {
-        "reasoning": 58.1,
-        "math": 63.7,
-        "knowledge": 59.4,
+        "reasoning": 70.8,
+        "math": 72.9,
+        "knowledge": 69.7,
+        "indexCi": 2.2,
+        "speed": 76.0,
+        "firstAnswer": 55.3,
+        "priceIn": 5.0,
+        "priceOut": 25.0
+      }
+    },
+    {
+      "id": "gpt-5-6-sol",
+      "name": "GPT-5.6 Sol",
+      "lab": "OpenAI",
+      "open": false,
+      "price": 11.2,
+      "scores": {
+        "global": 70.1,
+        "code": 69.4,
+        "agents": 76.2,
+        "chat": 1485
+      },
+      "effort": "max",
+      "url": "https://www.benchleader.com/models/gpt-5-6-sol",
+      "details": {
+        "reasoning": 71.1,
+        "math": 75.4,
+        "knowledge": 66.3,
+        "indexCi": 3.1,
+        "speed": 104.0,
+        "firstAnswer": 52.2,
+        "priceIn": 5.0,
+        "priceOut": 30.0
+      }
+    },
+    {
+      "id": "minimax-m4",
+      "name": "MiniMax M4",
+      "lab": "MiniMax",
+      "open": false,
+      "price": 1.4,
+      "scores": {
+        "global": 70.0,
+        "code": 73.2,
+        "agents": 75.0,
+        "chat": null
+      },
+      "effort": "not stated",
+      "url": "https://www.benchleader.com/models/minimax-m4",
+      "details": {
+        "reasoning": 70.6,
+        "math": null,
+        "knowledge": 64.2,
+        "indexCi": 3.0,
+        "speed": 140.0,
+        "firstAnswer": 68.5,
+        "priceIn": 0.8,
+        "priceOut": 3.1
+      }
+    },
+    {
+      "id": "claude-fable-5",
+      "name": "Claude Fable 5",
+      "lab": "Anthropic",
+      "open": false,
+      "price": 20.0,
+      "scores": {
+        "global": 69.3,
+        "code": 71.4,
+        "agents": 73.0,
+        "chat": 1504
+      },
+      "effort": "high",
+      "url": "https://www.benchleader.com/models/claude-fable-5",
+      "details": {
+        "reasoning": 67.4,
+        "math": 66.7,
+        "knowledge": null,
+        "indexCi": 2.9,
+        "speed": 42.0,
+        "firstAnswer": 3.4,
+        "priceIn": 10.0,
+        "priceOut": 50.0
+      }
+    },
+    {
+      "id": "gpt-5-4-pro",
+      "name": "GPT-5.4 Pro",
+      "lab": "OpenAI",
+      "open": false,
+      "price": 67.5,
+      "scores": {
+        "global": 69.2,
+        "code": null,
+        "agents": null,
+        "chat": null
+      },
+      "effort": "xhigh",
+      "url": "https://www.benchleader.com/models/gpt-5-4-pro",
+      "details": {
+        "reasoning": 70.0,
+        "math": 76.4,
+        "knowledge": 61.2,
+        "indexCi": 6.4,
+        "speed": 7.0,
+        "firstAnswer": 7.6,
+        "priceIn": 30.0,
+        "priceOut": 180.0
+      }
+    },
+    {
+      "id": "muse-wonder",
+      "name": "Muse Wonder",
+      "lab": "Meta",
+      "open": false,
+      "price": 8.0,
+      "scores": {
+        "global": 69.2,
+        "code": 70.4,
+        "agents": 68.8,
+        "chat": null
+      },
+      "effort": "max",
+      "url": "https://www.benchleader.com/models/muse-wonder",
+      "details": {
+        "reasoning": 69.1,
+        "math": 69.6,
+        "knowledge": 68.7,
+        "indexCi": 1.6,
+        "speed": 83.0,
+        "firstAnswer": 29.2,
+        "priceIn": 4.0,
+        "priceOut": 20.0
+      }
+    },
+    {
+      "id": "gemini-3-7-flash",
+      "name": "Gemini 3.7 Flash",
+      "lab": "Google",
+      "open": false,
+      "price": 1.5,
+      "scores": {
+        "global": 69.1,
+        "code": 73.8,
+        "agents": 66.5,
+        "chat": null
+      },
+      "effort": "medium",
+      "url": "https://www.benchleader.com/models/gemini-3-7-flash",
+      "details": {
+        "reasoning": 68.2,
+        "math": null,
+        "knowledge": null,
+        "indexCi": 2.0,
+        "speed": 88.0,
+        "firstAnswer": 2.2,
+        "priceIn": 0.8,
+        "priceOut": 3.8
+      }
+    },
+    {
+      "id": "grok-4-6",
+      "name": "Grok 4.6",
+      "lab": "SpaceXAI",
+      "open": false,
+      "price": 3.0,
+      "scores": {
+        "global": 69.1,
+        "code": 68.2,
+        "agents": 75.7,
+        "chat": null
+      },
+      "effort": "medium",
+      "url": "https://www.benchleader.com/models/grok-4-6",
+      "details": {
+        "reasoning": 66.9,
+        "math": null,
+        "knowledge": null,
+        "indexCi": 3.1,
+        "speed": 85.0,
+        "firstAnswer": 21.2,
+        "priceIn": 2.0,
+        "priceOut": 6.0
+      }
+    },
+    {
+      "id": "gpt-6-sol",
+      "name": "GPT-6 Sol",
+      "lab": "OpenAI",
+      "open": false,
+      "price": 4.0,
+      "scores": {
+        "global": 69.0,
+        "code": 73.9,
+        "agents": 75.2,
+        "chat": null
+      },
+      "effort": "max",
+      "url": "https://www.benchleader.com/models/gpt-6-sol",
+      "details": {
+        "reasoning": 71.1,
+        "math": 70.2,
+        "knowledge": 69.5,
+        "indexCi": 2.8,
+        "speed": 121.0,
+        "firstAnswer": 40.9,
+        "priceIn": 2.0,
+        "priceOut": 10.0
+      }
+    },
+    {
+      "id": "gpt-5-5",
+      "name": "GPT-5.5",
+      "lab": "OpenAI",
+      "open": false,
+      "price": 11.2,
+      "scores": {
+        "global": 68.4,
+        "code": 64.2,
+        "agents": 66.5,
+        "chat": null
+      },
+      "effort": "xhigh",
+      "url": "https://www.benchleader.com/models/gpt-5-5",
+      "details": {
+        "reasoning": 74.9,
+        "math": 75.5,
+        "knowledge": 64.9,
+        "indexCi": 3.3,
+        "speed": 78.0,
+        "firstAnswer": 29.2,
+        "priceIn": 5.0,
+        "priceOut": 30.0
+      }
+    },
+    {
+      "id": "gemini-3-8-flash",
+      "name": "Gemini 3.8 Flash",
+      "lab": "Google",
+      "open": false,
+      "price": 1.5,
+      "scores": {
+        "global": 68.4,
+        "code": 61.3,
+        "agents": 77.2,
+        "chat": null
+      },
+      "effort": "medium",
+      "url": "https://www.benchleader.com/models/gemini-3-8-flash",
+      "details": {
+        "reasoning": 67.1,
+        "math": null,
+        "knowledge": 68.0,
         "indexCi": 3.5,
-        "speed": 41.0,
-        "firstAnswer": 66.5,
-        "priceIn": 3.0,
-        "priceOut": 15.0
+        "speed": 105.0,
+        "firstAnswer": 8.1,
+        "priceIn": 0.8,
+        "priceOut": 3.8
+      }
+    },
+    {
+      "id": "muse-spark-1-3",
+      "name": "Muse Spark 1.3",
+      "lab": "Meta",
+      "open": false,
+      "price": 2.0,
+      "scores": {
+        "global": 68.0,
+        "code": 67.8,
+        "agents": 72.1,
+        "chat": null
+      },
+      "effort": "max",
+      "url": "https://www.benchleader.com/models/muse-spark-1-3",
+      "details": {
+        "reasoning": 66.6,
+        "math": 66.5,
+        "knowledge": 67.3,
+        "indexCi": 2.2,
+        "speed": 109.0,
+        "firstAnswer": 31.1,
+        "priceIn": 1.2,
+        "priceOut": 4.2
+      }
+    },
+    {
+      "id": "gpt-5-3-codex",
+      "name": "GPT-5.3-Codex",
+      "lab": "OpenAI",
+      "open": false,
+      "price": 4.8,
+      "scores": {
+        "global": 67.7,
+        "code": 64.0,
+        "agents": 75.3,
+        "chat": null
+      },
+      "effort": "xhigh",
+      "url": "https://www.benchleader.com/models/gpt-5-3-codex",
+      "details": {
+        "reasoning": null,
+        "math": null,
+        "knowledge": null,
+        "indexCi": 3.3,
+        "speed": 82.0,
+        "firstAnswer": 45.0,
+        "priceIn": 1.8,
+        "priceOut": 14.0
+      }
+    },
+    {
+      "id": "hy4",
+      "name": "Hy4",
+      "lab": "Tencent",
+      "open": true,
+      "price": 1.3,
+      "scores": {
+        "global": 67.6,
+        "code": 72.8,
+        "agents": 75.3,
+        "chat": null
+      },
+      "effort": "not stated",
+      "url": "https://www.benchleader.com/models/hy4",
+      "details": {
+        "reasoning": 63.5,
+        "math": null,
+        "knowledge": 58.6,
+        "indexCi": 6.7,
+        "speed": 98.0,
+        "firstAnswer": 102.8,
+        "priceIn": 0.8,
+        "priceOut": 2.5
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash",
+      "name": "DeepSeek V4.1 Flash",
+      "lab": "DeepSeek",
+      "open": true,
+      "price": 0.5,
+      "scores": {
+        "global": 67.0,
+        "code": 68.3,
+        "agents": 70.7,
+        "chat": null
+      },
+      "effort": "high",
+      "url": "https://www.benchleader.com/models/deepseek-v4-1-flash",
+      "details": {
+        "reasoning": 65.3,
+        "math": null,
+        "knowledge": 56.5,
+        "indexCi": 5.1,
+        "speed": 141.0,
+        "firstAnswer": 0.4,
+        "priceIn": 0.3,
+        "priceOut": 1.2
       }
     }
   ],
   "changes": {
-    "date": "2026-11-30",
-    "since": "2026-11-24",
+    "date": "2026-12-07",
+    "since": "2026-11-30",
     "items": [
       {
         "type": "nouveau",
+        "id": "muse-wonder-full",
+        "name": "Muse Wonder Full"
+      },
+      {
+        "type": "nouveau",
+        "id": "qwen4",
+        "name": "Qwen4 Max"
+      },
+      {
+        "type": "nouveau",
+        "id": "minimax-m4",
+        "name": "MiniMax M4"
+      },
+      {
+        "type": "nouveau",
+        "id": "muse-wonder",
+        "name": "Muse Wonder"
+      },
+      {
+        "type": "nouveau",
+        "id": "grok-4-6",
+        "name": "Grok 4.6"
+      },
+      {
+        "type": "nouveau",
+        "id": "gemini-3-8-flash",
+        "name": "Gemini 3.8 Flash"
+      },
+      {
+        "type": "nouveau",
+        "id": "muse-spark-1-3",
+        "name": "Muse Spark 1.3"
+      },
+      {
+        "type": "nouveau",
+        "id": "hy4",
+        "name": "Hy4"
+      },
+      {
+        "type": "nouveau",
+        "id": "deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash"
+      },
+      {
+        "type": "retire",
+        "id": "muse-spark",
+        "name": "Muse Spark"
+      },
+      {
+        "type": "retire",
+        "id": "gpt-5-4",
+        "name": "GPT-5.4"
+      },
+      {
+        "type": "retire",
+        "id": "gemini-3-5-flash",
+        "name": "Gemini 3.5 Flash"
+      },
+      {
+        "type": "retire",
+        "id": "claude-opus-4-6",
+        "name": "Claude Opus 4.6"
+      },
+      {
+        "type": "retire",
+        "id": "qwen3-6-max",
+        "name": "Qwen3.6 Max"
+      },
+      {
+        "type": "retire",
+        "id": "muse-spark-1-2",
+        "name": "Muse Spark 1.2"
+      },
+      {
+        "type": "retire",
+        "id": "muse-spark-1-1",
+        "name": "Muse Spark 1.1"
+      },
+      {
+        "type": "retire",
+        "id": "gpt-5-pro",
+        "name": "GPT-5 Pro"
+      },
+      {
+        "type": "retire",
+        "id": "glm-5",
+        "name": "GLM-5"
+      },
+      {
+        "type": "retire",
         "id": "glm-5-3-flash",
         "name": "GLM 5.3 Flash"
       },
       {
-        "type": "monte",
+        "type": "descend",
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "category": "global",
+        "from": "S",
+        "to": "A"
+      },
+      {
+        "type": "descend",
         "id": "gpt-6-2-astra",
         "name": "GPT-6.2 Astra",
         "category": "global",
-        "from": "A",
-        "to": "S"
+        "from": "S",
+        "to": "A"
       },
       {
         "type": "monte",
-        "id": "gpt-6-2-sol",
-        "name": "GPT-6.2 Sol",
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen",
         "category": "global",
         "from": "B",
         "to": "A"
       },
       {
-        "type": "monte",
-        "id": "muse-spark-1-2",
-        "name": "Muse Spark 1.2",
+        "type": "descend",
+        "id": "gpt-6-astra",
+        "name": "GPT-6 Astra",
         "category": "global",
+        "from": "A",
+        "to": "B"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol",
+        "category": "global",
+        "from": "A",
+        "to": "B"
+      },
+      {
+        "type": "descend",
+        "id": "claude-fable-5-1",
+        "name": "Claude Fable 5.1",
+        "category": "global",
+        "from": "A",
+        "to": "B"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-6-1-sol",
+        "name": "GPT-6.1 Sol",
+        "category": "global",
+        "from": "A",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "gemini-4-argon",
+        "name": "Gemini 4 Argon",
+        "category": "global",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-6-1-terra",
+        "name": "GPT-6.1 Terra",
+        "category": "global",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro",
+        "category": "global",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5",
+        "category": "global",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-5-6-sol",
+        "name": "GPT-5.6 Sol",
+        "category": "global",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "claude-fable-5",
+        "name": "Claude Fable 5",
+        "category": "global",
+        "from": "B",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-5-4-pro",
+        "name": "GPT-5.4 Pro",
+        "category": "global",
+        "from": "B",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gemini-3-7-flash",
+        "name": "Gemini 3.7 Flash",
+        "category": "global",
+        "from": "B",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-6-sol",
+        "name": "GPT-6 Sol",
+        "category": "global",
+        "from": "B",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-5-5",
+        "name": "GPT-5.5",
+        "category": "global",
+        "from": "B",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-5-3-codex",
+        "name": "GPT-5.3-Codex",
+        "category": "global",
+        "from": "B",
+        "to": "D"
+      },
+      {
+        "type": "monte",
+        "id": "gpt-6-2-astra",
+        "name": "GPT-6.2 Astra",
+        "category": "code",
+        "from": "A",
+        "to": "S"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-6-astra",
+        "name": "GPT-6 Astra",
+        "category": "code",
+        "from": "A",
+        "to": "B"
+      },
+      {
+        "type": "monte",
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5",
+        "category": "code",
+        "from": "B",
+        "to": "A"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-6-1-sol",
+        "name": "GPT-6.1 Sol",
+        "category": "code",
+        "from": "A",
+        "to": "B"
+      },
+      {
+        "type": "descend",
+        "id": "kimi-k3",
+        "name": "Kimi K3",
+        "category": "code",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5",
+        "category": "code",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-5-6-sol",
+        "name": "GPT-5.6 Sol",
+        "category": "code",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "claude-fable-5",
+        "name": "Claude Fable 5",
+        "category": "code",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "monte",
+        "id": "gemini-3-7-flash",
+        "name": "Gemini 3.7 Flash",
+        "category": "code",
         "from": "C",
         "to": "B"
       },
       {
         "type": "monte",
-        "id": "muse-spark-1-1",
-        "name": "Muse Spark 1.1",
-        "category": "global",
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "category": "agents",
+        "from": "B",
+        "to": "S"
+      },
+      {
+        "type": "monte",
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "category": "agents",
+        "from": "B",
+        "to": "S"
+      },
+      {
+        "type": "monte",
+        "id": "gpt-6-2-astra",
+        "name": "GPT-6.2 Astra",
+        "category": "agents",
+        "from": "B",
+        "to": "S"
+      },
+      {
+        "type": "monte",
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "category": "agents",
+        "from": "C",
+        "to": "A"
+      },
+      {
+        "type": "monte",
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "category": "agents",
+        "from": "C",
+        "to": "A"
+      },
+      {
+        "type": "monte",
+        "id": "claude-fable-5-1",
+        "name": "Claude Fable 5.1",
+        "category": "agents",
+        "from": "C",
+        "to": "B"
+      },
+      {
+        "type": "monte",
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5",
+        "category": "agents",
+        "from": "B",
+        "to": "S"
+      },
+      {
+        "type": "monte",
+        "id": "gpt-6-1-sol",
+        "name": "GPT-6.1 Sol",
+        "category": "agents",
+        "from": "C",
+        "to": "B"
+      },
+      {
+        "type": "monte",
+        "id": "gemini-4-argon",
+        "name": "Gemini 4 Argon",
+        "category": "agents",
+        "from": "C",
+        "to": "B"
+      },
+      {
+        "type": "monte",
+        "id": "gpt-6-1-terra",
+        "name": "GPT-6.1 Terra",
+        "category": "agents",
+        "from": "C",
+        "to": "B"
+      },
+      {
+        "type": "monte",
+        "id": "kimi-k3",
+        "name": "Kimi K3",
+        "category": "agents",
+        "from": "D",
+        "to": "C"
+      },
+      {
+        "type": "monte",
+        "id": "kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro",
+        "category": "agents",
+        "from": "C",
+        "to": "B"
+      },
+      {
+        "type": "monte",
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5",
+        "category": "agents",
         "from": "C",
         "to": "B"
       },
@@ -933,8 +1286,32 @@
         "type": "descend",
         "id": "claude-fable-5",
         "name": "Claude Fable 5",
-        "category": "code",
-        "from": "A",
+        "category": "agents",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "monte",
+        "id": "gemini-3-7-flash",
+        "name": "Gemini 3.7 Flash",
+        "category": "agents",
+        "from": "D",
+        "to": "C"
+      },
+      {
+        "type": "monte",
+        "id": "gpt-6-sol",
+        "name": "GPT-6 Sol",
+        "category": "agents",
+        "from": "C",
+        "to": "B"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-5-3-codex",
+        "name": "GPT-5.3-Codex",
+        "category": "agents",
+        "from": "S",
         "to": "B"
       }
     ]
