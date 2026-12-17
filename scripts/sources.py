@@ -29,17 +29,24 @@ OPENROUTER = "https://openrouter.ai/api/v1/models"
 ENTETES = {"User-Agent": "Tierslist-ai (github.com/Jordaneuh/Tierslist-ai)"}
 
 
-def _get(url: str, delai: int = 90, essais: int = 3) -> bytes:
-    """Télécharge, avec 3 essais (le service de Hugging Face est parfois lent à répondre)."""
+def _get(url: str, delai: int = 90, essais: int = 6) -> bytes:
+    """
+    Télécharge, en réessayant : Hugging Face limite le nombre de demandes (erreur 429)
+    et répond parfois lentement. On attend de plus en plus longtemps entre deux essais.
+    """
     for essai in range(1, essais + 1):
         try:
             req = urllib.request.Request(url, headers=ENTETES)
             with urllib.request.urlopen(req, timeout=delai) as r:
                 return r.read()
-        except Exception:  # noqa: BLE001
+        except Exception as e:  # noqa: BLE001
             if essai == essais:
                 raise
-            time.sleep(5 * essai)
+            attente = min(10 * 2 ** (essai - 1), 90)
+            reessayer = getattr(e, "headers", None) and e.headers.get("Retry-After")
+            if reessayer and str(reessayer).isdigit():
+                attente = min(int(reessayer) + 1, 120)
+            time.sleep(attente)
     raise AssertionError("inaccessible")
 
 
@@ -86,23 +93,39 @@ ARENA_MEDIAS = {
 
 
 _CACHE_ARENA: dict[str, list[dict]] = {}
+_ECHECS_ARENA: dict[str, Exception] = {}  # un sous-jeu en panne n'est pas redemandé pour chaque catégorie
 
 
 def arena_config(config: str) -> list[dict]:
     """Toutes les lignes d'un sous-jeu Arena (version « latest »), 100 par 100 (rapide, mis en cache)."""
+    if config in _ECHECS_ARENA:
+        raise _ECHECS_ARENA[config]
     if config not in _CACHE_ARENA:
-        lignes, offset, total = [], 0, None
-        while total is None or offset < total:
-            url = f"{HF}/rows?dataset={urllib.parse.quote(ARENA, safe='')}&config={config}&split=latest&offset={offset}&length=100"
-            d = json.loads(_get(url))
-            total = d.get("num_rows_total", 0)
-            page = [r["row"] for r in d.get("rows", [])]
-            if not page:
-                break
-            lignes += page
-            offset += len(page)
+        lignes: list[dict] = []
+        try:
+            _lire_pages(config, lignes)
+        except Exception as e:  # noqa: BLE001
+            _ECHECS_ARENA[config] = e
+            raise
         _CACHE_ARENA[config] = lignes
     return _CACHE_ARENA[config]
+
+
+def _lire_pages(config: str, lignes: list[dict]) -> None:
+    """Remplit [lignes] page par page ; erreur si le sous-jeu n'arrive pas en entier (jamais de demi-classement)."""
+    offset, total = 0, None
+    while total is None or offset < total:
+        url = f"{HF}/rows?dataset={urllib.parse.quote(ARENA, safe='')}&config={config}&split=latest&offset={offset}&length=100"
+        d = json.loads(_get(url))
+        total = d.get("num_rows_total", 0)
+        page = [r["row"] for r in d.get("rows", [])]
+        if not page:
+            break
+        lignes += page
+        offset += len(page)
+        time.sleep(0.4)  # doucement : pas plus de 2 à 3 demandes par seconde
+    if total and len(lignes) < total:
+        raise IOError(f"{config} incomplet ({len(lignes)}/{total} lignes)")
 
 
 def arena_lignes(config: str, categorie: str) -> list[dict]:
