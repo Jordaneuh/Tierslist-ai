@@ -156,13 +156,13 @@
         "global": 83.9,
         "code": 86.4,
         "agents": 87.3,
-        "chat": 1502,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "chat": 1507,
+        "francais": 1553,
+        "ecriture": 1523,
+        "maths": 1518,
         "difficile": 1522,
         "vision": 1302,
+        "webdev": 1817,
         "eci": 172.1
       },
       "effort": "xhigh",
@@ -177,6 +177,19 @@
         "priceIn": 8.0,
         "priceOut": 40.0,
         "eciCi": 3.3
+      },
+      "capabilities": {
+        "entrees": [
+          "file",
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1000000,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -213,21 +226,9 @@
         ],
         "horizonMinutes": null
       },
-      "capabilities": {
-        "entrees": [
-          "file",
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1000000,
-        "reflexion": true,
-        "outils": true
-      },
       "uncertain": [
-        "global"
+        "global",
+        "francais"
       ]
     },
     {
@@ -240,13 +241,13 @@
         "global": 81.5,
         "code": 88.7,
         "agents": 90.0,
-        "chat": null,
+        "chat": 1549,
         "francais": null,
-        "ecriture": null,
+        "ecriture": 1524,
         "maths": null,
-        "webdev": null,
         "difficile": 1561,
         "vision": null,
+        "webdev": 1949,
         "eci": 175.1
       },
       "effort": "max",
@@ -261,6 +262,20 @@
         "priceIn": 8.0,
         "priceOut": 40.0,
         "eciCi": 4.3
+      },
+      "capabilities": {
+        "entrees": [
+          "audio",
+          "file",
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1050000,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -287,20 +302,6 @@
         ],
         "horizonMinutes": null
       },
-      "capabilities": {
-        "entrees": [
-          "audio",
-          "file",
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1050000,
-        "reflexion": true,
-        "outils": true
-      },
       "uncertain": [
         "eci"
       ]
@@ -315,13 +316,13 @@
         "global": 80.3,
         "code": 86.6,
         "agents": 85.1,
-        "chat": 1467,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "chat": 1461,
+        "francais": 1460,
+        "ecriture": 1453,
+        "maths": 1478,
         "difficile": 1483,
         "vision": null,
+        "webdev": 1776,
         "eci": 170.5
       },
       "effort": "medium",
@@ -336,6 +337,19 @@
         "priceIn": 8.0,
         "priceOut": 40.0,
         "eciCi": 3.2
+      },
+      "capabilities": {
+        "entrees": [
+          "file",
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1050000,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -366,19 +380,6 @@
           }
         ],
         "horizonMinutes": null
-      },
-      "capabilities": {
-        "entrees": [
-          "file",
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1050000,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -391,13 +392,13 @@
         "global": 79.9,
         "code": 80.0,
         "agents": 86.9,
-        "chat": 1512,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "chat": 1511,
+        "francais": 1535,
+        "ecriture": 1514,
+        "maths": 1526,
         "difficile": 1538,
         "vision": null,
+        "webdev": 1758,
         "eci": 170.5
       },
       "effort": "xhigh",
@@ -412,6 +413,21 @@
         "priceIn": 3.0,
         "priceOut": 15.0,
         "eciCi": 3.3
+      },
+      "capabilities": {
+        "entrees": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1048576,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -443,21 +459,9 @@
         ],
         "horizonMinutes": null
       },
-      "capabilities": {
-        "entrees": [
-          "audio",
-          "file",
-          "image",
-          "text",
-          "video"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1048576,
-        "reflexion": true,
-        "outils": true
-      }
+      "uncertain": [
+        "francais"
+      ]
     },
     {
       "id": "gemini-4-carbon",
@@ -469,13 +473,13 @@
         "global": 79.7,
         "code": 78.7,
         "agents": 87.0,
-        "chat": 1527,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "chat": 1528,
+        "francais": 1525,
+        "ecriture": 1546,
+        "maths": 1525,
         "difficile": 1552,
         "vision": null,
+        "webdev": 1758,
         "eci": 168.6
       },
       "effort": "high",
@@ -490,6 +494,21 @@
         "priceIn": 4.0,
         "priceOut": 20.0,
         "eciCi": 3.0
+      },
+      "capabilities": {
+        "entrees": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1048576,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -526,21 +545,9 @@
         ],
         "horizonMinutes": null
       },
-      "capabilities": {
-        "entrees": [
-          "audio",
-          "file",
-          "image",
-          "text",
-          "video"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1048576,
-        "reflexion": true,
-        "outils": true
-      }
+      "uncertain": [
+        "francais"
+      ]
     },
     {
       "id": "claude-opus-5-5",
@@ -552,13 +559,13 @@
         "global": 78.7,
         "code": 86.4,
         "agents": 79.7,
-        "chat": 1507,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "chat": 1504,
+        "francais": 1516,
+        "ecriture": 1515,
+        "maths": 1509,
         "difficile": 1527,
         "vision": 1292,
+        "webdev": 1818,
         "eci": 167.8
       },
       "effort": "max",
@@ -573,6 +580,19 @@
         "priceIn": 4.0,
         "priceOut": 20.0,
         "eciCi": 2.8
+      },
+      "capabilities": {
+        "entrees": [
+          "file",
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1000000,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -608,19 +628,6 @@
           }
         ],
         "horizonMinutes": null
-      },
-      "capabilities": {
-        "entrees": [
-          "file",
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1000000,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -633,13 +640,13 @@
         "global": 77.6,
         "code": 76.1,
         "agents": 77.0,
-        "chat": 1490,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "chat": 1495,
+        "francais": 1505,
+        "ecriture": 1498,
+        "maths": 1517,
         "difficile": 1515,
         "vision": null,
+        "webdev": 1701,
         "eci": 165.6
       },
       "effort": "high",
@@ -654,6 +661,21 @@
         "priceIn": 1.5,
         "priceOut": 7.5,
         "eciCi": 2.7
+      },
+      "capabilities": {
+        "entrees": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1048576,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -684,21 +706,6 @@
           }
         ],
         "horizonMinutes": null
-      },
-      "capabilities": {
-        "entrees": [
-          "audio",
-          "file",
-          "image",
-          "text",
-          "video"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1048576,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -711,13 +718,13 @@
         "global": 76.6,
         "code": 76.7,
         "agents": 77.1,
-        "chat": null,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "chat": 1478,
+        "francais": 1501,
+        "ecriture": 1453,
+        "maths": 1482,
         "difficile": 1504,
         "vision": 1280,
+        "webdev": 1766,
         "eci": 168.7
       },
       "effort": "high",
@@ -732,6 +739,19 @@
         "priceIn": 10.0,
         "priceOut": 50.0,
         "eciCi": 2.9
+      },
+      "capabilities": {
+        "entrees": [
+          "file",
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1050000,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -772,19 +792,6 @@
           }
         ],
         "horizonMinutes": null
-      },
-      "capabilities": {
-        "entrees": [
-          "file",
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1050000,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -797,13 +804,13 @@
         "global": 76.6,
         "code": 81.3,
         "agents": 77.0,
-        "chat": null,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "chat": 1466,
+        "francais": 1487,
+        "ecriture": 1436,
+        "maths": 1487,
         "difficile": 1487,
         "vision": null,
+        "webdev": 1755,
         "eci": 168.2
       },
       "effort": "medium",
@@ -818,6 +825,19 @@
         "priceIn": 2.0,
         "priceOut": 10.0,
         "eciCi": 3.0
+      },
+      "capabilities": {
+        "entrees": [
+          "file",
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1050000,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -848,19 +868,6 @@
           }
         ],
         "horizonMinutes": null
-      },
-      "capabilities": {
-        "entrees": [
-          "file",
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1050000,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -873,13 +880,13 @@
         "global": 76.0,
         "code": 75.1,
         "agents": 79.2,
-        "chat": null,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "chat": 1500,
+        "francais": 1508,
+        "ecriture": 1491,
+        "maths": 1528,
         "difficile": 1519,
         "vision": 1289,
+        "webdev": 1743,
         "eci": 166.1
       },
       "effort": "xhigh",
@@ -894,6 +901,19 @@
         "priceIn": 10.0,
         "priceOut": 50.0,
         "eciCi": 2.6
+      },
+      "capabilities": {
+        "entrees": [
+          "file",
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1000000,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -934,19 +954,6 @@
           }
         ],
         "horizonMinutes": null
-      },
-      "capabilities": {
-        "entrees": [
-          "file",
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1000000,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -960,12 +967,12 @@
         "code": 79.3,
         "agents": 84.6,
         "chat": 1473,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "francais": 1498,
+        "ecriture": 1461,
+        "maths": 1490,
         "difficile": 1498,
         "vision": 1264,
+        "webdev": 1771,
         "eci": 165.7
       },
       "effort": "max",
@@ -980,6 +987,19 @@
         "priceIn": 2.0,
         "priceOut": 10.0,
         "eciCi": 2.7
+      },
+      "capabilities": {
+        "entrees": [
+          "file",
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1000000,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -1015,19 +1035,6 @@
           }
         ],
         "horizonMinutes": null
-      },
-      "capabilities": {
-        "entrees": [
-          "file",
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1000000,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -1040,13 +1047,13 @@
         "global": 74.1,
         "code": 73.6,
         "agents": 78.5,
-        "chat": null,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "chat": 1482,
+        "francais": 1498,
+        "ecriture": 1448,
+        "maths": 1502,
         "difficile": 1506,
         "vision": 1289,
+        "webdev": 1750,
         "eci": 167.9
       },
       "effort": "high",
@@ -1061,6 +1068,19 @@
         "priceIn": 2.0,
         "priceOut": 10.0,
         "eciCi": 2.8
+      },
+      "capabilities": {
+        "entrees": [
+          "file",
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1050000,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -1091,19 +1111,6 @@
           }
         ],
         "horizonMinutes": null
-      },
-      "capabilities": {
-        "entrees": [
-          "file",
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1050000,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -1120,9 +1127,9 @@
         "francais": null,
         "ecriture": null,
         "maths": null,
-        "webdev": null,
         "difficile": null,
         "vision": null,
+        "webdev": 1722,
         "eci": null
       },
       "effort": "max",
@@ -1148,13 +1155,13 @@
         "global": 72.1,
         "code": 73.2,
         "agents": 73.1,
-        "chat": 1520,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "chat": 1523,
+        "francais": 1547,
+        "ecriture": 1526,
+        "maths": 1532,
         "difficile": 1548,
         "vision": null,
+        "webdev": 1684,
         "eci": 166.1
       },
       "effort": "high",
@@ -1169,6 +1176,21 @@
         "priceIn": 4.0,
         "priceOut": 20.0,
         "eciCi": 2.6
+      },
+      "capabilities": {
+        "entrees": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1048576,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -1204,21 +1226,6 @@
           }
         ],
         "horizonMinutes": null
-      },
-      "capabilities": {
-        "entrees": [
-          "audio",
-          "file",
-          "image",
-          "text",
-          "video"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1048576,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -1231,13 +1238,13 @@
         "global": 71.0,
         "code": 74.6,
         "agents": 77.8,
-        "chat": 1474,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "chat": 1473,
+        "francais": 1508,
+        "ecriture": 1453,
+        "maths": 1473,
         "difficile": 1496,
         "vision": 1266,
+        "webdev": 1692,
         "eci": 166.8
       },
       "effort": "max",
@@ -1252,6 +1259,19 @@
         "priceIn": 1.0,
         "priceOut": 5.0,
         "eciCi": 2.8
+      },
+      "capabilities": {
+        "entrees": [
+          "file",
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1050000,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -1277,19 +1297,6 @@
           }
         ],
         "horizonMinutes": null
-      },
-      "capabilities": {
-        "entrees": [
-          "file",
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1050000,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -1306,9 +1313,9 @@
         "francais": null,
         "ecriture": null,
         "maths": null,
-        "webdev": null,
         "difficile": null,
         "vision": null,
+        "webdev": 1739,
         "eci": 159.8
       },
       "effort": "xhigh",
@@ -1323,6 +1330,19 @@
         "priceIn": 1.4,
         "priceOut": 4.2,
         "eciCi": 2.2
+      },
+      "capabilities": {
+        "entrees": [
+          "image",
+          "text",
+          "video"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1000000,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -1348,19 +1368,6 @@
           }
         ],
         "horizonMinutes": null
-      },
-      "capabilities": {
-        "entrees": [
-          "image",
-          "text",
-          "video"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1000000,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -1373,13 +1380,13 @@
         "global": 69.8,
         "code": 71.8,
         "agents": 74.3,
-        "chat": null,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "chat": 1490,
+        "francais": 1509,
+        "ecriture": 1473,
+        "maths": 1521,
         "difficile": 1515,
         "vision": 1285,
+        "webdev": 1692,
         "eci": 164.1
       },
       "effort": "max",
@@ -1394,6 +1401,19 @@
         "priceIn": 5.0,
         "priceOut": 25.0,
         "eciCi": 2.5
+      },
+      "capabilities": {
+        "entrees": [
+          "file",
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1000000,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -1429,19 +1449,6 @@
           }
         ],
         "horizonMinutes": null
-      },
-      "capabilities": {
-        "entrees": [
-          "file",
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1000000,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -1455,12 +1462,12 @@
         "code": 69.1,
         "agents": 75.6,
         "chat": 1485,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "francais": 1508,
+        "ecriture": 1471,
+        "maths": 1494,
         "difficile": 1511,
         "vision": 1288,
+        "webdev": 1616,
         "eci": 162.8
       },
       "effort": "max",
@@ -1475,6 +1482,19 @@
         "priceIn": 5.0,
         "priceOut": 30.0,
         "eciCi": 2.3
+      },
+      "capabilities": {
+        "entrees": [
+          "file",
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1050000,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -1515,19 +1535,6 @@
           }
         ],
         "horizonMinutes": null
-      },
-      "capabilities": {
-        "entrees": [
-          "file",
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1050000,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -1540,13 +1547,13 @@
         "global": 69.3,
         "code": 73.2,
         "agents": 77.4,
-        "chat": 1483,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "chat": 1484,
+        "francais": 1504,
+        "ecriture": 1457,
+        "maths": 1502,
         "difficile": 1504,
         "vision": null,
+        "webdev": 1683,
         "eci": 160.9
       },
       "effort": "max",
@@ -1561,6 +1568,19 @@
         "priceIn": 2.0,
         "priceOut": 10.0,
         "eciCi": 2.2
+      },
+      "capabilities": {
+        "entrees": [
+          "image",
+          "text",
+          "video"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1048576,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -1586,19 +1606,6 @@
           }
         ],
         "horizonMinutes": null
-      },
-      "capabilities": {
-        "entrees": [
-          "image",
-          "text",
-          "video"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1048576,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -1615,9 +1622,9 @@
         "francais": null,
         "ecriture": null,
         "maths": null,
-        "webdev": null,
         "difficile": null,
         "vision": null,
+        "webdev": null,
         "eci": 160.2
       },
       "effort": "xhigh",
@@ -1632,6 +1639,19 @@
         "priceIn": 30.0,
         "priceOut": 180.0,
         "eciCi": 2.4
+      },
+      "capabilities": {
+        "entrees": [
+          "file",
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1050000,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -1668,19 +1688,6 @@
         ],
         "horizonMinutes": null
       },
-      "capabilities": {
-        "entrees": [
-          "file",
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1050000,
-        "reflexion": true,
-        "outils": true
-      },
       "uncertain": [
         "global"
       ]
@@ -1699,9 +1706,9 @@
         "francais": null,
         "ecriture": null,
         "maths": null,
-        "webdev": null,
         "difficile": null,
         "vision": null,
+        "webdev": null,
         "eci": null
       },
       "effort": "max",
@@ -1743,12 +1750,12 @@
         "code": 70.6,
         "agents": 70.9,
         "chat": 1504,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "francais": 1527,
+        "ecriture": 1502,
+        "maths": 1521,
         "difficile": 1530,
         "vision": 1309,
+        "webdev": 1625,
         "eci": 163.7
       },
       "effort": "high",
@@ -1763,6 +1770,19 @@
         "priceIn": 10.0,
         "priceOut": 50.0,
         "eciCi": 2.4
+      },
+      "capabilities": {
+        "entrees": [
+          "file",
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1000000,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -1803,19 +1823,6 @@
           }
         ],
         "horizonMinutes": null
-      },
-      "capabilities": {
-        "entrees": [
-          "file",
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1000000,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -1828,13 +1835,13 @@
         "global": 68.6,
         "code": 73.1,
         "agents": 74.6,
-        "chat": null,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "chat": 1459,
+        "francais": 1478,
+        "ecriture": 1429,
+        "maths": 1451,
         "difficile": 1484,
         "vision": 1258,
+        "webdev": 1673,
         "eci": 163.3
       },
       "effort": "max",
@@ -1849,6 +1856,19 @@
         "priceIn": 2.0,
         "priceOut": 10.0,
         "eciCi": 2.3
+      },
+      "capabilities": {
+        "entrees": [
+          "file",
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1050000,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -1879,19 +1899,6 @@
           }
         ],
         "horizonMinutes": null
-      },
-      "capabilities": {
-        "entrees": [
-          "file",
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1050000,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -1904,13 +1911,13 @@
         "global": 68.3,
         "code": 63.8,
         "agents": 67.0,
-        "chat": null,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "chat": 1481,
+        "francais": 1499,
+        "ecriture": 1450,
+        "maths": 1500,
         "difficile": 1501,
         "vision": 1285,
+        "webdev": 1512,
         "eci": 159.9
       },
       "effort": "xhigh",
@@ -1925,6 +1932,19 @@
         "priceIn": 5.0,
         "priceOut": 30.0,
         "eciCi": 2.0
+      },
+      "capabilities": {
+        "entrees": [
+          "file",
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1050000,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -1975,19 +1995,6 @@
           }
         ],
         "horizonMinutes": null
-      },
-      "capabilities": {
-        "entrees": [
-          "file",
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1050000,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -2000,13 +2007,13 @@
         "global": 68.3,
         "code": 72.5,
         "agents": null,
-        "chat": null,
+        "chat": 1458,
         "francais": null,
-        "ecriture": null,
+        "ecriture": 1431,
         "maths": null,
-        "webdev": null,
         "difficile": 1470,
         "vision": null,
+        "webdev": 1732,
         "eci": null
       },
       "effort": "max",
@@ -2045,13 +2052,13 @@
         "global": 68.2,
         "code": 69.5,
         "agents": 68.9,
-        "chat": null,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "chat": 1513,
+        "francais": 1532,
+        "ecriture": 1485,
+        "maths": 1508,
         "difficile": 1532,
         "vision": null,
+        "webdev": 1642,
         "eci": 161.3
       },
       "effort": "max",
@@ -2067,6 +2074,21 @@
         "priceOut": 20.0,
         "eciCi": 2.2
       },
+      "capabilities": {
+        "entrees": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1048576,
+        "reflexion": true,
+        "outils": true
+      },
       "benchmarks": {
         "epreuves": [
           {
@@ -2081,6 +2103,39 @@
           }
         ],
         "horizonMinutes": null
+      }
+    },
+    {
+      "id": "gemini-3-8-flash",
+      "name": "Gemini 3.8 Flash",
+      "lab": "Google",
+      "open": false,
+      "price": 1.5,
+      "scores": {
+        "global": 68.2,
+        "code": 60.7,
+        "agents": 76.9,
+        "chat": 1496,
+        "francais": 1501,
+        "ecriture": 1491,
+        "maths": 1516,
+        "difficile": 1518,
+        "vision": 1292,
+        "webdev": 1584,
+        "eci": 158.6
+      },
+      "effort": "medium",
+      "url": "https://www.benchleader.com/models/gemini-3-8-flash",
+      "details": {
+        "reasoning": 66.8,
+        "math": null,
+        "knowledge": 67.9,
+        "indexCi": 3.6,
+        "speed": 122.0,
+        "firstAnswer": 13.7,
+        "priceIn": 0.8,
+        "priceOut": 3.8,
+        "eciCi": 1.9
       },
       "capabilities": {
         "entrees": [
@@ -2096,39 +2151,6 @@
         "contexte": 1048576,
         "reflexion": true,
         "outils": true
-      }
-    },
-    {
-      "id": "gemini-3-8-flash",
-      "name": "Gemini 3.8 Flash",
-      "lab": "Google",
-      "open": false,
-      "price": 1.5,
-      "scores": {
-        "global": 68.2,
-        "code": 60.7,
-        "agents": 76.9,
-        "chat": null,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
-        "difficile": 1518,
-        "vision": 1292,
-        "eci": 158.6
-      },
-      "effort": "medium",
-      "url": "https://www.benchleader.com/models/gemini-3-8-flash",
-      "details": {
-        "reasoning": 66.8,
-        "math": null,
-        "knowledge": 67.9,
-        "indexCi": 3.6,
-        "speed": 122.0,
-        "firstAnswer": 13.7,
-        "priceIn": 0.8,
-        "priceOut": 3.8,
-        "eciCi": 1.9
       },
       "benchmarks": {
         "epreuves": [
@@ -2174,21 +2196,6 @@
           }
         ],
         "horizonMinutes": null
-      },
-      "capabilities": {
-        "entrees": [
-          "audio",
-          "file",
-          "image",
-          "text",
-          "video"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1048576,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -2205,9 +2212,9 @@
         "francais": null,
         "ecriture": null,
         "maths": null,
-        "webdev": null,
         "difficile": null,
         "vision": null,
+        "webdev": 1652,
         "eci": null
       },
       "effort": "high",
@@ -2249,9 +2256,9 @@
         "francais": null,
         "ecriture": null,
         "maths": null,
-        "webdev": null,
         "difficile": null,
         "vision": null,
+        "webdev": 1406,
         "eci": null
       },
       "effort": "xhigh",
@@ -2265,6 +2272,19 @@
         "firstAnswer": 43.8,
         "priceIn": 1.8,
         "priceOut": 14.0
+      },
+      "capabilities": {
+        "entrees": [
+          "file",
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 400000,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -2280,19 +2300,6 @@
           }
         ],
         "horizonMinutes": 349.5
-      },
-      "capabilities": {
-        "entrees": [
-          "file",
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 400000,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -2305,13 +2312,13 @@
         "global": 67.2,
         "code": 65.1,
         "agents": null,
-        "chat": null,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "chat": 1503,
+        "francais": 1509,
+        "ecriture": 1498,
+        "maths": 1516,
         "difficile": 1530,
         "vision": 1298,
+        "webdev": 1546,
         "eci": 156.1
       },
       "effort": "high",
@@ -2326,6 +2333,19 @@
         "priceIn": 5.0,
         "priceOut": 25.0,
         "eciCi": 1.7
+      },
+      "capabilities": {
+        "entrees": [
+          "file",
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1000000,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -2376,19 +2396,6 @@
           }
         ],
         "horizonMinutes": 718.8
-      },
-      "capabilities": {
-        "entrees": [
-          "file",
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1000000,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -2405,9 +2412,9 @@
         "francais": null,
         "ecriture": null,
         "maths": null,
-        "webdev": null,
         "difficile": null,
         "vision": null,
+        "webdev": null,
         "eci": 156.8
       },
       "effort": "high",
@@ -2422,6 +2429,18 @@
         "priceIn": 0.3,
         "priceOut": 1.2,
         "eciCi": 1.9
+      },
+      "capabilities": {
+        "entrees": [
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1048576,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -2458,18 +2477,6 @@
         ],
         "horizonMinutes": null
       },
-      "capabilities": {
-        "entrees": [
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1048576,
-        "reflexion": true,
-        "outils": true
-      },
       "uncertain": [
         "global"
       ]
@@ -2484,13 +2491,13 @@
         "global": 65.4,
         "code": 67.3,
         "agents": 64.2,
-        "chat": null,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "webdev": null,
+        "chat": 1488,
+        "francais": 1506,
+        "ecriture": 1463,
+        "maths": 1504,
         "difficile": 1517,
         "vision": null,
+        "webdev": 1660,
         "eci": 158.4
       },
       "effort": "max",
@@ -2505,6 +2512,19 @@
         "priceIn": 3.0,
         "priceOut": 15.0,
         "eciCi": 1.9
+      },
+      "capabilities": {
+        "entrees": [
+          "image",
+          "text",
+          "video"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1048576,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -2535,19 +2555,6 @@
           }
         ],
         "horizonMinutes": null
-      },
-      "capabilities": {
-        "entrees": [
-          "image",
-          "text",
-          "video"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1048576,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -2564,9 +2571,9 @@
         "francais": null,
         "ecriture": null,
         "maths": null,
-        "webdev": null,
         "difficile": null,
         "vision": null,
+        "webdev": null,
         "eci": 158.9
       },
       "effort": "max",
@@ -2581,6 +2588,18 @@
         "priceIn": 0.3,
         "priceOut": 1.2,
         "eciCi": 2.2
+      },
+      "capabilities": {
+        "entrees": [
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1048576,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -2611,18 +2630,6 @@
           }
         ],
         "horizonMinutes": null
-      },
-      "capabilities": {
-        "entrees": [
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1048576,
-        "reflexion": true,
-        "outils": true
       }
     },
     {
@@ -2639,9 +2646,9 @@
         "francais": null,
         "ecriture": null,
         "maths": null,
-        "webdev": null,
         "difficile": null,
         "vision": null,
+        "webdev": 1524,
         "eci": 155.6
       },
       "effort": "xhigh",
@@ -2656,6 +2663,21 @@
         "priceIn": 1.2,
         "priceOut": 4.2,
         "eciCi": 2.0
+      },
+      "capabilities": {
+        "entrees": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1048576,
+        "reflexion": true,
+        "outils": true
       },
       "benchmarks": {
         "epreuves": [
@@ -2681,21 +2703,6 @@
           }
         ],
         "horizonMinutes": null
-      },
-      "capabilities": {
-        "entrees": [
-          "audio",
-          "file",
-          "image",
-          "text",
-          "video"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1048576,
-        "reflexion": true,
-        "outils": true
       }
     }
   ],
@@ -2720,6 +2727,588 @@
     }
   ],
   "media": [
+    {
+      "key": "image",
+      "label": "Images",
+      "desc": "Créer une image à partir d'un texte",
+      "unit": "Elo",
+      "gaps": [
+        15,
+        35,
+        60,
+        90
+      ],
+      "models": [
+        {
+          "id": "gpt-image-2-5-sunburst",
+          "name": "GPT-Image-2.5 Sunburst",
+          "lab": "OpenAI",
+          "open": false,
+          "score": 1428,
+          "marge": 4,
+          "votes": 106442
+        },
+        {
+          "id": "gpt-image-2-6-sunburst",
+          "name": "GPT-Image-2.6 Sunburst",
+          "lab": "OpenAI",
+          "open": false,
+          "score": 1415,
+          "marge": 6,
+          "votes": 27810
+        },
+        {
+          "id": "gpt-image-2-5-flare",
+          "name": "GPT-Image-2.5 Flare",
+          "lab": "OpenAI",
+          "open": false,
+          "score": 1399,
+          "marge": 4,
+          "votes": 105176
+        },
+        {
+          "id": "gpt-image-2",
+          "name": "GPT-Image-2",
+          "lab": "OpenAI",
+          "open": false,
+          "score": 1380,
+          "marge": 4,
+          "votes": 124549
+        },
+        {
+          "id": "mai-image-2-7",
+          "name": "MAI-Image-2.7",
+          "lab": "Microsoft",
+          "open": false,
+          "score": 1378,
+          "marge": 9,
+          "votes": 6846
+        },
+        {
+          "id": "gpt-image-2-6-flare",
+          "name": "GPT-Image-2.6 Flare",
+          "lab": "OpenAI",
+          "open": false,
+          "score": 1376,
+          "marge": 6,
+          "votes": 27625
+        },
+        {
+          "id": "muse-image-2",
+          "name": "Muse Image 2",
+          "lab": "Meta",
+          "open": false,
+          "score": 1368,
+          "marge": 8,
+          "votes": 7059
+        },
+        {
+          "id": "gemini-nano-banana-3",
+          "name": "Gemini Nano Banana 3",
+          "lab": "Google",
+          "open": false,
+          "score": 1341,
+          "marge": 9,
+          "votes": 9072
+        },
+        {
+          "id": "mai-image-2-6",
+          "name": "MAI-Image-2.6",
+          "lab": "Microsoft",
+          "open": false,
+          "score": 1329,
+          "marge": 5,
+          "votes": 43415
+        },
+        {
+          "id": "grok-imagine-image-2-0",
+          "name": "Grok Imagine Image 2.0",
+          "lab": "xAI",
+          "open": false,
+          "score": 1318,
+          "marge": 7,
+          "votes": 9871
+        },
+        {
+          "id": "gemini-nano-banana-2-1",
+          "name": "Gemini Nano Banana 2.1",
+          "lab": "Google",
+          "open": false,
+          "score": 1303,
+          "marge": 4,
+          "votes": 79986
+        },
+        {
+          "id": "reve-2-1",
+          "name": "Reve 2.1",
+          "lab": "Reve",
+          "open": false,
+          "score": 1302,
+          "marge": 8,
+          "votes": 7902
+        },
+        {
+          "id": "seedream-5-5",
+          "name": "Seedream 5.5",
+          "lab": "ByteDance",
+          "open": false,
+          "score": 1294,
+          "marge": 7,
+          "votes": 19252
+        },
+        {
+          "id": "reve-2-0",
+          "name": "Reve 2.0",
+          "lab": "Reve",
+          "open": false,
+          "score": 1268,
+          "marge": 6,
+          "votes": 15238
+        },
+        {
+          "id": "muse-image",
+          "name": "Muse Image",
+          "lab": "Meta",
+          "open": false,
+          "score": 1265,
+          "marge": 4,
+          "votes": 75738
+        },
+        {
+          "id": "gemini-3-1-flash-image",
+          "name": "Gemini 3.1 Flash Image",
+          "lab": "Google",
+          "open": false,
+          "score": 1256,
+          "marge": 4,
+          "votes": 103849
+        },
+        {
+          "id": "qwen-image-3-0-pro",
+          "name": "Qwen-Image-3.0-Pro",
+          "lab": "Alibaba",
+          "open": false,
+          "score": 1253,
+          "marge": 7,
+          "votes": 10910
+        },
+        {
+          "id": "mai-image-2-5",
+          "name": "MAI-Image-2.5",
+          "lab": "Microsoft",
+          "open": false,
+          "score": 1253,
+          "marge": 4,
+          "votes": 58898
+        },
+        {
+          "id": "gemini-3-1-flash-lite-image",
+          "name": "Gemini 3.1 Flash-Lite Image",
+          "lab": "Google",
+          "open": false,
+          "score": 1249,
+          "marge": 6,
+          "votes": 17117
+        },
+        {
+          "id": "seedream-5-0-pro",
+          "name": "Seedream 5.0 Pro",
+          "lab": "ByteDance",
+          "open": false,
+          "score": 1247,
+          "marge": 3,
+          "votes": 132100
+        }
+      ]
+    },
+    {
+      "key": "retouche",
+      "label": "Retouche",
+      "desc": "Modifier une image existante",
+      "unit": "Elo",
+      "gaps": [
+        20,
+        45,
+        70,
+        100
+      ],
+      "models": [
+        {
+          "id": "gpt-image-2-5-sunburst",
+          "name": "GPT-Image-2.5 Sunburst",
+          "lab": "OpenAI",
+          "open": false,
+          "score": 1518,
+          "marge": 4,
+          "votes": 211894
+        },
+        {
+          "id": "gpt-image-2-5-flare",
+          "name": "GPT-Image-2.5 Flare",
+          "lab": "OpenAI",
+          "open": false,
+          "score": 1485,
+          "marge": 4,
+          "votes": 208900
+        },
+        {
+          "id": "gpt-image-2-6-sunburst",
+          "name": "GPT-Image-2.6 Sunburst",
+          "lab": "OpenAI",
+          "open": false,
+          "score": 1480,
+          "marge": 5,
+          "votes": 90496
+        },
+        {
+          "id": "mai-image-2-7",
+          "name": "MAI-Image-2.7",
+          "lab": "Microsoft",
+          "open": false,
+          "score": 1475,
+          "marge": 6,
+          "votes": 37877
+        },
+        {
+          "id": "gemini-nano-banana-3",
+          "name": "Gemini Nano Banana 3",
+          "lab": "Google",
+          "open": false,
+          "score": 1471,
+          "marge": 7,
+          "votes": 23013
+        },
+        {
+          "id": "gpt-image-2",
+          "name": "GPT-Image-2",
+          "lab": "OpenAI",
+          "open": false,
+          "score": 1460,
+          "marge": 3,
+          "votes": 426604
+        },
+        {
+          "id": "muse-image-2",
+          "name": "Muse Image 2",
+          "lab": "Meta",
+          "open": false,
+          "score": 1459,
+          "marge": 7,
+          "votes": 10485
+        },
+        {
+          "id": "gpt-image-2-6-flare",
+          "name": "GPT-Image-2.6 Flare",
+          "lab": "OpenAI",
+          "open": false,
+          "score": 1455,
+          "marge": 5,
+          "votes": 89526
+        },
+        {
+          "id": "grok-imagine-image-2-0",
+          "name": "Grok Imagine Image 2.0",
+          "lab": "xAI",
+          "open": false,
+          "score": 1438,
+          "marge": 6,
+          "votes": 33755
+        },
+        {
+          "id": "mai-image-2-6",
+          "name": "MAI-Image-2.6",
+          "lab": "Microsoft",
+          "open": false,
+          "score": 1427,
+          "marge": 5,
+          "votes": 82419
+        },
+        {
+          "id": "seedream-5-5",
+          "name": "Seedream 5.5",
+          "lab": "ByteDance",
+          "open": false,
+          "score": 1420,
+          "marge": 6,
+          "votes": 67429
+        },
+        {
+          "id": "gemini-nano-banana-2-1",
+          "name": "Gemini Nano Banana 2.1",
+          "lab": "Google",
+          "open": false,
+          "score": 1416,
+          "marge": 3,
+          "votes": 318912
+        },
+        {
+          "id": "krea-3-ultra",
+          "name": "Krea 3 Ultra",
+          "lab": "Krea",
+          "open": false,
+          "score": 1411,
+          "marge": 12,
+          "votes": 2621
+        },
+        {
+          "id": "mai-image-2-5",
+          "name": "MAI-Image-2.5",
+          "lab": "Microsoft",
+          "open": false,
+          "score": 1400,
+          "marge": 4,
+          "votes": 183016
+        },
+        {
+          "id": "muse-image",
+          "name": "Muse Image",
+          "lab": "Meta",
+          "open": false,
+          "score": 1399,
+          "marge": 3,
+          "votes": 259365
+        },
+        {
+          "id": "seedream-5-0-pro",
+          "name": "Seedream 5.0 Pro",
+          "lab": "ByteDance",
+          "open": false,
+          "score": 1392,
+          "marge": 3,
+          "votes": 431450
+        },
+        {
+          "id": "grok-imagine-image",
+          "name": "Grok Imagine Image",
+          "lab": "xAI",
+          "open": false,
+          "score": 1392,
+          "marge": 6,
+          "votes": 37094
+        },
+        {
+          "id": "gemini-3-pro-image",
+          "name": "Gemini 3 Pro Image",
+          "lab": "Google",
+          "open": false,
+          "score": 1391,
+          "marge": 3,
+          "votes": 681026
+        },
+        {
+          "id": "chatgpt-image-latest",
+          "name": "ChatGPT Image Latest",
+          "lab": "OpenAI",
+          "open": false,
+          "score": 1388,
+          "marge": 3,
+          "votes": 656244
+        },
+        {
+          "id": "gemini-3-1-flash-image",
+          "name": "Gemini 3.1 Flash Image",
+          "lab": "Google",
+          "open": false,
+          "score": 1387,
+          "marge": 3,
+          "votes": 267715
+        }
+      ]
+    },
+    {
+      "key": "video",
+      "label": "Vidéo",
+      "desc": "Créer une vidéo à partir d'un texte",
+      "unit": "Elo",
+      "gaps": [
+        30,
+        70,
+        110,
+        150
+      ],
+      "models": [
+        {
+          "id": "muse-video-2",
+          "name": "Muse Video 2",
+          "lab": "Meta",
+          "open": false,
+          "score": 1595,
+          "marge": 32,
+          "votes": 1285
+        },
+        {
+          "id": "gemini-omni-1-2-flash",
+          "name": "Gemini Omni 1.2 Flash",
+          "lab": "Google",
+          "open": false,
+          "score": 1539,
+          "marge": 9,
+          "votes": 57301
+        },
+        {
+          "id": "gemini-omni-1-1-flash",
+          "name": "Gemini Omni 1.1 Flash",
+          "lab": "Google",
+          "open": false,
+          "score": 1513,
+          "marge": 15,
+          "votes": 1787
+        },
+        {
+          "id": "gemini-omni-flash",
+          "name": "Gemini Omni Flash",
+          "lab": "Google",
+          "open": false,
+          "score": 1511,
+          "marge": 8,
+          "votes": 66087
+        },
+        {
+          "id": "kling-4-0-20261103",
+          "name": "kling-4.0",
+          "lab": "Kling",
+          "open": false,
+          "score": 1507,
+          "marge": 16,
+          "votes": 1353
+        },
+        {
+          "id": "grok-imagine-video-1-5",
+          "name": "Grok Imagine Video 1.5",
+          "lab": "xAI",
+          "open": false,
+          "score": 1488,
+          "marge": 18,
+          "votes": 1249
+        },
+        {
+          "id": "dreamina-seedance-2-5",
+          "name": "Dreamina Seedance 2.5",
+          "lab": "ByteDance",
+          "open": false,
+          "score": 1486,
+          "marge": 8,
+          "votes": 43039
+        },
+        {
+          "id": "dreamina-seedance-2-0",
+          "name": "Dreamina Seedance 2.0",
+          "lab": "ByteDance",
+          "open": false,
+          "score": 1480,
+          "marge": 7,
+          "votes": 85381
+        },
+        {
+          "id": "wan-3-0",
+          "name": "Wan 3.0",
+          "lab": "Alibaba",
+          "open": false,
+          "score": 1476,
+          "marge": 12,
+          "votes": 3055
+        },
+        {
+          "id": "skyreels-v4",
+          "name": "SkyReels V4",
+          "lab": "Skyreel",
+          "open": false,
+          "score": 1458,
+          "marge": 18,
+          "votes": 1057
+        },
+        {
+          "id": "flux-3-video",
+          "name": "FLUX 3 Video",
+          "lab": "Black Forest Labs",
+          "open": false,
+          "score": 1457,
+          "marge": 9,
+          "votes": 45018
+        },
+        {
+          "id": "muse-video",
+          "name": "Muse Video",
+          "lab": "Meta",
+          "open": false,
+          "score": 1457,
+          "marge": 15,
+          "votes": 2221
+        },
+        {
+          "id": "minimax-h3",
+          "name": "MiniMax H3",
+          "lab": "MiniMax",
+          "open": true,
+          "score": 1455,
+          "marge": 8,
+          "votes": 46991
+        },
+        {
+          "id": "happyhorse-1-0",
+          "name": "HappyHorse 1.0",
+          "lab": "Aorizon",
+          "open": false,
+          "score": 1429,
+          "marge": 13,
+          "votes": 22879
+        },
+        {
+          "id": "sora-2-pro",
+          "name": "Sora 2 Pro",
+          "lab": "OpenAI",
+          "open": false,
+          "score": 1368,
+          "marge": 7,
+          "votes": 55860
+        },
+        {
+          "id": "veo-3-1",
+          "name": "Veo 3.1",
+          "lab": "Google",
+          "open": false,
+          "score": 1364,
+          "marge": 14,
+          "votes": 13772
+        },
+        {
+          "id": "veo-3-1-fast",
+          "name": "Veo 3.1 Fast",
+          "lab": "Google",
+          "open": false,
+          "score": 1361,
+          "marge": 10,
+          "votes": 40209
+        },
+        {
+          "id": "veo-3-fast",
+          "name": "Veo 3 Fast",
+          "lab": "Google",
+          "open": false,
+          "score": 1348,
+          "marge": 11,
+          "votes": 25269
+        },
+        {
+          "id": "grok-imagine-video",
+          "name": "Grok Imagine Video",
+          "lab": "xAI",
+          "open": false,
+          "score": 1343,
+          "marge": 6,
+          "votes": 211160
+        },
+        {
+          "id": "sora-2",
+          "name": "Sora 2",
+          "lab": "OpenAI",
+          "open": false,
+          "score": 1343,
+          "marge": 6,
+          "votes": 73873
+        }
+      ]
+    },
     {
       "key": "image_video",
       "label": "Image → vidéo",
@@ -2917,28 +3506,37 @@
   ],
   "changes": {
     "date": "2026-12-17",
-    "since": "2026-12-14",
+    "since": "2026-12-17",
     "items": [
       {
-        "type": "nouveau",
-        "id": "deepseek-v4-1-flash-1214",
-        "name": "DeepSeek V4.1 Flash 1214"
+        "type": "descend",
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "category": "chat",
+        "from": "A",
+        "to": "C"
       },
       {
-        "type": "retire",
-        "id": "muse-spark-1-3",
-        "name": "Muse Spark 1.3"
-      },
-      {
-        "type": "retire",
-        "id": "muse-spark-1-1",
-        "name": "Muse Spark 1.1"
+        "type": "descend",
+        "id": "gpt-6-2-astra",
+        "name": "GPT-6.2 Astra",
+        "category": "chat",
+        "from": "C",
+        "to": "D"
       },
       {
         "type": "descend",
         "id": "gemini-4-neon",
         "name": "Gemini 4 Neon",
-        "category": "global",
+        "category": "chat",
+        "from": "A",
+        "to": "B"
+      },
+      {
+        "type": "descend",
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "category": "chat",
         "from": "S",
         "to": "A"
       },
@@ -2946,23 +3544,39 @@
         "type": "descend",
         "id": "claude-opus-5-5",
         "name": "Claude Opus 5.5",
-        "category": "global",
+        "category": "chat",
         "from": "A",
-        "to": "B"
+        "to": "C"
       },
       {
         "type": "descend",
-        "id": "claude-sonnet-5-5",
-        "name": "Claude Sonnet 5.5",
-        "category": "global",
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "category": "chat",
         "from": "B",
         "to": "C"
       },
       {
         "type": "descend",
-        "id": "claude-opus-5",
-        "name": "Claude Opus 5",
-        "category": "global",
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5",
+        "category": "chat",
+        "from": "C",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gemini-4-argon",
+        "name": "Gemini 4 Argon",
+        "category": "chat",
+        "from": "S",
+        "to": "B"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-6-1-terra",
+        "name": "GPT-6.1 Terra",
+        "category": "chat",
         "from": "C",
         "to": "D"
       },
@@ -2970,7 +3584,7 @@
         "type": "descend",
         "id": "gpt-5-6-sol",
         "name": "GPT-5.6 Sol",
-        "category": "global",
+        "category": "chat",
         "from": "C",
         "to": "D"
       },
@@ -2978,137 +3592,17 @@
         "type": "descend",
         "id": "kimi-k3-1-pro",
         "name": "Kimi K3.1 Pro",
-        "category": "global",
+        "category": "chat",
         "from": "C",
         "to": "D"
       },
       {
-        "type": "monte",
-        "id": "claude-fable-5-2",
-        "name": "Claude Fable 5.2",
-        "category": "code",
+        "type": "descend",
+        "id": "claude-fable-5",
+        "name": "Claude Fable 5",
+        "category": "chat",
         "from": "A",
-        "to": "S"
-      },
-      {
-        "type": "monte",
-        "id": "gpt-6-2-astra",
-        "name": "GPT-6.2 Astra",
-        "category": "code",
-        "from": "A",
-        "to": "S"
-      },
-      {
-        "type": "monte",
-        "id": "claude-opus-5-5",
-        "name": "Claude Opus 5.5",
-        "category": "code",
-        "from": "A",
-        "to": "S"
-      },
-      {
-        "type": "monte",
-        "id": "gpt-6-astra",
-        "name": "GPT-6 Astra",
-        "category": "code",
-        "from": "C",
-        "to": "B"
-      },
-      {
-        "type": "monte",
-        "id": "gpt-6-2-sol",
-        "name": "GPT-6.2 Sol",
-        "category": "code",
-        "from": "B",
-        "to": "A"
-      },
-      {
-        "type": "monte",
-        "id": "claude-fable-5-1",
-        "name": "Claude Fable 5.1",
-        "category": "code",
-        "from": "C",
-        "to": "B"
-      },
-      {
-        "type": "monte",
-        "id": "gpt-6-1-terra",
-        "name": "GPT-6.1 Terra",
-        "category": "code",
-        "from": "C",
-        "to": "B"
-      },
-      {
-        "type": "monte",
-        "id": "gpt-5-5",
-        "name": "GPT-5.5",
-        "category": "code",
-        "from": "D",
         "to": "C"
-      },
-      {
-        "type": "monte",
-        "id": "claude-opus-4-6",
-        "name": "Claude Opus 4.6",
-        "category": "code",
-        "from": "D",
-        "to": "C"
-      },
-      {
-        "type": "monte",
-        "id": "kimi-k3",
-        "name": "Kimi K3",
-        "category": "code",
-        "from": "D",
-        "to": "C"
-      },
-      {
-        "type": "monte",
-        "id": "claude-fable-5-2",
-        "name": "Claude Fable 5.2",
-        "category": "agents",
-        "from": "A",
-        "to": "S"
-      },
-      {
-        "type": "monte",
-        "id": "gemini-4-carbon",
-        "name": "Gemini 4 Carbon",
-        "category": "agents",
-        "from": "A",
-        "to": "S"
-      },
-      {
-        "type": "monte",
-        "id": "gpt-5-6-sol",
-        "name": "GPT-5.6 Sol",
-        "category": "agents",
-        "from": "C",
-        "to": "B"
-      },
-      {
-        "type": "monte",
-        "id": "gpt-5-5",
-        "name": "GPT-5.5",
-        "category": "agents",
-        "from": "D",
-        "to": "C"
-      },
-      {
-        "type": "monte",
-        "id": "gemini-3-8-flash",
-        "name": "Gemini 3.8 Flash",
-        "category": "agents",
-        "from": "C",
-        "to": "B"
-      },
-      {
-        "type": "monte",
-        "id": "gpt-5-3-codex",
-        "name": "GPT-5.3-Codex",
-        "category": "agents",
-        "from": "C",
-        "to": "B"
       }
     ]
   }
