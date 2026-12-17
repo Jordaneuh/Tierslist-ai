@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """
-Met à jour data/tierlist.json à partir de l'export open data de BenchLeader.
+Met à jour data/tierlist.json à partir de l'export open data de BenchLeader,
+complété par Arena (votes humains), Epoch AI (épreuves détaillées) et OpenRouter
+(capacités : image, son, vidéo…). Voir scripts/sources.py.
 
 Uniquement la bibliothèque standard de Python : aucune dépendance à installer.
 
@@ -10,8 +12,8 @@ Règles :
   de la configuration suivante du même modèle.
 - On garde le top 30 au classement général, plus les meilleurs modèles open source.
 - Score absent -> null (jamais 0).
-- L'export ne contient pas l'Elo LMArena : la catégorie "chat" est reprise telle
-  quelle du fichier existant (mise à jour à la main).
+- Les catégories "chat", "francais", "ecriture"… viennent d'Arena ; "eci" d'Epoch AI.
+  Si une source complémentaire ne répond pas, ses notes sont reprises du fichier existant.
 - Les catégories (et leurs seuils "gaps") sont reprises du fichier existant :
   on peut les ajuster à la main sans toucher au script.
 - Si quoi que ce soit échoue (réseau, format, valeurs aberrantes), le fichier
@@ -31,6 +33,9 @@ import sys
 import urllib.request
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sources as src  # noqa: E402
+
 SOURCE_URL = "https://www.benchleader.com/data/leaderboard.json"
 SORTIE = Path(__file__).resolve().parent.parent / "data" / "tierlist.json"
 
@@ -47,6 +52,23 @@ CATEGORIES_PAR_DEFAUT = [
     {"key": "agents", "label": "Agents", "desc": "Agents autonomes, outils", "unit": "/100", "gaps": [3, 8, 15, 25]},
     {"key": "chat", "label": "Chat", "desc": "Préférence humaine (votes)", "unit": "Elo", "gaps": [10, 25, 40, 60]},
 ]
+
+# Catégories ajoutées (Arena, Epoch AI) : insérées si le fichier existant ne les a pas encore.
+CATEGORIES_EN_PLUS = [
+    {"key": "eci", "label": "Capacités", "desc": "Indice de capacités d'Epoch AI (des dizaines d'épreuves)", "unit": "ECI", "gaps": [2, 5, 9, 14]},
+    {"key": "francais", "label": "Français", "desc": "Votes des gens, questions en français", "unit": "Elo", "gaps": [12, 30, 50, 75]},
+    {"key": "ecriture", "label": "Écriture", "desc": "Votes des gens, écriture créative", "unit": "Elo", "gaps": [12, 30, 50, 75]},
+    {"key": "maths", "label": "Maths", "desc": "Votes des gens, questions de maths", "unit": "Elo", "gaps": [8, 18, 30, 45]},
+    {"key": "difficile", "label": "Difficile", "desc": "Votes des gens, questions difficiles", "unit": "Elo", "gaps": [10, 25, 40, 60]},
+    {"key": "vision", "label": "Vision", "desc": "Votes des gens, questions sur des images", "unit": "Elo", "gaps": [10, 25, 40, 60]},
+    {"key": "webdev", "label": "Sites web", "desc": "Votes des gens, création de sites et d'applis web", "unit": "Elo", "gaps": [40, 100, 150, 200]},
+]
+
+# Au-delà de ces marges (±), la note est marquée « provisoire » (⏳ dans l'app).
+MARGE_PROVISOIRE = {"global": 5.0, "eci": 4.0, "arena": 30.0}
+
+# Seuils par défaut des classements d'images / de vidéo (écart au meilleur, en Elo).
+GAPS_MEDIAS = {"image": [15, 35, 60, 90], "retouche": [20, 45, 70, 100], "video": [30, 70, 110, 150], "image_video": [30, 70, 110, 150]}
 
 # Détails affichés dans la fiche d'un modèle : clé dans tierlist.json -> champ BenchLeader.
 DETAILS = {
@@ -73,7 +95,10 @@ LIENS_LABOS = {
 TIERS = "SABCD"
 
 # Plages plausibles : au-delà, on considère que le format a changé et on s'arrête.
-PLAGES = {"global": (0, 100), "code": (0, 100), "agents": (0, 100), "chat": (800, 2000)}
+PLAGES = {
+    "global": (0, 100), "code": (0, 100), "agents": (0, 100), "eci": (0, 400),
+    **{cle: (500, 3000) for cle in ("chat", "francais", "ecriture", "maths", "difficile", "vision", "webdev")},
+}
 
 
 class DonneesInvalides(Exception):
@@ -154,17 +179,6 @@ def selectionner(modeles: list[dict]) -> list[dict]:
     return sorted(retenus, key=lambda m: m["scores"]["global"], reverse=True)
 
 
-def reporter_chat(modeles: list[dict], existant: dict | None) -> None:
-    """Reprend l'Elo "chat" du fichier existant (par id, sinon par nom)."""
-    anciens = (existant or {}).get("models", [])
-    par_id = {m.get("id"): m for m in anciens}
-    par_nom = {str(m.get("name", "")).lower(): m for m in anciens}
-    for m in modeles:
-        ancien = par_id.get(m["id"]) or par_nom.get(m["name"].lower())
-        chat = (ancien or {}).get("scores", {}).get("chat")
-        m["scores"]["chat"] = chat if isinstance(chat, (int, float)) and not isinstance(chat, bool) else None
-
-
 def valider(donnees: dict) -> None:
     modeles = donnees["models"]
     if len(modeles) < MIN_MODELES:
@@ -235,7 +249,107 @@ def calculer_changements(anciens: list[dict], nouveaux: list[dict], categories: 
     return changements
 
 
-def construire(source: dict, existant: dict | None) -> dict:
+def fusionner_categories(existantes: list[dict] | None) -> list[dict]:
+    """Les catégories du fichier (seuils réglés à la main conservés) + les nouvelles."""
+    categories = [dict(c) for c in (existantes or CATEGORIES_PAR_DEFAUT)]
+    cles = {c["key"] for c in categories}
+    categories += [dict(c) for c in CATEGORIES_EN_PLUS if c["key"] not in cles]
+    return categories
+
+
+def reporter_notes(modeles: list[dict], existant: dict | None, cles: list[str]) -> None:
+    """Reprend du fichier existant les notes [cles] (source complémentaire indisponible)."""
+    anciens = (existant or {}).get("models", [])
+    par_id = {m.get("id"): m for m in anciens}
+    par_nom = {str(m.get("name", "")).lower(): m for m in anciens}
+    for m in modeles:
+        ancien = par_id.get(m["id"]) or par_nom.get(m["name"].lower()) or {}
+        for cle in cles:
+            v = (ancien.get("scores") or {}).get(cle)
+            m["scores"][cle] = v if isinstance(v, (int, float)) and not isinstance(v, bool) else None
+        for champ in ("capabilities", "benchmarks"):
+            if champ in ancien and champ not in m:
+                m[champ] = ancien[champ]
+
+
+def enrichir(modeles: list[dict], extras: dict, existant: dict | None, journal=print) -> list[dict]:
+    """Ajoute à chaque modèle ses notes Arena / Epoch, ses capacités et ses épreuves. Renvoie les sources utilisées."""
+    utilisees = []
+    arena = extras.get("arena") or {}
+    epoch = extras.get("epoch")
+    openrouter = extras.get("openrouter")
+    a_reporter = [c for c in src.ARENA_CATEGORIES if c not in arena] + ([] if epoch is not None else ["eci"])
+    reporter_notes(modeles, existant, a_reporter)
+
+    for m in modeles:
+        cle = src.cle_nom(m["name"])
+        provisoire = []
+        ci = (m.get("details") or {}).get("indexCi")
+        if ci is not None and ci > MARGE_PROVISOIRE["global"]:
+            provisoire.append("global")
+        for cat, notes in arena.items():
+            n = notes.get(cle)
+            m["scores"][cat] = n["note"] if n else None
+            if n and n["marge"] is not None and n["marge"] > MARGE_PROVISOIRE["arena"]:
+                provisoire.append(cat)
+        if epoch is not None:
+            e = epoch.get(cle) or {}
+            m["scores"]["eci"] = e.get("eci")
+            if e.get("eciMarge") is not None:
+                m.setdefault("details", {})["eciCi"] = e["eciMarge"]
+                if e["eciMarge"] > MARGE_PROVISOIRE["eci"]:
+                    provisoire.append("eci")
+            if e.get("epreuves") or e.get("horizon"):
+                m["benchmarks"] = {
+                    "epreuves": [
+                        {"nom": titre, "score": e["epreuves"][titre], "desc": desc}
+                        for titre, _, _, _, desc in src.EPOCH_EPREUVES if titre in e.get("epreuves", {})
+                    ],
+                    "horizonMinutes": e.get("horizon"),
+                }
+            else:
+                m.pop("benchmarks", None)
+        if openrouter is not None:
+            c = openrouter.get(cle)
+            if c:
+                m["capabilities"] = c
+            else:
+                m.pop("capabilities", None)
+        if provisoire:
+            m["uncertain"] = provisoire
+
+    if arena:
+        utilisees.append({"name": "Arena", "url": "https://arena.ai/leaderboard", "license": "CC BY 4.0", "role": "Votes des gens (Chat, Français, Écriture, Maths, Vision, Sites web, Images, Vidéo)"})
+    if epoch is not None:
+        utilisees.append({"name": "Epoch AI", "url": "https://epoch.ai/benchmarks", "license": "CC BY 4.0", "role": "Indice de capacités et épreuves détaillées"})
+    if openrouter is not None:
+        utilisees.append({"name": "OpenRouter", "url": "https://openrouter.ai/models", "license": "", "role": "Capacités (image, son, vidéo, contexte)"})
+
+    # Ce qui n'a pas été reconnu : à ajouter dans sources.ALIAS si besoin.
+    for nom_source, donnees in (("Arena", arena.get("chat")), ("Epoch", epoch), ("OpenRouter", openrouter)):
+        if donnees is not None:
+            manquants = [m["name"] for m in modeles if src.cle_nom(m["name"]) not in donnees]
+            if manquants:
+                journal(f"{nom_source} : pas trouvé pour {', '.join(manquants)}")
+    return utilisees
+
+
+def construire_medias(extras: dict, existant: dict | None) -> list[dict]:
+    """Les classements des IA d'images et de vidéo (seuils réglés à la main conservés)."""
+    anciens = {m.get("key"): m for m in (existant or {}).get("media", [])}
+    medias = []
+    for cle, (_, _, label, desc) in src.ARENA_MEDIAS.items():
+        modeles = (extras.get("medias") or {}).get(cle)
+        if not modeles:
+            if cle in anciens:
+                medias.append(anciens[cle])  # source indisponible : on garde la dernière version
+            continue
+        gaps = (anciens.get(cle) or {}).get("gaps") or GAPS_MEDIAS.get(cle, [15, 35, 60, 90])
+        medias.append({"key": cle, "label": label, "desc": desc, "unit": "Elo", "gaps": gaps, "models": modeles})
+    return medias
+
+
+def construire(source: dict, existant: dict | None, extras: dict | None = None, journal=print) -> dict:
     lignes = source.get("rows")
     if not isinstance(lignes, list) or not lignes:
         raise DonneesInvalides("champ 'rows' absent ou vide : le format de l'export a peut-être changé")
@@ -244,8 +358,17 @@ def construire(source: dict, existant: dict | None) -> dict:
         raise DonneesInvalides(f"date 'as_of' invalide : {date!r}")
 
     modeles = selectionner(regrouper_par_modele(lignes))
-    reporter_chat(modeles, existant)
-    categories = (existant or {}).get("categories") or CATEGORIES_PAR_DEFAUT
+    if extras is None:
+        # Sans sources complémentaires (tests, ou --sans-extras) : tout est repris du fichier existant.
+        categories = (existant or {}).get("categories") or CATEGORIES_PAR_DEFAUT
+        cles_extra = [c["key"] for c in categories if c["key"] not in CHAMPS]
+        reporter_notes(modeles, existant, cles_extra)
+        sources_en_plus = (existant or {}).get("sources", [])
+        medias = (existant or {}).get("media", [])
+    else:
+        categories = fusionner_categories((existant or {}).get("categories"))
+        sources_en_plus = enrichir(modeles, extras, existant, journal)
+        medias = construire_medias(extras, existant)
 
     donnees = {
         "updatedAt": date,
@@ -254,6 +377,10 @@ def construire(source: dict, existant: dict | None) -> dict:
         "labs": {lab: url for lab, url in LIENS_LABOS.items() if any(m["lab"] == lab for m in modeles)},
         "models": modeles,
     }
+    if sources_en_plus:
+        donnees["sources"] = sources_en_plus
+    if medias:
+        donnees["media"] = medias
     valider(donnees)
 
     # Changements depuis la version précédente. S'il n'y en a aucun, on garde les derniers connus.
@@ -272,6 +399,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--source", type=Path, help="fichier leaderboard.json local au lieu du téléchargement")
     parser.add_argument("--sortie", type=Path, default=SORTIE)
+    parser.add_argument("--sans-extras", action="store_true", help="sans Arena / Epoch AI / OpenRouter")
     args = parser.parse_args()
 
     existant = None
@@ -280,7 +408,8 @@ def main() -> int:
 
     try:
         source = json.loads(args.source.read_text(encoding="utf-8")) if args.source else telecharger(SOURCE_URL)
-        donnees = construire(source, existant)
+        extras = None if args.sans_extras else src.recuperer_tout(journal=lambda t: print(t, file=sys.stderr))
+        donnees = construire(source, existant, extras, journal=lambda t: print(t, file=sys.stderr))
     except Exception as erreur:  # réseau, JSON, format… : on ne touche à rien
         print(f"ÉCHEC, fichier inchangé : {erreur}", file=sys.stderr)
         return 1
