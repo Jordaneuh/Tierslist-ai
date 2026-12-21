@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-21",
   "source": {
     "name": "BenchLeader",
     "url": "https://www.benchleader.com",
@@ -153,30 +153,30 @@
       "open": false,
       "price": 16.0,
       "scores": {
-        "global": 83.9,
-        "code": 86.4,
-        "agents": 87.3,
+        "global": 86.3,
+        "code": 86.0,
+        "agents": 100.0,
         "chat": 1507,
-        "francais": 1553,
+        "francais": 1556,
         "ecriture": 1523,
         "maths": 1518,
         "difficile": 1522,
         "vision": 1302,
-        "webdev": 1817,
-        "eci": 172.1
+        "webdev": 1818,
+        "eci": 172.5
       },
       "effort": "xhigh",
       "url": "https://www.benchleader.com/models/claude-fable-5-2",
       "details": {
-        "reasoning": 86.4,
+        "reasoning": 85.8,
         "math": null,
-        "knowledge": 89.6,
-        "indexCi": 5.4,
-        "speed": 109.0,
-        "firstAnswer": 90.8,
+        "knowledge": 88.7,
+        "indexCi": 5.5,
+        "speed": 110.0,
+        "firstAnswer": 67.8,
         "priceIn": 8.0,
         "priceOut": 40.0,
-        "eciCi": 3.3
+        "eciCi": 3.4
       },
       "capabilities": {
         "entrees": [
@@ -238,30 +238,30 @@
       "open": false,
       "price": 16.0,
       "scores": {
-        "global": 81.5,
-        "code": 88.7,
-        "agents": 90.0,
-        "chat": 1549,
+        "global": 82.9,
+        "code": 83.9,
+        "agents": 96.0,
+        "chat": 1550,
         "francais": null,
-        "ecriture": 1524,
-        "maths": null,
-        "difficile": 1561,
+        "ecriture": 1534,
+        "maths": 1590,
+        "difficile": 1568,
         "vision": null,
-        "webdev": 1949,
-        "eci": 175.1
+        "webdev": 1942,
+        "eci": 174.7
       },
-      "effort": "max",
+      "effort": "xhigh",
       "url": "https://www.benchleader.com/models/gpt-6-3-astra",
       "details": {
-        "reasoning": 80.9,
-        "math": 77.5,
-        "knowledge": 77.9,
-        "indexCi": 4.5,
-        "speed": 60.0,
-        "firstAnswer": 139.7,
+        "reasoning": 83.7,
+        "math": null,
+        "knowledge": 78.1,
+        "indexCi": 5.4,
+        "speed": 54.0,
+        "firstAnswer": 42.9,
         "priceIn": 8.0,
         "priceOut": 40.0,
-        "eciCi": 4.3
+        "eciCi": 3.9
       },
       "capabilities": {
         "entrees": [
@@ -290,6 +290,11 @@
             "desc": "Maths de niveau recherche"
           },
           {
+            "nom": "ARC-AGI-2",
+            "score": 95.8,
+            "desc": "Énigmes de logique visuelle"
+          },
+          {
             "nom": "SimpleQA",
             "score": 76.4,
             "desc": "Répondre juste sans inventer (faits)"
@@ -303,8 +308,92 @@
         "horizonMinutes": null
       },
       "uncertain": [
-        "eci"
+        "global",
+        "maths"
       ]
+    },
+    {
+      "id": "gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "lab": "Google",
+      "open": false,
+      "price": 6.0,
+      "scores": {
+        "global": 82.3,
+        "code": 82.5,
+        "agents": 84.5,
+        "chat": 1514,
+        "francais": 1534,
+        "ecriture": 1513,
+        "maths": 1524,
+        "difficile": 1540,
+        "vision": null,
+        "webdev": 1759,
+        "eci": 170.5
+      },
+      "effort": "high",
+      "url": "https://www.benchleader.com/models/gemini-4-neon",
+      "details": {
+        "reasoning": 79.4,
+        "math": null,
+        "knowledge": 82.9,
+        "indexCi": 3.9,
+        "speed": 127.0,
+        "firstAnswer": 27.3,
+        "priceIn": 3.0,
+        "priceOut": 15.0,
+        "eciCi": 3.1
+      },
+      "capabilities": {
+        "entrees": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1048576,
+        "reflexion": true,
+        "outils": true
+      },
+      "benchmarks": {
+        "epreuves": [
+          {
+            "nom": "GPQA Diamond",
+            "score": 96.3,
+            "desc": "Questions de sciences niveau doctorat"
+          },
+          {
+            "nom": "FrontierMath",
+            "score": 91.2,
+            "desc": "Maths de niveau recherche"
+          },
+          {
+            "nom": "ARC-AGI-2",
+            "score": 93.8,
+            "desc": "Énigmes de logique visuelle"
+          },
+          {
+            "nom": "SimpleQA",
+            "score": 75.2,
+            "desc": "Répondre juste sans inventer (faits)"
+          },
+          {
+            "nom": "Remote Labor Index",
+            "score": 23.3,
+            "desc": "Vraies missions de freelance réussies"
+          },
+          {
+            "nom": "Échecs",
+            "score": 83.0,
+            "desc": "Problèmes d'échecs"
+          }
+        ],
+        "horizonMinutes": null
+      }
     },
     {
       "id": "gpt-6-2-astra",
@@ -313,27 +402,27 @@
       "open": false,
       "price": 16.0,
       "scores": {
-        "global": 80.3,
-        "code": 86.6,
-        "agents": 85.1,
+        "global": 78.7,
+        "code": 85.9,
+        "agents": 79.7,
         "chat": 1461,
-        "francais": 1460,
-        "ecriture": 1453,
-        "maths": 1478,
+        "francais": 1459,
+        "ecriture": 1452,
+        "maths": 1475,
         "difficile": 1483,
         "vision": null,
-        "webdev": 1776,
-        "eci": 170.5
+        "webdev": 1777,
+        "eci": 170.9
       },
       "effort": "medium",
       "url": "https://www.benchleader.com/models/gpt-6-2-astra",
       "details": {
-        "reasoning": 79.2,
+        "reasoning": 78.6,
         "math": null,
-        "knowledge": 79.0,
-        "indexCi": 3.8,
-        "speed": 60.0,
-        "firstAnswer": 3.8,
+        "knowledge": 78.1,
+        "indexCi": 3.4,
+        "speed": 53.0,
+        "firstAnswer": 2.4,
         "priceIn": 8.0,
         "priceOut": 40.0,
         "eciCi": 3.2
@@ -383,200 +472,33 @@
       }
     },
     {
-      "id": "gemini-4-neon",
-      "name": "Gemini 4 Neon",
-      "lab": "Google",
-      "open": false,
-      "price": 6.0,
-      "scores": {
-        "global": 79.9,
-        "code": 80.0,
-        "agents": 86.9,
-        "chat": 1511,
-        "francais": 1535,
-        "ecriture": 1514,
-        "maths": 1526,
-        "difficile": 1538,
-        "vision": null,
-        "webdev": 1758,
-        "eci": 170.5
-      },
-      "effort": "xhigh",
-      "url": "https://www.benchleader.com/models/gemini-4-neon",
-      "details": {
-        "reasoning": 76.6,
-        "math": 73.7,
-        "knowledge": 82.9,
-        "indexCi": 3.7,
-        "speed": 119.0,
-        "firstAnswer": 53.6,
-        "priceIn": 3.0,
-        "priceOut": 15.0,
-        "eciCi": 3.3
-      },
-      "capabilities": {
-        "entrees": [
-          "audio",
-          "file",
-          "image",
-          "text",
-          "video"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1048576,
-        "reflexion": true,
-        "outils": true
-      },
-      "benchmarks": {
-        "epreuves": [
-          {
-            "nom": "GPQA Diamond",
-            "score": 96.3,
-            "desc": "Questions de sciences niveau doctorat"
-          },
-          {
-            "nom": "FrontierMath",
-            "score": 91.2,
-            "desc": "Maths de niveau recherche"
-          },
-          {
-            "nom": "ARC-AGI-2",
-            "score": 93.8,
-            "desc": "Énigmes de logique visuelle"
-          },
-          {
-            "nom": "SimpleQA",
-            "score": 75.2,
-            "desc": "Répondre juste sans inventer (faits)"
-          },
-          {
-            "nom": "Échecs",
-            "score": 83.0,
-            "desc": "Problèmes d'échecs"
-          }
-        ],
-        "horizonMinutes": null
-      },
-      "uncertain": [
-        "francais"
-      ]
-    },
-    {
-      "id": "gemini-4-carbon",
-      "name": "Gemini 4 Carbon",
-      "lab": "Google",
-      "open": false,
-      "price": 8.0,
-      "scores": {
-        "global": 79.7,
-        "code": 78.7,
-        "agents": 87.0,
-        "chat": 1528,
-        "francais": 1525,
-        "ecriture": 1546,
-        "maths": 1525,
-        "difficile": 1552,
-        "vision": null,
-        "webdev": 1758,
-        "eci": 168.6
-      },
-      "effort": "high",
-      "url": "https://www.benchleader.com/models/gemini-4-carbon",
-      "details": {
-        "reasoning": 77.3,
-        "math": 73.3,
-        "knowledge": 80.8,
-        "indexCi": 3.2,
-        "speed": 84.0,
-        "firstAnswer": 67.5,
-        "priceIn": 4.0,
-        "priceOut": 20.0,
-        "eciCi": 3.0
-      },
-      "capabilities": {
-        "entrees": [
-          "audio",
-          "file",
-          "image",
-          "text",
-          "video"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1048576,
-        "reflexion": true,
-        "outils": true
-      },
-      "benchmarks": {
-        "epreuves": [
-          {
-            "nom": "GPQA Diamond",
-            "score": 96.5,
-            "desc": "Questions de sciences niveau doctorat"
-          },
-          {
-            "nom": "FrontierMath",
-            "score": 90.5,
-            "desc": "Maths de niveau recherche"
-          },
-          {
-            "nom": "ARC-AGI-2",
-            "score": 94.2,
-            "desc": "Énigmes de logique visuelle"
-          },
-          {
-            "nom": "SimpleQA",
-            "score": 77.7,
-            "desc": "Répondre juste sans inventer (faits)"
-          },
-          {
-            "nom": "Remote Labor Index",
-            "score": 20.0,
-            "desc": "Vraies missions de freelance réussies"
-          },
-          {
-            "nom": "Échecs",
-            "score": 78.0,
-            "desc": "Problèmes d'échecs"
-          }
-        ],
-        "horizonMinutes": null
-      },
-      "uncertain": [
-        "francais"
-      ]
-    },
-    {
       "id": "claude-opus-5-5",
       "name": "Claude Opus 5.5",
       "lab": "Anthropic",
       "open": false,
       "price": 8.0,
       "scores": {
-        "global": 78.7,
-        "code": 86.4,
-        "agents": 79.7,
+        "global": 78.6,
+        "code": 86.0,
+        "agents": 80.8,
         "chat": 1504,
-        "francais": 1516,
+        "francais": 1515,
         "ecriture": 1515,
         "maths": 1509,
-        "difficile": 1527,
+        "difficile": 1526,
         "vision": 1292,
-        "webdev": 1818,
-        "eci": 167.8
+        "webdev": 1819,
+        "eci": 168.2
       },
       "effort": "max",
       "url": "https://www.benchleader.com/models/claude-opus-5-5",
       "details": {
-        "reasoning": 76.9,
-        "math": 78.1,
-        "knowledge": 80.8,
-        "indexCi": 3.8,
-        "speed": 113.0,
-        "firstAnswer": 384.3,
+        "reasoning": 76.4,
+        "math": 77.9,
+        "knowledge": 80.4,
+        "indexCi": 3.7,
+        "speed": 119.0,
+        "firstAnswer": 350.2,
         "priceIn": 4.0,
         "priceOut": 20.0,
         "eciCi": 2.8
@@ -631,36 +553,170 @@
       }
     },
     {
+      "id": "gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "lab": "Google",
+      "open": false,
+      "price": 8.0,
+      "scores": {
+        "global": 78.5,
+        "code": 78.2,
+        "agents": 79.2,
+        "chat": 1527,
+        "francais": 1525,
+        "ecriture": 1545,
+        "maths": 1526,
+        "difficile": 1552,
+        "vision": null,
+        "webdev": 1757,
+        "eci": 169.1
+      },
+      "effort": "high",
+      "url": "https://www.benchleader.com/models/gemini-4-carbon",
+      "details": {
+        "reasoning": 76.9,
+        "math": 73.2,
+        "knowledge": 80.5,
+        "indexCi": 3.0,
+        "speed": 94.0,
+        "firstAnswer": 63.1,
+        "priceIn": 4.0,
+        "priceOut": 20.0,
+        "eciCi": 3.0
+      },
+      "capabilities": {
+        "entrees": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1048576,
+        "reflexion": true,
+        "outils": true
+      },
+      "benchmarks": {
+        "epreuves": [
+          {
+            "nom": "GPQA Diamond",
+            "score": 96.5,
+            "desc": "Questions de sciences niveau doctorat"
+          },
+          {
+            "nom": "FrontierMath",
+            "score": 90.5,
+            "desc": "Maths de niveau recherche"
+          },
+          {
+            "nom": "ARC-AGI-2",
+            "score": 94.2,
+            "desc": "Énigmes de logique visuelle"
+          },
+          {
+            "nom": "SimpleQA",
+            "score": 77.7,
+            "desc": "Répondre juste sans inventer (faits)"
+          },
+          {
+            "nom": "Remote Labor Index",
+            "score": 20.0,
+            "desc": "Vraies missions de freelance réussies"
+          },
+          {
+            "nom": "Échecs",
+            "score": 78.0,
+            "desc": "Problèmes d'échecs"
+          }
+        ],
+        "horizonMinutes": null
+      }
+    },
+    {
+      "id": "gemini-helium",
+      "name": "Gemini Helium",
+      "lab": "Google",
+      "open": false,
+      "price": 3.0,
+      "scores": {
+        "global": 76.3,
+        "code": 77.5,
+        "agents": 82.2,
+        "chat": 1496,
+        "francais": 1501,
+        "ecriture": 1497,
+        "maths": 1504,
+        "difficile": 1514,
+        "vision": null,
+        "webdev": 1755,
+        "eci": null
+      },
+      "effort": "xhigh",
+      "url": "https://www.benchleader.com/models/gemini-helium",
+      "details": {
+        "reasoning": 78.1,
+        "math": 65.8,
+        "knowledge": 79.8,
+        "indexCi": 4.1,
+        "speed": 243.0,
+        "firstAnswer": 26.2,
+        "priceIn": 1.5,
+        "priceOut": 7.5
+      },
+      "capabilities": {
+        "entrees": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1048576,
+        "reflexion": true,
+        "outils": true
+      },
+      "uncertain": [
+        "francais",
+        "maths"
+      ]
+    },
+    {
       "id": "gemini-4-hydrogen",
       "name": "Gemini 4 Hydrogen",
       "lab": "Google",
       "open": false,
       "price": 3.0,
       "scores": {
-        "global": 77.6,
-        "code": 76.1,
-        "agents": 77.0,
-        "chat": 1495,
-        "francais": 1505,
-        "ecriture": 1498,
-        "maths": 1517,
-        "difficile": 1515,
+        "global": 76.3,
+        "code": 75.2,
+        "agents": 72.9,
+        "chat": 1494,
+        "francais": 1499,
+        "ecriture": 1500,
+        "maths": 1516,
+        "difficile": 1514,
         "vision": null,
-        "webdev": 1701,
-        "eci": 165.6
+        "webdev": 1698,
+        "eci": 165.8
       },
       "effort": "high",
       "url": "https://www.benchleader.com/models/gemini-4-hydrogen",
       "details": {
-        "reasoning": 77.5,
+        "reasoning": 76.8,
         "math": null,
-        "knowledge": 78.4,
-        "indexCi": 2.1,
-        "speed": 192.0,
-        "firstAnswer": 14.4,
+        "knowledge": 77.5,
+        "indexCi": 2.5,
+        "speed": 197.0,
+        "firstAnswer": 13.8,
         "priceIn": 1.5,
         "priceOut": 7.5,
-        "eciCi": 2.7
+        "eciCi": 2.6
       },
       "capabilities": {
         "entrees": [
@@ -700,6 +756,11 @@
             "desc": "Répondre juste sans inventer (faits)"
           },
           {
+            "nom": "Remote Labor Index",
+            "score": 15.0,
+            "desc": "Vraies missions de freelance réussies"
+          },
+          {
             "nom": "Échecs",
             "score": 60.0,
             "desc": "Problèmes d'échecs"
@@ -715,27 +776,27 @@
       "open": false,
       "price": 20.0,
       "scores": {
-        "global": 76.6,
-        "code": 76.7,
-        "agents": 77.1,
+        "global": 76.2,
+        "code": 76.3,
+        "agents": 76.7,
         "chat": 1478,
-        "francais": 1501,
-        "ecriture": 1453,
-        "maths": 1482,
+        "francais": 1500,
+        "ecriture": 1454,
+        "maths": 1483,
         "difficile": 1504,
         "vision": 1280,
         "webdev": 1766,
-        "eci": 168.7
+        "eci": 169.1
       },
       "effort": "high",
       "url": "https://www.benchleader.com/models/gpt-6-astra",
       "details": {
-        "reasoning": 81.1,
-        "math": 85.8,
-        "knowledge": 78.9,
-        "indexCi": 3.4,
-        "speed": 58.0,
-        "firstAnswer": 65.8,
+        "reasoning": 80.5,
+        "math": 85.7,
+        "knowledge": 78.0,
+        "indexCi": 3.3,
+        "speed": 63.0,
+        "firstAnswer": 21.1,
         "priceIn": 10.0,
         "priceOut": 50.0,
         "eciCi": 2.9
@@ -801,27 +862,27 @@
       "open": false,
       "price": 4.0,
       "scores": {
-        "global": 76.6,
-        "code": 81.3,
-        "agents": 77.0,
-        "chat": 1466,
-        "francais": 1487,
+        "global": 75.7,
+        "code": 79.3,
+        "agents": 77.1,
+        "chat": 1465,
+        "francais": 1486,
         "ecriture": 1436,
-        "maths": 1487,
-        "difficile": 1487,
+        "maths": 1486,
+        "difficile": 1486,
         "vision": null,
         "webdev": 1755,
-        "eci": 168.2
+        "eci": 168.5
       },
-      "effort": "medium",
+      "effort": "high",
       "url": "https://www.benchleader.com/models/gpt-6-2-sol",
       "details": {
-        "reasoning": 74.8,
+        "reasoning": 76.3,
         "math": null,
-        "knowledge": 73.4,
-        "indexCi": 3.2,
-        "speed": 65.0,
-        "firstAnswer": 3.9,
+        "knowledge": 74.6,
+        "indexCi": 2.9,
+        "speed": 69.0,
+        "firstAnswer": 11.8,
         "priceIn": 2.0,
         "priceOut": 10.0,
         "eciCi": 3.0
@@ -877,30 +938,30 @@
       "open": false,
       "price": 20.0,
       "scores": {
-        "global": 76.0,
-        "code": 75.1,
-        "agents": 79.2,
-        "chat": 1500,
-        "francais": 1508,
-        "ecriture": 1491,
-        "maths": 1528,
-        "difficile": 1519,
+        "global": 75.6,
+        "code": 74.5,
+        "agents": 78.8,
+        "chat": 1501,
+        "francais": 1509,
+        "ecriture": 1492,
+        "maths": 1527,
+        "difficile": 1520,
         "vision": 1289,
         "webdev": 1743,
-        "eci": 166.1
+        "eci": 166.4
       },
       "effort": "xhigh",
       "url": "https://www.benchleader.com/models/claude-fable-5-1",
       "details": {
-        "reasoning": 78.6,
+        "reasoning": 78.1,
         "math": null,
-        "knowledge": 80.7,
+        "knowledge": 80.1,
         "indexCi": 2.5,
-        "speed": 90.0,
-        "firstAnswer": 66.0,
+        "speed": 86.0,
+        "firstAnswer": 38.8,
         "priceIn": 10.0,
         "priceOut": 50.0,
-        "eciCi": 2.6
+        "eciCi": 2.7
       },
       "capabilities": {
         "entrees": [
@@ -963,30 +1024,30 @@
       "open": false,
       "price": 4.0,
       "scores": {
-        "global": 74.7,
-        "code": 79.3,
-        "agents": 84.6,
+        "global": 74.3,
+        "code": 78.9,
+        "agents": 84.8,
         "chat": 1473,
         "francais": 1498,
         "ecriture": 1461,
-        "maths": 1490,
+        "maths": 1492,
         "difficile": 1498,
         "vision": 1264,
         "webdev": 1771,
-        "eci": 165.7
+        "eci": 166.0
       },
       "effort": "max",
       "url": "https://www.benchleader.com/models/claude-sonnet-5-5",
       "details": {
-        "reasoning": 72.5,
-        "math": 76.2,
-        "knowledge": 66.3,
+        "reasoning": 71.9,
+        "math": 76.0,
+        "knowledge": 65.9,
         "indexCi": 3.4,
-        "speed": 146.0,
-        "firstAnswer": 269.3,
+        "speed": 153.0,
+        "firstAnswer": 249.9,
         "priceIn": 2.0,
         "priceOut": 10.0,
-        "eciCi": 2.7
+        "eciCi": 2.6
       },
       "capabilities": {
         "entrees": [
@@ -1044,30 +1105,30 @@
       "open": false,
       "price": 4.0,
       "scores": {
-        "global": 74.1,
-        "code": 73.6,
-        "agents": 78.5,
+        "global": 73.6,
+        "code": 72.9,
+        "agents": 76.7,
         "chat": 1482,
-        "francais": 1498,
+        "francais": 1496,
         "ecriture": 1448,
-        "maths": 1502,
-        "difficile": 1506,
+        "maths": 1501,
+        "difficile": 1505,
         "vision": 1289,
-        "webdev": 1750,
-        "eci": 167.9
+        "webdev": 1751,
+        "eci": 168.3
       },
       "effort": "high",
       "url": "https://www.benchleader.com/models/gpt-6-1-sol",
       "details": {
-        "reasoning": 77.2,
+        "reasoning": 76.6,
         "math": null,
-        "knowledge": 77.0,
-        "indexCi": 3.0,
-        "speed": 48.0,
-        "firstAnswer": 59.3,
+        "knowledge": 76.1,
+        "indexCi": 2.9,
+        "speed": 47.0,
+        "firstAnswer": 21.8,
         "priceIn": 2.0,
         "priceOut": 10.0,
-        "eciCi": 2.8
+        "eciCi": 2.9
       },
       "capabilities": {
         "entrees": [
@@ -1120,9 +1181,9 @@
       "open": false,
       "price": null,
       "scores": {
-        "global": 72.3,
-        "code": 77.8,
-        "agents": 74.0,
+        "global": 71.9,
+        "code": 77.3,
+        "agents": 74.2,
         "chat": null,
         "francais": null,
         "ecriture": null,
@@ -1135,10 +1196,10 @@
       "effort": "max",
       "url": "https://www.benchleader.com/models/muse-wonder-full",
       "details": {
-        "reasoning": 74.3,
+        "reasoning": 73.3,
         "math": null,
-        "knowledge": 68.5,
-        "indexCi": 3.3,
+        "knowledge": 67.8,
+        "indexCi": 3.2,
         "speed": null,
         "firstAnswer": null,
         "priceIn": null,
@@ -1152,30 +1213,30 @@
       "open": false,
       "price": 8.0,
       "scores": {
-        "global": 72.1,
-        "code": 73.2,
-        "agents": 73.1,
+        "global": 71.8,
+        "code": 72.8,
+        "agents": 72.2,
         "chat": 1523,
-        "francais": 1547,
+        "francais": 1548,
         "ecriture": 1526,
         "maths": 1532,
         "difficile": 1548,
         "vision": null,
         "webdev": 1684,
-        "eci": 166.1
+        "eci": 166.5
       },
       "effort": "high",
       "url": "https://www.benchleader.com/models/gemini-4-argon",
       "details": {
-        "reasoning": 73.3,
-        "math": 71.4,
-        "knowledge": 74.5,
+        "reasoning": 72.8,
+        "math": 71.3,
+        "knowledge": 74.2,
         "indexCi": 2.9,
-        "speed": 79.0,
-        "firstAnswer": 45.2,
+        "speed": 93.0,
+        "firstAnswer": 65.4,
         "priceIn": 4.0,
         "priceOut": 20.0,
-        "eciCi": 2.6
+        "eciCi": 2.7
       },
       "capabilities": {
         "entrees": [
@@ -1235,27 +1296,27 @@
       "open": false,
       "price": 2.0,
       "scores": {
-        "global": 71.0,
-        "code": 74.6,
-        "agents": 77.8,
-        "chat": 1473,
-        "francais": 1508,
+        "global": 70.5,
+        "code": 74.2,
+        "agents": 75.6,
+        "chat": 1475,
+        "francais": 1504,
         "ecriture": 1453,
-        "maths": 1473,
+        "maths": 1474,
         "difficile": 1496,
         "vision": 1266,
         "webdev": 1692,
-        "eci": 166.8
+        "eci": 167.1
       },
       "effort": "max",
       "url": "https://www.benchleader.com/models/gpt-6-1-terra",
       "details": {
-        "reasoning": 71.4,
-        "math": 71.2,
-        "knowledge": 70.2,
-        "indexCi": 3.1,
-        "speed": 59.0,
-        "firstAnswer": 243.6,
+        "reasoning": 70.9,
+        "math": 71.1,
+        "knowledge": 69.8,
+        "indexCi": 2.8,
+        "speed": 61.0,
+        "firstAnswer": 208.0,
         "priceIn": 1.0,
         "priceOut": 5.0,
         "eciCi": 2.8
@@ -1300,167 +1361,15 @@
       }
     },
     {
-      "id": "qwen4",
-      "name": "Qwen4 Max",
-      "lab": "Alibaba",
-      "open": false,
-      "price": 2.1,
-      "scores": {
-        "global": 69.9,
-        "code": 80.4,
-        "agents": 71.2,
-        "chat": null,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "difficile": null,
-        "vision": null,
-        "webdev": 1739,
-        "eci": 159.8
-      },
-      "effort": "xhigh",
-      "url": "https://www.benchleader.com/models/qwen4",
-      "details": {
-        "reasoning": 63.0,
-        "math": 67.9,
-        "knowledge": 67.0,
-        "indexCi": 3.3,
-        "speed": 89.0,
-        "firstAnswer": 77.2,
-        "priceIn": 1.4,
-        "priceOut": 4.2,
-        "eciCi": 2.2
-      },
-      "capabilities": {
-        "entrees": [
-          "image",
-          "text",
-          "video"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1000000,
-        "reflexion": true,
-        "outils": true
-      },
-      "benchmarks": {
-        "epreuves": [
-          {
-            "nom": "GPQA Diamond",
-            "score": 94.0,
-            "desc": "Questions de sciences niveau doctorat"
-          },
-          {
-            "nom": "FrontierMath",
-            "score": 78.6,
-            "desc": "Maths de niveau recherche"
-          },
-          {
-            "nom": "SimpleQA",
-            "score": 54.1,
-            "desc": "Répondre juste sans inventer (faits)"
-          },
-          {
-            "nom": "Échecs",
-            "score": 36.0,
-            "desc": "Problèmes d'échecs"
-          }
-        ],
-        "horizonMinutes": null
-      }
-    },
-    {
-      "id": "claude-opus-5",
-      "name": "Claude Opus 5",
-      "lab": "Anthropic",
-      "open": false,
-      "price": 10.0,
-      "scores": {
-        "global": 69.8,
-        "code": 71.8,
-        "agents": 74.3,
-        "chat": 1490,
-        "francais": 1509,
-        "ecriture": 1473,
-        "maths": 1521,
-        "difficile": 1515,
-        "vision": 1285,
-        "webdev": 1692,
-        "eci": 164.1
-      },
-      "effort": "max",
-      "url": "https://www.benchleader.com/models/claude-opus-5",
-      "details": {
-        "reasoning": 70.4,
-        "math": 72.4,
-        "knowledge": 69.6,
-        "indexCi": 2.2,
-        "speed": 84.0,
-        "firstAnswer": 76.0,
-        "priceIn": 5.0,
-        "priceOut": 25.0,
-        "eciCi": 2.5
-      },
-      "capabilities": {
-        "entrees": [
-          "file",
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1000000,
-        "reflexion": true,
-        "outils": true
-      },
-      "benchmarks": {
-        "epreuves": [
-          {
-            "nom": "GPQA Diamond",
-            "score": 93.9,
-            "desc": "Questions de sciences niveau doctorat"
-          },
-          {
-            "nom": "FrontierMath",
-            "score": 85.6,
-            "desc": "Maths de niveau recherche"
-          },
-          {
-            "nom": "OSWorld",
-            "score": 31.4,
-            "desc": "Se servir d'un ordinateur comme un humain"
-          },
-          {
-            "nom": "ARC-AGI-2",
-            "score": 90.4,
-            "desc": "Énigmes de logique visuelle"
-          },
-          {
-            "nom": "SimpleQA",
-            "score": 59.9,
-            "desc": "Répondre juste sans inventer (faits)"
-          },
-          {
-            "nom": "Échecs",
-            "score": 43.0,
-            "desc": "Problèmes d'échecs"
-          }
-        ],
-        "horizonMinutes": null
-      }
-    },
-    {
       "id": "gpt-5-6-sol",
       "name": "GPT-5.6 Sol",
       "lab": "OpenAI",
       "open": false,
       "price": 11.2,
       "scores": {
-        "global": 69.8,
-        "code": 69.1,
-        "agents": 75.6,
+        "global": 69.6,
+        "code": 69.0,
+        "agents": 75.4,
         "chat": 1485,
         "francais": 1508,
         "ecriture": 1471,
@@ -1468,20 +1377,20 @@
         "difficile": 1511,
         "vision": 1288,
         "webdev": 1616,
-        "eci": 162.8
+        "eci": 163.0
       },
       "effort": "max",
       "url": "https://www.benchleader.com/models/gpt-5-6-sol",
       "details": {
-        "reasoning": 70.8,
-        "math": 74.9,
+        "reasoning": 70.4,
+        "math": 74.7,
         "knowledge": 66.0,
         "indexCi": 3.0,
-        "speed": 116.0,
-        "firstAnswer": 53.7,
+        "speed": 117.0,
+        "firstAnswer": 30.2,
         "priceIn": 5.0,
         "priceOut": 30.0,
-        "eciCi": 2.3
+        "eciCi": 2.4
       },
       "capabilities": {
         "entrees": [
@@ -1538,35 +1447,116 @@
       }
     },
     {
-      "id": "kimi-k3-1-pro",
-      "name": "Kimi K3.1 Pro",
-      "lab": "Moonshot AI",
-      "open": true,
-      "price": 4.0,
+      "id": "claude-opus-5",
+      "name": "Claude Opus 5",
+      "lab": "Anthropic",
+      "open": false,
+      "price": 10.0,
       "scores": {
-        "global": 69.3,
-        "code": 73.2,
-        "agents": 77.4,
-        "chat": 1484,
-        "francais": 1504,
-        "ecriture": 1457,
-        "maths": 1502,
-        "difficile": 1504,
-        "vision": null,
-        "webdev": 1683,
-        "eci": 160.9
+        "global": 69.5,
+        "code": 71.5,
+        "agents": 73.7,
+        "chat": 1490,
+        "francais": 1509,
+        "ecriture": 1473,
+        "maths": 1521,
+        "difficile": 1515,
+        "vision": 1285,
+        "webdev": 1692,
+        "eci": 164.4
       },
       "effort": "max",
-      "url": "https://www.benchleader.com/models/kimi-k3-1-pro",
+      "url": "https://www.benchleader.com/models/claude-opus-5",
       "details": {
-        "reasoning": 63.5,
-        "math": 68.0,
-        "knowledge": 73.2,
-        "indexCi": 3.0,
-        "speed": 33.0,
-        "firstAnswer": 180.1,
-        "priceIn": 2.0,
-        "priceOut": 10.0,
+        "reasoning": 69.9,
+        "math": 72.3,
+        "knowledge": 69.3,
+        "indexCi": 2.2,
+        "speed": 82.0,
+        "firstAnswer": 20.7,
+        "priceIn": 5.0,
+        "priceOut": 25.0,
+        "eciCi": 2.5
+      },
+      "capabilities": {
+        "entrees": [
+          "file",
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1000000,
+        "reflexion": true,
+        "outils": true
+      },
+      "benchmarks": {
+        "epreuves": [
+          {
+            "nom": "GPQA Diamond",
+            "score": 93.9,
+            "desc": "Questions de sciences niveau doctorat"
+          },
+          {
+            "nom": "FrontierMath",
+            "score": 85.6,
+            "desc": "Maths de niveau recherche"
+          },
+          {
+            "nom": "OSWorld",
+            "score": 31.4,
+            "desc": "Se servir d'un ordinateur comme un humain"
+          },
+          {
+            "nom": "ARC-AGI-2",
+            "score": 90.4,
+            "desc": "Énigmes de logique visuelle"
+          },
+          {
+            "nom": "SimpleQA",
+            "score": 59.9,
+            "desc": "Répondre juste sans inventer (faits)"
+          },
+          {
+            "nom": "Échecs",
+            "score": 43.0,
+            "desc": "Problèmes d'échecs"
+          }
+        ],
+        "horizonMinutes": null
+      }
+    },
+    {
+      "id": "qwen4",
+      "name": "Qwen4 Max",
+      "lab": "Alibaba",
+      "open": false,
+      "price": 2.1,
+      "scores": {
+        "global": 69.3,
+        "code": 79.9,
+        "agents": 70.7,
+        "chat": null,
+        "francais": null,
+        "ecriture": null,
+        "maths": null,
+        "difficile": null,
+        "vision": null,
+        "webdev": 1738,
+        "eci": 159.9
+      },
+      "effort": "xhigh",
+      "url": "https://www.benchleader.com/models/qwen4",
+      "details": {
+        "reasoning": 63.0,
+        "math": 67.7,
+        "knowledge": 67.1,
+        "indexCi": 3.2,
+        "speed": 88.0,
+        "firstAnswer": 72.7,
+        "priceIn": 1.4,
+        "priceOut": 4.2,
         "eciCi": 2.2
       },
       "capabilities": {
@@ -1578,7 +1568,7 @@
         "sorties": [
           "text"
         ],
-        "contexte": 1048576,
+        "contexte": 1000000,
         "reflexion": true,
         "outils": true
       },
@@ -1586,22 +1576,22 @@
         "epreuves": [
           {
             "nom": "GPQA Diamond",
-            "score": 94.2,
+            "score": 94.0,
             "desc": "Questions de sciences niveau doctorat"
           },
           {
             "nom": "FrontierMath",
-            "score": 78.2,
+            "score": 78.6,
             "desc": "Maths de niveau recherche"
           },
           {
             "nom": "SimpleQA",
-            "score": 62.2,
+            "score": 54.1,
             "desc": "Répondre juste sans inventer (faits)"
           },
           {
             "nom": "Échecs",
-            "score": 45.0,
+            "score": 36.0,
             "desc": "Problèmes d'échecs"
           }
         ],
@@ -1615,7 +1605,7 @@
       "open": false,
       "price": 67.5,
       "scores": {
-        "global": 68.9,
+        "global": 68.8,
         "code": null,
         "agents": null,
         "chat": null,
@@ -1625,20 +1615,20 @@
         "difficile": null,
         "vision": null,
         "webdev": null,
-        "eci": 160.2
+        "eci": 160.3
       },
       "effort": "xhigh",
       "url": "https://www.benchleader.com/models/gpt-5-4-pro",
       "details": {
-        "reasoning": 69.9,
-        "math": 75.9,
-        "knowledge": 61.0,
+        "reasoning": 69.7,
+        "math": 75.6,
+        "knowledge": 61.2,
         "indexCi": 6.4,
         "speed": 9.0,
         "firstAnswer": 6.8,
         "priceIn": 30.0,
         "priceOut": 180.0,
-        "eciCi": 2.4
+        "eciCi": 2.5
       },
       "capabilities": {
         "entrees": [
@@ -1693,40 +1683,42 @@
       ]
     },
     {
-      "id": "deepseek-v4-1-flash-1214",
-      "name": "DeepSeek V4.1 Flash 1214",
-      "lab": "DeepSeek",
+      "id": "kimi-k3-1-pro",
+      "name": "Kimi K3.1 Pro",
+      "lab": "Moonshot AI",
       "open": true,
-      "price": 0.5,
+      "price": 4.0,
       "scores": {
         "global": 68.8,
-        "code": 72.7,
-        "agents": 81.0,
-        "chat": null,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "difficile": null,
+        "code": 72.9,
+        "agents": 76.8,
+        "chat": 1485,
+        "francais": 1502,
+        "ecriture": 1456,
+        "maths": 1503,
+        "difficile": 1505,
         "vision": null,
-        "webdev": null,
-        "eci": null
+        "webdev": 1682,
+        "eci": 161.1
       },
       "effort": "max",
-      "url": "https://www.benchleader.com/models/deepseek-v4-1-flash-1214",
+      "url": "https://www.benchleader.com/models/kimi-k3-1-pro",
       "details": {
-        "reasoning": 64.1,
-        "math": null,
-        "knowledge": 55.1,
-        "indexCi": 6.0,
-        "speed": 233.0,
-        "firstAnswer": 27.7,
-        "priceIn": 0.3,
-        "priceOut": 1.2
+        "reasoning": 63.5,
+        "math": 67.9,
+        "knowledge": 73.3,
+        "indexCi": 3.0,
+        "speed": 37.0,
+        "firstAnswer": 143.4,
+        "priceIn": 2.0,
+        "priceOut": 10.0,
+        "eciCi": 2.3
       },
       "capabilities": {
         "entrees": [
           "image",
-          "text"
+          "text",
+          "video"
         ],
         "sorties": [
           "text"
@@ -1735,9 +1727,31 @@
         "reflexion": true,
         "outils": true
       },
-      "uncertain": [
-        "global"
-      ]
+      "benchmarks": {
+        "epreuves": [
+          {
+            "nom": "GPQA Diamond",
+            "score": 94.2,
+            "desc": "Questions de sciences niveau doctorat"
+          },
+          {
+            "nom": "FrontierMath",
+            "score": 78.2,
+            "desc": "Maths de niveau recherche"
+          },
+          {
+            "nom": "SimpleQA",
+            "score": 62.2,
+            "desc": "Répondre juste sans inventer (faits)"
+          },
+          {
+            "nom": "Échecs",
+            "score": 45.0,
+            "desc": "Problèmes d'échecs"
+          }
+        ],
+        "horizonMinutes": null
+      }
     },
     {
       "id": "claude-fable-5",
@@ -1746,27 +1760,27 @@
       "open": false,
       "price": 20.0,
       "scores": {
-        "global": 68.7,
-        "code": 70.6,
-        "agents": 70.9,
+        "global": 68.6,
+        "code": 70.4,
+        "agents": 70.5,
         "chat": 1504,
         "francais": 1527,
         "ecriture": 1502,
         "maths": 1521,
-        "difficile": 1530,
+        "difficile": 1529,
         "vision": 1309,
-        "webdev": 1625,
-        "eci": 163.7
+        "webdev": 1626,
+        "eci": 164.0
       },
       "effort": "high",
       "url": "https://www.benchleader.com/models/claude-fable-5",
       "details": {
-        "reasoning": 67.2,
+        "reasoning": 67.1,
         "math": 66.4,
         "knowledge": null,
-        "indexCi": 2.9,
-        "speed": 53.0,
-        "firstAnswer": 2.5,
+        "indexCi": 2.8,
+        "speed": 55.0,
+        "firstAnswer": 3.2,
         "priceIn": 10.0,
         "priceOut": 50.0,
         "eciCi": 2.4
@@ -1808,7 +1822,7 @@
           },
           {
             "nom": "Remote Labor Index",
-            "score": 16.1,
+            "score": 15.8,
             "desc": "Vraies missions de freelance réussies"
           },
           {
@@ -1832,30 +1846,30 @@
       "open": false,
       "price": 4.0,
       "scores": {
-        "global": 68.6,
-        "code": 73.1,
-        "agents": 74.6,
-        "chat": 1459,
+        "global": 68.3,
+        "code": 72.8,
+        "agents": 73.5,
+        "chat": 1460,
         "francais": 1478,
         "ecriture": 1429,
         "maths": 1451,
         "difficile": 1484,
         "vision": 1258,
         "webdev": 1673,
-        "eci": 163.3
+        "eci": 163.6
       },
       "effort": "max",
       "url": "https://www.benchleader.com/models/gpt-6-sol",
       "details": {
-        "reasoning": 70.7,
-        "math": 70.0,
-        "knowledge": 69.3,
-        "indexCi": 2.7,
-        "speed": 130.0,
-        "firstAnswer": 54.2,
+        "reasoning": 70.3,
+        "math": 69.9,
+        "knowledge": 68.9,
+        "indexCi": 2.6,
+        "speed": 129.0,
+        "firstAnswer": 27.6,
         "priceIn": 2.0,
         "priceOut": 10.0,
-        "eciCi": 2.3
+        "eciCi": 2.4
       },
       "capabilities": {
         "entrees": [
@@ -1908,30 +1922,30 @@
       "open": false,
       "price": 11.2,
       "scores": {
-        "global": 68.3,
-        "code": 63.8,
-        "agents": 67.0,
+        "global": 68.2,
+        "code": 63.7,
+        "agents": 66.9,
         "chat": 1481,
         "francais": 1499,
         "ecriture": 1450,
         "maths": 1500,
         "difficile": 1501,
         "vision": 1285,
-        "webdev": 1512,
-        "eci": 159.9
+        "webdev": 1513,
+        "eci": 160.1
       },
       "effort": "xhigh",
       "url": "https://www.benchleader.com/models/gpt-5-5",
       "details": {
-        "reasoning": 74.7,
-        "math": 75.2,
+        "reasoning": 74.4,
+        "math": 75.1,
         "knowledge": 64.7,
         "indexCi": 3.4,
-        "speed": 81.0,
-        "firstAnswer": 41.3,
+        "speed": 90.0,
+        "firstAnswer": 22.2,
         "priceIn": 5.0,
         "priceOut": 30.0,
-        "eciCi": 2.0
+        "eciCi": 2.1
       },
       "capabilities": {
         "entrees": [
@@ -1998,89 +2012,40 @@
       }
     },
     {
-      "id": "minimax-m4",
-      "name": "MiniMax M4",
-      "lab": "MiniMax",
-      "open": false,
-      "price": 1.4,
+      "id": "hy4",
+      "name": "Hy4",
+      "lab": "Tencent",
+      "open": true,
+      "price": 1.3,
       "scores": {
-        "global": 68.3,
-        "code": 72.5,
+        "global": 67.9,
+        "code": null,
         "agents": null,
-        "chat": 1458,
+        "chat": null,
         "francais": null,
-        "ecriture": 1431,
+        "ecriture": null,
         "maths": null,
-        "difficile": 1470,
+        "difficile": null,
         "vision": null,
-        "webdev": 1732,
+        "webdev": 1652,
         "eci": null
       },
-      "effort": "max",
-      "url": "https://www.benchleader.com/models/minimax-m4",
+      "effort": "high",
+      "url": "https://www.benchleader.com/models/hy4",
       "details": {
-        "reasoning": 70.1,
-        "math": null,
-        "knowledge": 61.6,
-        "indexCi": 3.8,
-        "speed": 83.0,
-        "firstAnswer": 130.2,
+        "reasoning": 61.2,
+        "math": 70.0,
+        "knowledge": 72.6,
+        "indexCi": 4.2,
+        "speed": 98.0,
+        "firstAnswer": 62.0,
         "priceIn": 0.8,
-        "priceOut": 3.1
+        "priceOut": 2.5
       },
       "capabilities": {
         "entrees": [
           "image",
-          "text",
-          "video"
-        ],
-        "sorties": [
           "text"
-        ],
-        "contexte": 1000000,
-        "reflexion": true,
-        "outils": true
-      }
-    },
-    {
-      "id": "muse-wonder",
-      "name": "Muse Wonder",
-      "lab": "Meta",
-      "open": false,
-      "price": 8.0,
-      "scores": {
-        "global": 68.2,
-        "code": 69.5,
-        "agents": 68.9,
-        "chat": 1513,
-        "francais": 1532,
-        "ecriture": 1485,
-        "maths": 1508,
-        "difficile": 1532,
-        "vision": null,
-        "webdev": 1642,
-        "eci": 161.3
-      },
-      "effort": "max",
-      "url": "https://www.benchleader.com/models/muse-wonder",
-      "details": {
-        "reasoning": 68.6,
-        "math": 69.3,
-        "knowledge": 68.6,
-        "indexCi": 1.4,
-        "speed": 126.0,
-        "firstAnswer": 24.0,
-        "priceIn": 4.0,
-        "priceOut": 20.0,
-        "eciCi": 2.2
-      },
-      "capabilities": {
-        "entrees": [
-          "audio",
-          "file",
-          "image",
-          "text",
-          "video"
         ],
         "sorties": [
           "text"
@@ -2088,21 +2053,6 @@
         "contexte": 1048576,
         "reflexion": true,
         "outils": true
-      },
-      "benchmarks": {
-        "epreuves": [
-          {
-            "nom": "FrontierMath",
-            "score": 82.1,
-            "desc": "Maths de niveau recherche"
-          },
-          {
-            "nom": "Échecs",
-            "score": 52.0,
-            "desc": "Problèmes d'échecs"
-          }
-        ],
-        "horizonMinutes": null
       }
     },
     {
@@ -2112,30 +2062,30 @@
       "open": false,
       "price": 1.5,
       "scores": {
-        "global": 68.2,
-        "code": 60.7,
-        "agents": 76.9,
+        "global": 67.7,
+        "code": 60.1,
+        "agents": 76.7,
         "chat": 1496,
         "francais": 1501,
         "ecriture": 1491,
-        "maths": 1516,
-        "difficile": 1518,
+        "maths": 1514,
+        "difficile": 1517,
         "vision": 1292,
         "webdev": 1584,
-        "eci": 158.6
+        "eci": 158.9
       },
       "effort": "medium",
       "url": "https://www.benchleader.com/models/gemini-3-8-flash",
       "details": {
-        "reasoning": 66.8,
+        "reasoning": 66.1,
         "math": null,
-        "knowledge": 67.9,
-        "indexCi": 3.6,
-        "speed": 122.0,
-        "firstAnswer": 13.7,
+        "knowledge": 66.9,
+        "indexCi": 3.7,
+        "speed": 129.0,
+        "firstAnswer": 10.7,
         "priceIn": 0.8,
         "priceOut": 3.8,
-        "eciCi": 1.9
+        "eciCi": 2.0
       },
       "capabilities": {
         "entrees": [
@@ -2199,40 +2149,58 @@
       }
     },
     {
-      "id": "hy4",
-      "name": "Hy4",
-      "lab": "Tencent",
-      "open": true,
-      "price": 1.3,
+      "id": "muse-spark-1-1",
+      "name": "Muse Spark 1.1",
+      "lab": "Meta",
+      "open": false,
+      "price": 2.0,
       "scores": {
-        "global": 68.0,
-        "code": null,
-        "agents": null,
-        "chat": null,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "difficile": null,
-        "vision": null,
-        "webdev": 1652,
-        "eci": null
+        "global": 67.5,
+        "code": 67.5,
+        "agents": 65.4,
+        "chat": 1491,
+        "francais": 1514,
+        "ecriture": 1444,
+        "maths": 1492,
+        "difficile": 1511,
+        "vision": 1279,
+        "webdev": 1541,
+        "eci": 154.8
       },
-      "effort": "high",
-      "url": "https://www.benchleader.com/models/hy4",
+      "effort": "not stated",
+      "url": "https://www.benchleader.com/models/muse-spark-1-1",
       "details": {
-        "reasoning": 61.2,
-        "math": 70.3,
-        "knowledge": 72.5,
-        "indexCi": 4.3,
-        "speed": 93.0,
-        "firstAnswer": 64.4,
-        "priceIn": 0.8,
-        "priceOut": 2.5
+        "reasoning": 65.0,
+        "math": 62.0,
+        "knowledge": 74.9,
+        "indexCi": 4.6,
+        "speed": 234.0,
+        "firstAnswer": 1.3,
+        "priceIn": 1.2,
+        "priceOut": 4.2,
+        "eciCi": 2.6
+      },
+      "benchmarks": {
+        "epreuves": [
+          {
+            "nom": "SimpleQA",
+            "score": 57.8,
+            "desc": "Répondre juste sans inventer (faits)"
+          },
+          {
+            "nom": "Échecs",
+            "score": 34.0,
+            "desc": "Problèmes d'échecs"
+          }
+        ],
+        "horizonMinutes": null
       },
       "capabilities": {
         "entrees": [
+          "file",
           "image",
-          "text"
+          "text",
+          "video"
         ],
         "sorties": [
           "text"
@@ -2249,7 +2217,7 @@
       "open": false,
       "price": 4.8,
       "scores": {
-        "global": 67.5,
+        "global": 67.4,
         "code": 63.6,
         "agents": 75.2,
         "chat": null,
@@ -2268,8 +2236,8 @@
         "math": null,
         "knowledge": null,
         "indexCi": 3.4,
-        "speed": 86.0,
-        "firstAnswer": 43.8,
+        "speed": 97.0,
+        "firstAnswer": 35.9,
         "priceIn": 1.8,
         "priceOut": 14.0
       },
@@ -2303,14 +2271,77 @@
       }
     },
     {
+      "id": "muse-wonder",
+      "name": "Muse Wonder",
+      "lab": "Meta",
+      "open": false,
+      "price": 8.0,
+      "scores": {
+        "global": 67.3,
+        "code": 69.1,
+        "agents": 66.8,
+        "chat": 1513,
+        "francais": 1532,
+        "ecriture": 1485,
+        "maths": 1508,
+        "difficile": 1532,
+        "vision": null,
+        "webdev": 1643,
+        "eci": 161.4
+      },
+      "effort": "max",
+      "url": "https://www.benchleader.com/models/muse-wonder",
+      "details": {
+        "reasoning": 67.8,
+        "math": 69.1,
+        "knowledge": 67.6,
+        "indexCi": 1.4,
+        "speed": 106.0,
+        "firstAnswer": 24.4,
+        "priceIn": 4.0,
+        "priceOut": 20.0,
+        "eciCi": 2.3
+      },
+      "capabilities": {
+        "entrees": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1048576,
+        "reflexion": true,
+        "outils": true
+      },
+      "benchmarks": {
+        "epreuves": [
+          {
+            "nom": "FrontierMath",
+            "score": 82.1,
+            "desc": "Maths de niveau recherche"
+          },
+          {
+            "nom": "Échecs",
+            "score": 52.0,
+            "desc": "Problèmes d'échecs"
+          }
+        ],
+        "horizonMinutes": null
+      }
+    },
+    {
       "id": "claude-opus-4-6",
       "name": "Claude Opus 4.6",
       "lab": "Anthropic",
       "open": false,
       "price": 10.0,
       "scores": {
-        "global": 67.2,
-        "code": 65.1,
+        "global": 67.1,
+        "code": 65.0,
         "agents": null,
         "chat": 1503,
         "francais": 1509,
@@ -2319,12 +2350,12 @@
         "difficile": 1530,
         "vision": 1298,
         "webdev": 1546,
-        "eci": 156.1
+        "eci": 156.2
       },
       "effort": "high",
       "url": "https://www.benchleader.com/models/claude-opus-4-6",
       "details": {
-        "reasoning": 69.3,
+        "reasoning": 69.1,
         "math": 66.1,
         "knowledge": null,
         "indexCi": 1.3,
@@ -2332,7 +2363,7 @@
         "firstAnswer": 1.3,
         "priceIn": 5.0,
         "priceOut": 25.0,
-        "eciCi": 1.7
+        "eciCi": 1.8
       },
       "capabilities": {
         "entrees": [
@@ -2405,9 +2436,9 @@
       "open": true,
       "price": 0.5,
       "scores": {
-        "global": 66.6,
-        "code": 68.0,
-        "agents": 70.0,
+        "global": 66.5,
+        "code": 67.9,
+        "agents": 69.9,
         "chat": null,
         "francais": null,
         "ecriture": null,
@@ -2415,16 +2446,16 @@
         "difficile": null,
         "vision": null,
         "webdev": null,
-        "eci": 156.8
+        "eci": 156.9
       },
       "effort": "high",
       "url": "https://www.benchleader.com/models/deepseek-v4-1-flash",
       "details": {
-        "reasoning": 65.1,
+        "reasoning": 64.8,
         "math": null,
         "knowledge": 55.9,
         "indexCi": 5.1,
-        "speed": 169.0,
+        "speed": 170.0,
         "firstAnswer": 0.4,
         "priceIn": 0.3,
         "priceOut": 1.2,
@@ -2482,33 +2513,77 @@
       ]
     },
     {
+      "id": "deepseek-v4-1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "lab": "DeepSeek",
+      "open": true,
+      "price": 0.5,
+      "scores": {
+        "global": 65.5,
+        "code": 72.1,
+        "agents": 67.2,
+        "chat": null,
+        "francais": null,
+        "ecriture": null,
+        "maths": null,
+        "difficile": null,
+        "vision": null,
+        "webdev": null,
+        "eci": null
+      },
+      "effort": "max",
+      "url": "https://www.benchleader.com/models/deepseek-v4-1-flash-1214",
+      "details": {
+        "reasoning": 65.8,
+        "math": null,
+        "knowledge": 54.0,
+        "indexCi": 4.9,
+        "speed": 239.0,
+        "firstAnswer": 28.4,
+        "priceIn": 0.3,
+        "priceOut": 1.2
+      },
+      "capabilities": {
+        "entrees": [
+          "image",
+          "text"
+        ],
+        "sorties": [
+          "text"
+        ],
+        "contexte": 1048576,
+        "reflexion": true,
+        "outils": true
+      }
+    },
+    {
       "id": "kimi-k3",
       "name": "Kimi K3",
       "lab": "Moonshot AI",
       "open": true,
       "price": 6.0,
       "scores": {
-        "global": 65.4,
-        "code": 67.3,
-        "agents": 64.2,
+        "global": 65.2,
+        "code": 67.1,
+        "agents": 63.4,
         "chat": 1488,
         "francais": 1506,
-        "ecriture": 1463,
-        "maths": 1504,
-        "difficile": 1517,
+        "ecriture": 1464,
+        "maths": 1505,
+        "difficile": 1516,
         "vision": null,
         "webdev": 1660,
-        "eci": 158.4
+        "eci": 158.5
       },
       "effort": "max",
       "url": "https://www.benchleader.com/models/kimi-k3",
       "details": {
-        "reasoning": 62.6,
-        "math": 67.3,
-        "knowledge": 61.9,
-        "indexCi": 2.4,
-        "speed": 54.0,
-        "firstAnswer": 56.4,
+        "reasoning": 62.1,
+        "math": 67.2,
+        "knowledge": 62.0,
+        "indexCi": 2.5,
+        "speed": 56.0,
+        "firstAnswer": 30.5,
         "priceIn": 3.0,
         "priceOut": 15.0,
         "eciCi": 1.9
@@ -2552,154 +2627,6 @@
             "nom": "Échecs",
             "score": 37.0,
             "desc": "Problèmes d'échecs"
-          }
-        ],
-        "horizonMinutes": null
-      }
-    },
-    {
-      "id": "deepseek-v4-1-flash-1017",
-      "name": "DeepSeek V4.1 Flash 1017",
-      "lab": "DeepSeek",
-      "open": true,
-      "price": 0.5,
-      "scores": {
-        "global": 65.3,
-        "code": 69.7,
-        "agents": 69.4,
-        "chat": null,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "difficile": null,
-        "vision": null,
-        "webdev": null,
-        "eci": 158.9
-      },
-      "effort": "max",
-      "url": "https://www.benchleader.com/models/deepseek-v4-1-flash-1017",
-      "details": {
-        "reasoning": 62.0,
-        "math": 64.8,
-        "knowledge": 57.0,
-        "indexCi": 2.9,
-        "speed": 245.0,
-        "firstAnswer": 33.5,
-        "priceIn": 0.3,
-        "priceOut": 1.2,
-        "eciCi": 2.2
-      },
-      "capabilities": {
-        "entrees": [
-          "image",
-          "text"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1048576,
-        "reflexion": true,
-        "outils": true
-      },
-      "benchmarks": {
-        "epreuves": [
-          {
-            "nom": "GPQA Diamond",
-            "score": 93.2,
-            "desc": "Questions de sciences niveau doctorat"
-          },
-          {
-            "nom": "FrontierMath",
-            "score": 71.2,
-            "desc": "Maths de niveau recherche"
-          },
-          {
-            "nom": "ARC-AGI-2",
-            "score": 78.1,
-            "desc": "Énigmes de logique visuelle"
-          },
-          {
-            "nom": "SimpleQA",
-            "score": 42.5,
-            "desc": "Répondre juste sans inventer (faits)"
-          },
-          {
-            "nom": "Échecs",
-            "score": 46.0,
-            "desc": "Problèmes d'échecs"
-          }
-        ],
-        "horizonMinutes": null
-      }
-    },
-    {
-      "id": "muse-spark-open",
-      "name": "Muse Spark Open",
-      "lab": "Meta",
-      "open": true,
-      "price": 2.0,
-      "scores": {
-        "global": 65.0,
-        "code": 54.7,
-        "agents": 73.4,
-        "chat": null,
-        "francais": null,
-        "ecriture": null,
-        "maths": null,
-        "difficile": null,
-        "vision": null,
-        "webdev": 1524,
-        "eci": 155.6
-      },
-      "effort": "xhigh",
-      "url": "https://www.benchleader.com/models/muse-spark-open",
-      "details": {
-        "reasoning": 60.1,
-        "math": 62.9,
-        "knowledge": 73.7,
-        "indexCi": 4.3,
-        "speed": 175.0,
-        "firstAnswer": 10.9,
-        "priceIn": 1.2,
-        "priceOut": 4.2,
-        "eciCi": 2.0
-      },
-      "capabilities": {
-        "entrees": [
-          "audio",
-          "file",
-          "image",
-          "text",
-          "video"
-        ],
-        "sorties": [
-          "text"
-        ],
-        "contexte": 1048576,
-        "reflexion": true,
-        "outils": true
-      },
-      "benchmarks": {
-        "epreuves": [
-          {
-            "nom": "GPQA Diamond",
-            "score": 88.6,
-            "desc": "Questions de sciences niveau doctorat"
-          },
-          {
-            "nom": "FrontierMath",
-            "score": 69.8,
-            "desc": "Maths de niveau recherche"
-          },
-          {
-            "nom": "ARC-AGI-2",
-            "score": 57.5,
-            "desc": "Énigmes de logique visuelle"
-          },
-          {
-            "nom": "SimpleQA",
-            "score": 56.6,
-            "desc": "Répondre juste sans inventer (faits)"
           }
         ],
         "horizonMinutes": null
@@ -3505,30 +3432,39 @@
     }
   ],
   "changes": {
-    "date": "2026-12-17",
+    "date": "2026-12-21",
     "since": "2026-12-17",
     "items": [
       {
-        "type": "descend",
-        "id": "claude-fable-5-2",
-        "name": "Claude Fable 5.2",
-        "category": "chat",
-        "from": "A",
-        "to": "C"
+        "type": "nouveau",
+        "id": "gemini-helium",
+        "name": "Gemini Helium"
+      },
+      {
+        "type": "nouveau",
+        "id": "muse-spark-1-1",
+        "name": "Muse Spark 1.1"
+      },
+      {
+        "type": "retire",
+        "id": "minimax-m4",
+        "name": "MiniMax M4"
+      },
+      {
+        "type": "retire",
+        "id": "deepseek-v4-1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017"
+      },
+      {
+        "type": "retire",
+        "id": "muse-spark-open",
+        "name": "Muse Spark Open"
       },
       {
         "type": "descend",
         "id": "gpt-6-2-astra",
         "name": "GPT-6.2 Astra",
-        "category": "chat",
-        "from": "C",
-        "to": "D"
-      },
-      {
-        "type": "descend",
-        "id": "gemini-4-neon",
-        "name": "Gemini 4 Neon",
-        "category": "chat",
+        "category": "global",
         "from": "A",
         "to": "B"
       },
@@ -3536,31 +3472,47 @@
         "type": "descend",
         "id": "gemini-4-carbon",
         "name": "Gemini 4 Carbon",
-        "category": "chat",
-        "from": "S",
-        "to": "A"
-      },
-      {
-        "type": "descend",
-        "id": "claude-opus-5-5",
-        "name": "Claude Opus 5.5",
-        "category": "chat",
+        "category": "global",
         "from": "A",
-        "to": "C"
+        "to": "B"
       },
       {
         "type": "descend",
         "id": "gemini-4-hydrogen",
         "name": "Gemini 4 Hydrogen",
-        "category": "chat",
+        "category": "global",
         "from": "B",
         "to": "C"
       },
       {
         "type": "descend",
-        "id": "claude-sonnet-5-5",
-        "name": "Claude Sonnet 5.5",
-        "category": "chat",
+        "id": "gpt-6-astra",
+        "name": "GPT-6 Astra",
+        "category": "global",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol",
+        "category": "global",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "claude-fable-5-1",
+        "name": "Claude Fable 5.1",
+        "category": "global",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "muse-wonder-full",
+        "name": "Muse Wonder Full",
+        "category": "global",
         "from": "C",
         "to": "D"
       },
@@ -3568,23 +3520,247 @@
         "type": "descend",
         "id": "gemini-4-argon",
         "name": "Gemini 4 Argon",
-        "category": "chat",
-        "from": "S",
-        "to": "B"
-      },
-      {
-        "type": "descend",
-        "id": "gpt-6-1-terra",
-        "name": "GPT-6.1 Terra",
-        "category": "chat",
+        "category": "global",
         "from": "C",
         "to": "D"
       },
       {
         "type": "descend",
+        "id": "gpt-6-1-terra",
+        "name": "GPT-6.1 Terra",
+        "category": "global",
+        "from": "C",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "qwen4",
+        "name": "Qwen4 Max",
+        "category": "global",
+        "from": "C",
+        "to": "D"
+      },
+      {
+        "type": "monte",
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "category": "code",
+        "from": "B",
+        "to": "A"
+      },
+      {
+        "type": "monte",
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "category": "code",
+        "from": "B",
+        "to": "A"
+      },
+      {
+        "type": "monte",
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5",
+        "category": "code",
+        "from": "B",
+        "to": "A"
+      },
+      {
+        "type": "monte",
+        "id": "gpt-6-1-sol",
+        "name": "GPT-6.1 Sol",
+        "category": "code",
+        "from": "C",
+        "to": "B"
+      },
+      {
+        "type": "monte",
+        "id": "gemini-4-argon",
+        "name": "Gemini 4 Argon",
+        "category": "code",
+        "from": "C",
+        "to": "B"
+      },
+      {
+        "type": "monte",
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5",
+        "category": "code",
+        "from": "C",
+        "to": "B"
+      },
+      {
+        "type": "monte",
+        "id": "qwen4",
+        "name": "Qwen4 Max",
+        "category": "code",
+        "from": "B",
+        "to": "A"
+      },
+      {
+        "type": "monte",
+        "id": "kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro",
+        "category": "code",
+        "from": "C",
+        "to": "B"
+      },
+      {
+        "type": "monte",
+        "id": "gpt-6-sol",
+        "name": "GPT-6 Sol",
+        "category": "code",
+        "from": "C",
+        "to": "B"
+      },
+      {
+        "type": "monte",
+        "id": "gpt-5-3-codex",
+        "name": "GPT-5.3-Codex",
+        "category": "code",
+        "from": "D",
+        "to": "C"
+      },
+      {
+        "type": "monte",
+        "id": "deepseek-v4-1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "category": "code",
+        "from": "C",
+        "to": "B"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-6-3-astra",
+        "name": "GPT-6.3 Astra",
+        "category": "agents",
+        "from": "S",
+        "to": "A"
+      },
+      {
+        "type": "descend",
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "category": "agents",
+        "from": "A",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-6-2-astra",
+        "name": "GPT-6.2 Astra",
+        "category": "agents",
+        "from": "A",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "category": "agents",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "category": "agents",
+        "from": "S",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "category": "agents",
+        "from": "B",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-6-astra",
+        "name": "GPT-6 Astra",
+        "category": "agents",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol",
+        "category": "agents",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "claude-fable-5-1",
+        "name": "Claude Fable 5.1",
+        "category": "agents",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5",
+        "category": "agents",
+        "from": "A",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-6-1-sol",
+        "name": "GPT-6.1 Sol",
+        "category": "agents",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "muse-wonder-full",
+        "name": "Muse Wonder Full",
+        "category": "agents",
+        "from": "C",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gemini-4-argon",
+        "name": "Gemini 4 Argon",
+        "category": "agents",
+        "from": "C",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-6-1-terra",
+        "name": "GPT-6.1 Terra",
+        "category": "agents",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
         "id": "gpt-5-6-sol",
         "name": "GPT-5.6 Sol",
-        "category": "chat",
+        "category": "agents",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5",
+        "category": "agents",
+        "from": "C",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "qwen4",
+        "name": "Qwen4 Max",
+        "category": "agents",
         "from": "C",
         "to": "D"
       },
@@ -3592,16 +3768,376 @@
         "type": "descend",
         "id": "kimi-k3-1-pro",
         "name": "Kimi K3.1 Pro",
-        "category": "chat",
+        "category": "agents",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "claude-fable-5",
+        "name": "Claude Fable 5",
+        "category": "agents",
         "from": "C",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-6-sol",
+        "name": "GPT-6 Sol",
+        "category": "agents",
+        "from": "C",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-5-5",
+        "name": "GPT-5.5",
+        "category": "agents",
+        "from": "C",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gemini-3-8-flash",
+        "name": "Gemini 3.8 Flash",
+        "category": "agents",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-5-3-codex",
+        "name": "GPT-5.3-Codex",
+        "category": "agents",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "muse-wonder",
+        "name": "Muse Wonder",
+        "category": "agents",
+        "from": "C",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "category": "agents",
+        "from": "C",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "deepseek-v4-1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "category": "agents",
+        "from": "B",
+        "to": "D"
+      },
+      {
+        "type": "monte",
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "category": "eci",
+        "from": "C",
+        "to": "B"
+      },
+      {
+        "type": "monte",
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5",
+        "category": "eci",
+        "from": "C",
+        "to": "B"
+      },
+      {
+        "type": "monte",
+        "id": "kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro",
+        "category": "eci",
+        "from": "D",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "category": "francais",
+        "from": "A",
+        "to": "B"
+      },
+      {
+        "type": "descend",
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "category": "francais",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-6-1-terra",
+        "name": "GPT-6.1 Terra",
+        "category": "francais",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro",
+        "category": "francais",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-6-sol",
+        "name": "GPT-6 Sol",
+        "category": "francais",
+        "from": "C",
+        "to": "D"
+      },
+      {
+        "type": "monte",
+        "id": "gpt-6-3-astra",
+        "name": "GPT-6.3 Astra",
+        "category": "ecriture",
+        "from": "A",
+        "to": "S"
+      },
+      {
+        "type": "monte",
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "category": "ecriture",
+        "from": "B",
+        "to": "A"
+      },
+      {
+        "type": "descend",
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "category": "maths",
+        "from": "A",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "category": "maths",
+        "from": "S",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "category": "maths",
+        "from": "B",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "category": "maths",
+        "from": "S",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "category": "maths",
+        "from": "A",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol",
+        "category": "maths",
+        "from": "C",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "claude-fable-5-1",
+        "name": "Claude Fable 5.1",
+        "category": "maths",
+        "from": "S",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5",
+        "category": "maths",
+        "from": "C",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-6-1-sol",
+        "name": "GPT-6.1 Sol",
+        "category": "maths",
+        "from": "B",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gemini-4-argon",
+        "name": "Gemini 4 Argon",
+        "category": "maths",
+        "from": "S",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-5-6-sol",
+        "name": "GPT-5.6 Sol",
+        "category": "maths",
+        "from": "C",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5",
+        "category": "maths",
+        "from": "A",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro",
+        "category": "maths",
+        "from": "B",
         "to": "D"
       },
       {
         "type": "descend",
         "id": "claude-fable-5",
         "name": "Claude Fable 5",
-        "category": "chat",
+        "category": "maths",
         "from": "A",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-5-5",
+        "name": "GPT-5.5",
+        "category": "maths",
+        "from": "C",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gemini-3-8-flash",
+        "name": "Gemini 3.8 Flash",
+        "category": "maths",
+        "from": "A",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "muse-wonder",
+        "name": "Muse Wonder",
+        "category": "maths",
+        "from": "B",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "claude-opus-4-6",
+        "name": "Claude Opus 4.6",
+        "category": "maths",
+        "from": "A",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "kimi-k3",
+        "name": "Kimi K3",
+        "category": "maths",
+        "from": "B",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "category": "difficile",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "category": "difficile",
+        "from": "A",
+        "to": "B"
+      },
+      {
+        "type": "descend",
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "category": "difficile",
+        "from": "B",
+        "to": "C"
+      },
+      {
+        "type": "descend",
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "category": "difficile",
+        "from": "S",
+        "to": "A"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-6-astra",
+        "name": "GPT-6 Astra",
+        "category": "difficile",
+        "from": "C",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-6-1-sol",
+        "name": "GPT-6.1 Sol",
+        "category": "difficile",
+        "from": "C",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro",
+        "category": "difficile",
+        "from": "C",
+        "to": "D"
+      },
+      {
+        "type": "descend",
+        "id": "gpt-5-5",
+        "name": "GPT-5.5",
+        "category": "difficile",
+        "from": "C",
+        "to": "D"
+      },
+      {
+        "type": "monte",
+        "id": "claude-fable-5-1",
+        "name": "Claude Fable 5.1",
+        "category": "webdev",
+        "from": "D",
         "to": "C"
       }
     ]
